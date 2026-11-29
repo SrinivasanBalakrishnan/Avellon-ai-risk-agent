@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 28 November 2026
+**Date:** 29 November 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** From war premium to demand concerns: What is driving the sharp fall in crude oil prices?
+**Source News:** The $100 Ceiling: Supply Fears Push Brent To Three-Week High Yet $100 Remains Out Of Reach
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** From war premium to demand concerns: What is driving the sharp fall in crude oil prices?
+- **The News:** The $100 Ceiling: Supply Fears Push Brent To Three-Week High Yet $100 Remains Out Of Reach
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** &quot;Israel's competitive edge is not disappearing, but it is evolving.&quot; | Ctech
+**Source News:** Iran's 'Double-Tap' Attacks on Ships: Is It Seeking to Spread Fear? - The financial news
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** &quot;Israel's competitive edge is not disappearing, but it is evolving.&quot; | Ctech
+- **The News:** Iran's 'Double-Tap' Attacks on Ships: Is It Seeking to Spread Fear? - The financial news
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** Why Is The Dollar So Strong? - Robin J Brooks | Substack
+**Source News:** Why Ørsted Stock Is Back In Focus As Europe Pushes <b>Energy Security</b> - Simply Wall St
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Why Is The Dollar So Strong? - Robin J Brooks | Substack
+- **The News:** Why Ørsted Stock Is Back In Focus As Europe Pushes <b>Energy Security</b> - Simply Wall St
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Joint Press Release: 12th India-EU Foreign Policy and <b>Security</b> Consultations
+**Source News:** Philippines Pushes to Extend <b>China</b> Visa-Free Entry as January Deadline Looms
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Joint Press Release: 12th India-EU Foreign Policy and <b>Security</b> Consultations
+- **The News:** Philippines Pushes to Extend <b>China</b> Visa-Free Entry as January Deadline Looms
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
