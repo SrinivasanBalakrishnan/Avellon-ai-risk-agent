@@ -1,93 +1,89 @@
 # AVELLON INTELLIGENCE: DAILY EXECUTIVE BRIEF
-**Date:** 29 November 2026
+**Date:** 30 November 2026
 **Classification:** INTERNAL USE ONLY
 **Focus:** Global Risk & Strategic Opportunity
 
 ---
 ## ⚓ CRITICAL CHOKEPOINTS (Daily Scan)
-- **Strait of Hormuz** (Risk Score: 22.5)
-- **Bab el-Mandeb (Red Sea)** (Risk Score: 8.0)
-- **Taiwan Strait** (Risk Score: 6.5)
+- **Strait of Hormuz** (Risk Score: 12.0)
+- **Bab el-Mandeb (Red Sea)** (Risk Score: 7.0)
+- **Taiwan Strait** (Risk Score: 4.5)
+- **Malacca Strait** (Risk Score: 1.5)
+- **Cape of Good Hope** (Risk Score: 1)
 
 ---
 
 ## 🏛 GEOPOLITICS
-**🔴 The $100 Ceiling: Supply Fears Push Brent To Three-Week High Yet $100 Remains Out Of Reach**
-> *... <b>risk</b> has once again taken ... &quot;It's a tug-of-war between rising inventories, surplus forecasts and acute <b>geopolitical</b> disruption <b>risks</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ndtvprofit.com/markets/the-100-ceiling-supply-fears-push-brent-to-three-week-high-yet-100-remains-out-of-reach-12391313&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1atPrPPXFObqlD99EFeJeC))
+**🟡 Gold fails near $3700 as Fed hike bets and <b>geopolitics</b> lift USD - FXStreet**
+> *Firming Fed rate hike expectations act as a headwind for the non-yielding bullion amid a bullish USD. <b>Geopolitical risks</b> favor USD bulls, warranting&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fxstreet.com/news/gold-fails-near-3-700-as-fed-hike-bets-and-geopolitical-risks-support-usd-202611300431&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3d58676sDzREvdSNcS_vWA))
 
-**🟢 Dhairya of Jammu examines India's strategic autonomy at JNU conference - Daily Excelsior**
-> *Excelsior Correspondent NEW DELHI, Nov 28: Dhairya, <b>Geopolitical Risk</b> Analyst at Atlas Institute, participated in and presented his research at&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.dailyexcelsior.com/dhairya-of-jammu-examines-indias-strategic-autonomy-at-jnu-conference/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0h_3SgQRgGXjBfIjXrDVF1))
+**🔴 Bank of England warns UK firms to act now on quantum security - <b>Risk</b>.net**
+> *More on Risk management ... IMF adviser sees fiscal strains, leverage, <b>geopolitical risks</b>, and AI and tokenisation vulnerabilities threatening&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.risk.net/risk-management/7964743/bank-of-england-warns-uk-firms-to-act-now-on-quantum-security&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2vaV8qAfET8Nz8PfdXSd-u))
 
-**🔴 Oil market surplus outlook faces Iran war <b>risk</b> - Traders Union**
-> *... <b>risks</b> persist. <b>Geopolitics</b> &amp; Trade. #Transportation #USA #Brent &middot; Tanker and facility attacks support Brent crude prices as traders assess&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://tradersunion.com/news/commodities/show/4455002-oil-market-surplus-iran-risk/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2MIFkOa3EHerqNcmRr_1Pb))
+**🟡 The 4th Belt and Road <b>Energy</b> Ministerial Conference held in Qingdao - Fidelity Investments**
+> *... <b>international</b> landscape. To this end, he put forward six proposals: jointly enhancing <b>energy security</b>, jointly advancing the upgrading of power&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fidelity.com/news/article/default/202611292248PR_NEWS_USPR_____CN07799&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0fQpBD-R4YReshvIpJt_zb))
 
-**🟢 Growth firm despite high inflation <b>risk</b> in Q3: Govt - Economy News | The Financial Express**
-> *... <b>geopolitical risks</b> warrant closer attention, it said. Advertisement. E-way bill generation, GST collections, electricity consumption and freight&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.financialexpress.com/policy/economy/growth-firm-despite-high-inflation-risk-in-q3-govt/4396243/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2dNQ7BdokU1VN9jPdOu5Vb))
+**🔴 Opec+ Oil Producers Warn Of Threats To <b>Global Energy</b> Flows - BW Businessworld**
+> *... <b>global</b> oil markets. &quot;Any actions undermining <b>energy</b> supply <b>security</b>, whether through attacks on infrastructure or disruption of <b>international</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.businessworld.in/article/opec-oil-producers-warn-of-threats-to-global-energy-flows-635761&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2H3d3Inx46vetj29BbS6j-))
 
-**🔴 Recent COP31 failure need not preclude Asean progress on regional <b>energy</b> transition**
-> *... <b>global</b> consensus to make progress on investments that serve its own economic and <b>energy security</b> interests. For Asean, this shift towards regional&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.businesstimes.com.sg/international/asean/recent-cop31-failure-need-not-preclude-asean-progress-regional-energy-transition&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0ogefMXCFl9x7J8rI13CMZ))
+**🟡 Iran's top security official threatens 'greatest <b>economic</b> crisis' if Trump restarts <b>war</b> - Межа**
+> *Iranian ships attempting to breach it risk reigniting the <b>war</b> if the US fires on them. Rezaei said Washington's <b>economic</b> blockade already amounts to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://mezha.net/eng/news/mezha-710e1d6ba9f7814c1924de46_iran-s_top_security/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw2LLM2_O2QOKBuvuoHnSUvr))
 
 
 ## 🏛 CYBER & TECH
-**🔴 Iran's 'Double-Tap' Attacks on Ships: Is It Seeking to Spread Fear? - The financial news**
-> *Aaron Kennedy, an analyst covering maritime security and <b>geopolitical risk</b> at Control Risks, said, “The genie (from the wishing lamp) is already&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://en.fnnews.com/news/202611290326141964&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3bM7EHmtMj6e_BIsDEen3n))
+**🔴 WTI recovers above $83.50 amid Middle East tensions, OPEC+ delays 2027 production decision**
+> *“Crude oil remains caught between <b>geopolitical risks</b> and a potential ... The bank adds that it has been highlighting the Brent–WTI spread as “an&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fxstreet.com/news/wti-recovers-above-8350-amid-middle-east-tensions-opec-delays-2027-production-decision-202611300617&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0DtoYjP5xhmBJEAPswIzSX))
 
-**🟢 Global Oil Prices Cool Off; Vietnam Retail Fuel Prices Forecast to Fall Further Next Cycle**
-> *The decline reflected investors' somewhat eased anxiety over <b>geopolitical risks</b> in the Middle East, even as global supply continues to face a number&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com/news/46cda640-e5c0-441f-a60b-76c6701a0c99&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw36fm9EX7vdjWwhtyY10x7E))
+**🟡 OPEC+ Fails to Agree on 2027 Output Quotas, Crude Oil Remains Range-Bound | KuCoin**
+> *This support came as shipping risks in the Middle East intensified again, providing a floor through <b>geopolitical risk</b> premiums. However, the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.kucoin.com/news/flash/opec-fails-to-agree-on-2027-output-quotas-crude-oil-remains-range-bound&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3BxEBvAPcGZKk7VdtWA3uS))
 
-**🔴 U.S. Central Command rejects Iran navy claims as Hormuz shipping <b>risks</b> persist**
-> *... risk. Commodities. #UAE #Brent &middot; Tanker and facility attacks support Brent crude prices as traders assess <b>geopolitical risk</b>. By Ivan Andriyenko&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://tradersunion.com/news/geopolitics-trade/show/4455145-us-iran-hormuz-naval-tensions/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1bPa4ECfN8SUrcUhi8Sjdl))
+**🟢 Meritz Securities: &quot;S-Oil defends refining margins amid supply bottlenecks…Annual ... - 뉴스웍스**
+> *... <b>geopolitical risks</b>, despite the decline in international oil prices. On the 30th, Meritz Securities maintained a 'buy' rating on S-Oil with a&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.newsworks.co.kr/en/articleView.html%3Fidxno%3D904863&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0_WxEskoWaLZEkzjdg_3t_))
 
-**🟢 Musk says Google is interested in renting more computing capacity from SpaceX**
-> *SpaceX's Cursor weighs phasing out Chinese AI models over <b>geopolitical risk</b>, CNBC reports &middot; INNOVATION. 20-11-2026 23:00 HKT. logo. Photo by OLEKSANDR&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thestandard.com.hk/world/article/349899/Musk-says-Google-is-interested-in-renting-more-computing-capacity-from-SpaceX&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3sC6_cAM_4yJtF-5vaMFM9))
+**🟡 Fuel and Munitions: How South Japan and South Korea Could Sustain US Forces in a ...**
+> *The report points out that ammunition shortages are a major risk and ... How to Evaluate the <b>Geopolitical Risks</b> of Investing in Emerging Markets....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://moderndiplomacy.eu/2026/11/30/fuel-and-munitions-how-south-japan-and-south-korea-could-sustain-us-forces-in-a-taiwan-conflict/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0nM8OLgHJsmn_Hk8yeb2sR))
 
-**🟢 Global Energy Security Under <b>Threat</b> – How <b>Geopolitical</b> Conflicts Affect Growth And Inflation**
-> *An IMF <b>risk</b> simulation shows that sustained oil and natural gas surges could trim global economic growth by 0.2 percentage points in 2026 and 0.5&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thefridaytimes.com/29-Nov-2026/global-energy-security-threat-geopolitical-conflicts-affect-growth-inflation&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw33eI10ehyTXGGch_H9bbve))
+**🔴 Can WTI Extend Gains Near $83.00 as Middle East Tensions Stoke Supply Disruption Fears?**
+> *An additional source of support for crude prices is the higher <b>geopolitical risk</b> premium following intensified Ukrainian drone attacks on Russian oil&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.tmgm.com/en-in/analysis/market-news/article/wti-edges-higher-to-8300-as-middle-east-tensions-fuel-supply-disruption-fears-202611300242&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1PsJKc8jxcyircWOQBq9PR))
 
 
 ## 🏛 GLOBAL ECONOMY
-**🟢 Why Ørsted Stock Is Back In Focus As Europe Pushes <b>Energy Security</b> - Simply Wall St**
-> *“Ørsted controls approximately 25 to 30% of the <b>global</b> offshore wind market.” What happens to Ørsted's earnings profile depends heavily on how one&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://simplywall.st/stocks/dk/utilities/cph-orsted/rsted-shares/news/why-rsted-stock-is-back-in-focus-as-europe-pushes-energy-sec&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3Nrs0JMlf13hE1ghRnqxZh))
+**🟡 Oil prices set for 20% November slide, head for first monthly loss in five months - Firstpost**
+> *The resilience of Middle Eastern oil exports has limited the <b>geopolitical risk</b> premium in crude markets, with traders increasingly assessing actual&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.firstpost.com/business/oil-prices-november-slide-first-monthly-loss-five-months-14063470.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3b0o9nM8cVvZg_6N5VKpZ-))
 
-**🟢 India woos <b>global</b> oil companies with revised deepwater auction rules; drops revenue sharing**
-> *... <b>global energy</b> companies with capital and advanced drilling expertise ... <b>security</b> requirements. The deadline for submitting bids has also been&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://m.economictimes.com/industry/energy/oil-gas/india-makes-deepwater-oil-exploration-more-attractive-to-foreign-players-scraps-revenue-share-bidding/articleshow/136259322.cms&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2uRdTno9dOlh_YqB6NdXdX))
+**🟢 PTTEP to invest $34 billion-plus on capital and operating expenditure through 2031**
+> *Under the twin strategies of 'Provide <b>Energy Security</b>' and 'Pursue <b>International</b> Growth', PTTEP's total expenditure in 2027 is estimated at $7.594&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.upstreamonline.com/finance/pttep-to-invest-34-billion-plus-on-capital-and-operating-expenditure-through-2031/2-1-2081215&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1WFSy7jY7uquJUDP1xSEJh))
 
-**🟢 COP31's electrification push: From microgrids to cement, where do business opportunities lie?**
-> *... energy storage and energy management, alongside the challenges of <b>global</b> expansion ... <b>energy security</b>. Demand for electrification is growing&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.reccessary.com/en/news/cop-31-electrification-taiwan&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw207utcZjkIiPIj2QVyUym0))
+**🟡 <b>Energy</b> sector confronts $675bn bill for 'just in case' system to reduce disruption**
+> *... <b>Global</b> Energy. Oil and gas producers have reported an extra $700bn in ... “To invest in Europe for <b>energy security</b> in fossil fuels, I will&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f%3Fsyn-25a6b1a6%3D1&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1licn2BwSS6lvfTn4lZGW7))
 
-**🟢 From default to A-rated economy: Cyprus's economic turnaround and the risks ahead - Philenews**
-> *Comparisons between Cyprus and Greece are inevitable, given that both countries experienced <b>debt crises</b> during the 2010s. ... <b>sovereign</b> credit rating&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://en.philenews.com/insider/cyprus-economic-turnaround-credit-ratings-risks-outlook-2027/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw2xaIprIlREUBpbYMVPxBls))
+**🟢 India Eases Deepwater Oil And Gas Bidding Norms To Attract <b>Global</b> Majors - Sarkaritel.com**
+> *Greater participation by <b>international</b> oil majors could strengthen India's exploration capabilities and support its long-term <b>energy security</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.sarkaritel.com/india-eases-deepwater-oil-gas-exploration-bidding-norms/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0yJ3Go_wcbhFxaUTMsDR3c))
 
-**🔴 Hoover Senior Fellow John H. Cochrane examines Brazil's growing <b>debt</b> burden, the ... - Facebook**
-> *This post analyzes Brazil's $1.6 trillion debt <b>crisis</b>, describing it as a &quot;<b>sovereign debt</b> breakdown&quot; and a &quot;currency collapse&quot; that poses a global&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/HooverInstStanford/posts/hoover-senior-fellow-john-h-cochrane-examines-brazils-growing-debt-burden-the-un/1606750741494038/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw1dms49bRnYjn5NfzXVVv9N))
+**🟢 Is Russia A Great Power? <b>Energy</b> Is Why The Answer Can't Be Simple - Forbes**
+> *Why Russia Is Still Rightly Called A Potential '<b>Global</b> Energy Power' ... <b>energy security</b>. RUSSIA-ECONOMY-TRANSPORT-SHIPPING-ARCTIC. Photo of a&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.forbes.com/sites/scottmontgomery/2026/11/29/is-russia-a-great-power-energy-is-why-the-answer-cant-be-simple/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0WpZL-55HGwyBPb6Prq2k3))
 
 
 ## 🏛 LEADERSHIP
-**🟡 Philippines Pushes to Extend <b>China</b> Visa-Free Entry as January Deadline Looms**
-> *... <b>South China Sea tension</b>. The visa-free policy was introduced as a demand-side stimulus to accelerate recovery. It worked: the 2026 figure through&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.travelerstoday.com/articles/61492/20261128/philippines-pushes-extend-china-visa-free-entry-january-deadline-looms.htm&ct=ga&cd=CAIyGmQxMDEzNWQyYThlOGM3NmE6Y29tOmVuOklO&usg=AOvVaw3jvrQZOR4oqEqFn4Dre3Fg))
-
-**🟢 Federal Bank Tax Savings Deposit: 5-Year Rates, Lock-In, Tax and DICGC Rules - TaxGuru**
-> *If the tax <b>regime changes</b>, reassess the deduction for the year of ... change, and the actual contractual rate depends on the booking date and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://taxguru.in/finance/federal-bank-tax-savings-deposit-5-year-rates-lock-tax-dicgc-rules.html&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw2f2hGQKdi3ajtQHEkkuZHV))
-
-**🟢 Congress, not PM, will go: Defence Minister - Greater Kashmir**
-> *He alleged that Congress and its allies were using all ways and means to effect <b>regime change</b> through anarchy but the people of India, who believed in&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.greaterkashmir.com/politics/congress-not-pm-will-go-defence-minister-12850347&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1qAooi8En1o1xoVgf7VD_m))
+**🔴 Bangladesh On Edge As Ousted PM Hasina Is Bound To Return, Lockdown Imposed Amid ...**
+> *... political violence across Bangladesh, including arson attacks, crude ... <b>Regime Change</b> Loading? Bangladesh Burns as PM Tahrique Rahman Blames&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D51MHZV7igFA&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1-ffDSKw2jI4R6Zk0ZJdNF))
 
 
 ## 🏛 GENERAL UPDATES
-**🟢 ASEAN Tourism Seeks Growth As Geopolitical Risks Mount – Interview - Eurasia Review**
-> *... <b>Indo</b>-<b>Pacific's security</b> architecture,. India Pakistan Map South Asia Bangladesh Credit: Lara Jameson, Pexels &middot; Opinion 1 Social Issues South and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.eurasiareview.com/29112026-asean-tourism-seeks-growth-as-geopolitical-risks-mount-interview/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw0lOc4g4RJAa3yZxTNnp0C9))
+**🟢 The next <b>threat</b> - The News Pakistan**
+> *...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thenews.pk/print/1451508-the-next-threat&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1bnOPhK_sjM4sDlx0Zx-ai))
 
-**🟢 Is the world fast reaching 'Peak Summit'? - The Telegraph**
-> *... Security team at the Royal United Services Institute (RUSI). His current research is concentrated on <b>Indo</b>-<b>Pacific security</b>. Join the conversation....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.telegraph.co.uk/news/2026/11/28/is-the-world-fast-reaching-peak-summit/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1e3xQGXS9gifNxJgv2ZZo_))
+**🟡 Threats to key ports from Iran-backed Houthis come as Saudi-led coalition strikes their targets**
+> *... risk-on” and “risk off”. ... Related News Articles. Fed hike bets and <b>geopolitical risks</b> bolster USD, leaving British Pound struggling below 1.3100&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.tmgm.com/en-in/analysis/market-news/article/saudi-led-coalition-hits-houthi-targets-as-iran-backed-group-threatens-key-ports-202611292334&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3LmjNsrv03r_JFqrwQVjcC))
 
-**🟢 Japan not using PH to boost SCS presence By Priam Nepomuceno MANILA - Facebook**
-> *&quot;We require the Japanese side to stop fueling <b>tensions</b> over the <b>South China Sea</b> issue. Any attempt to challenge China's sovereign rights and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/pnagovph/posts/dnd-rejects-china-claim-japan-not-using-ph-to-boost-scs-presence-by-priam-nepomu/1576734404503008/&ct=ga&cd=CAIyGmQxMDEzNWQyYThlOGM3NmE6Y29tOmVuOklO&usg=AOvVaw1wNo3MDTj4lOCndZ1YoUXH))
+**🟢 'Virtual presence is actual absence': Ex-US commander backs NT defence push in Honolulu**
+> *... <b>security</b> in the <b>Indo</b>-<b>Pacific</b>, including deterrence ... US Pacific Command is headquartered in Honolulu, alongside the senior Pacific&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ntnews.com.au/news/opinion/virtual-presence-is-actual-absence-exus-commander-backs-nt-defence-push-in-honolulu/news-story/0c04c9a275a253f0234755a1bef7f304&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1yVa40b2ArZk2KkTHFE4kB))
 
-**🟢 Asian Angle | In Southeast Asia, <b>China's</b> split personality stands out**
-> *<b>China's</b> multiple identities are real, and so are the <b>tensions</b> among them. Its Global <b>South</b> identity is important to its political positioning, but its&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://amp.scmp.com/week-asia/opinion/article/3376068/southeast-asia-chinas-split-personality-stands-out&ct=ga&cd=CAIyGmQxMDEzNWQyYThlOGM3NmE6Y29tOmVuOklO&usg=AOvVaw0Djm-DW13QIqZlvnx1vhe9))
+**🟢 Japan To Test Fire Missiles From ITR Chandipur In Odisha | OdishaBytes**
+> *The country is seeking to develop longer-range strike systems and strengthen its role in <b>Indo</b>-<b>Pacific security</b>. However, Japan faces geographical&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://odishabytes.com/japan-to-test-fire-missiles-from-itr-chandipur-in-odisha/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1HJFAiPiylcTlRxav5F6dK))
 
-**🟡 Maldives Climate Minister: We Can't Borrow Our Way Out of <b>Crisis</b> - StratNews Global**
-> *The <b>government</b> is working with development partners, international <b>financial</b> institutions and the private sector to mobilise the financing and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://stratnewsglobal.com/neighbours/maldives/we-cant-borrow-our-way-out-of-a-climate-crisis-we-didnt-cause-maldives-environment-minister/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw03kUv3pYuSuIzLyEe1xPuc))
+**🟡 Fossil Fish Teeth Trap <b>Rare Earths</b> in Deep Sea | Wisevoter**
+> *A Chinese-led international team links tooth porosity to how fossilized fish concentrate <b>rare earth elements</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://wisevoter.com/world/2026/11/30/fossil-fish-teeth-concentrate-deep-sea-rare-earths&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw3rqNm937efwFycRvqlczVq))
 
 ---
 *Generated by Avellon Risk Engine v2.0*

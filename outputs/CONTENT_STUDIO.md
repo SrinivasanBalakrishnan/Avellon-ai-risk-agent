@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 29 November 2026
+**Date:** 30 November 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** The $100 Ceiling: Supply Fears Push Brent To Three-Week High Yet $100 Remains Out Of Reach
+**Source News:** Gold fails near $3700 as Fed hike bets and <b>geopolitics</b> lift USD - FXStreet
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** The $100 Ceiling: Supply Fears Push Brent To Three-Week High Yet $100 Remains Out Of Reach
+- **The News:** Gold fails near $3700 as Fed hike bets and <b>geopolitics</b> lift USD - FXStreet
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Iran's 'Double-Tap' Attacks on Ships: Is It Seeking to Spread Fear? - The financial news
+**Source News:** WTI recovers above $83.50 amid Middle East tensions, OPEC+ delays 2027 production decision
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Iran's 'Double-Tap' Attacks on Ships: Is It Seeking to Spread Fear? - The financial news
+- **The News:** WTI recovers above $83.50 amid Middle East tensions, OPEC+ delays 2027 production decision
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** Why Ørsted Stock Is Back In Focus As Europe Pushes <b>Energy Security</b> - Simply Wall St
+**Source News:** Oil prices set for 20% November slide, head for first monthly loss in five months - Firstpost
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Why Ørsted Stock Is Back In Focus As Europe Pushes <b>Energy Security</b> - Simply Wall St
+- **The News:** Oil prices set for 20% November slide, head for first monthly loss in five months - Firstpost
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Philippines Pushes to Extend <b>China</b> Visa-Free Entry as January Deadline Looms
+**Source News:** Bangladesh On Edge As Ousted PM Hasina Is Bound To Return, Lockdown Imposed Amid ...
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Philippines Pushes to Extend <b>China</b> Visa-Free Entry as January Deadline Looms
+- **The News:** Bangladesh On Edge As Ousted PM Hasina Is Bound To Return, Lockdown Imposed Amid ...
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
