@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 30 November 2026
+**Date:** 01 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Gold fails near $3700 as Fed hike bets and <b>geopolitics</b> lift USD - FXStreet
+**Source News:** GDP beats estimates, Sensex erases war losses, rupee hits 8-month high: Is India past the worst?
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Gold fails near $3700 as Fed hike bets and <b>geopolitics</b> lift USD - FXStreet
+- **The News:** GDP beats estimates, Sensex erases war losses, rupee hits 8-month high: Is India past the worst?
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** WTI recovers above $83.50 amid Middle East tensions, OPEC+ delays 2027 production decision
+**Source News:** Global Growth and Recession <b>Risk</b> Becomes a Major Global Macro Focus as Investors ...
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** WTI recovers above $83.50 amid Middle East tensions, OPEC+ delays 2027 production decision
+- **The News:** Global Growth and Recession <b>Risk</b> Becomes a Major Global Macro Focus as Investors ...
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** Oil prices set for 20% November slide, head for first monthly loss in five months - Firstpost
+**Source News:** India's <b>energy</b> demand set to almost double by 2050, BCG says - ET Climate
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Oil prices set for 20% November slide, head for first monthly loss in five months - Firstpost
+- **The News:** India's <b>energy</b> demand set to almost double by 2050, BCG says - ET Climate
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Bangladesh On Edge As Ousted PM Hasina Is Bound To Return, Lockdown Imposed Amid ...
+**Source News:** “Balancing monsters of the Balkans” won't sideline gas, yet - Montel News
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Bangladesh On Edge As Ousted PM Hasina Is Bound To Return, Lockdown Imposed Amid ...
+- **The News:** “Balancing monsters of the Balkans” won't sideline gas, yet - Montel News
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
