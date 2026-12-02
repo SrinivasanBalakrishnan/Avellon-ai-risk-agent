@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 01 December 2026
+**Date:** 02 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** GDP beats estimates, Sensex erases war losses, rupee hits 8-month high: Is India past the worst?
+**Source News:** Shenzhen summit of rivals: three global powers, one fragile peace - Asia Times
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** GDP beats estimates, Sensex erases war losses, rupee hits 8-month high: Is India past the worst?
+- **The News:** Shenzhen summit of rivals: three global powers, one fragile peace - Asia Times
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Global Growth and Recession <b>Risk</b> Becomes a Major Global Macro Focus as Investors ...
+**Source News:** Daily round-up: Indian polymer import prices fall as crude rebounds on Hormuz tensions - BigMint
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Global Growth and Recession <b>Risk</b> Becomes a Major Global Macro Focus as Investors ...
+- **The News:** Daily round-up: Indian polymer import prices fall as crude rebounds on Hormuz tensions - BigMint
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** India's <b>energy</b> demand set to almost double by 2050, BCG says - ET Climate
+**Source News:** US Section 301 Tariff Proposals Put Asian Manufacturing Under Renewed Scrutiny | Steptoe
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** India's <b>energy</b> demand set to almost double by 2050, BCG says - ET Climate
+- **The News:** US Section 301 Tariff Proposals Put Asian Manufacturing Under Renewed Scrutiny | Steptoe
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** “Balancing monsters of the Balkans” won't sideline gas, yet - Montel News
+**Source News:** Israel May Get a New Leader, But Real <b>Change</b> Requires “Pressure from the Outside”: Daniel Levy
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** “Balancing monsters of the Balkans” won't sideline gas, yet - Montel News
+- **The News:** Israel May Get a New Leader, But Real <b>Change</b> Requires “Pressure from the Outside”: Daniel Levy
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
