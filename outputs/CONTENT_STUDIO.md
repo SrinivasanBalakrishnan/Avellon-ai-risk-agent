@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 04 December 2026
+**Date:** 05 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** How the Right Data Can Make Your Supplier <b>Risk</b> Scoring More Actionable | Z2Data
+**Source News:** We're living in the &quot;most dangerous nuclear moment&quot; since the Cold War according to ... - Facebook
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** How the Right Data Can Make Your Supplier <b>Risk</b> Scoring More Actionable | Z2Data
+- **The News:** We're living in the &quot;most dangerous nuclear moment&quot; since the Cold War according to ... - Facebook
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** 2027 Global Market Outlook: AI faces its toughest test yet - Ebury
+**Source News:** Oil Prices Fall for Second Straight Day as Rising U.S. Stockpiles, Record Output Overwhelm ...
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** 2027 Global Market Outlook: AI faces its toughest test yet - Ebury
+- **The News:** Oil Prices Fall for Second Straight Day as Rising U.S. Stockpiles, Record Output Overwhelm ...
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** APRA and ASIC host Superannuation CEO Roundtables – October 2026
+**Source News:** McKinsey $4 Trillion Trade <b>Risk</b> and Permanent Magnets - Rare Earth Exchanges
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** APRA and ASIC host Superannuation CEO Roundtables – October 2026
+- **The News:** McKinsey $4 Trillion Trade <b>Risk</b> and Permanent Magnets - Rare Earth Exchanges
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** How Canada Can Strengthen Its Subsea Links to <b>Asia</b>
+**Source News:** Earlier Interim Release Orders Cannot Bind Customs in <b>Changed</b> Legal <b>Regime</b>: Madras HC
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** How Canada Can Strengthen Its Subsea Links to <b>Asia</b>
+- **The News:** Earlier Interim Release Orders Cannot Bind Customs in <b>Changed</b> Legal <b>Regime</b>: Madras HC
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
