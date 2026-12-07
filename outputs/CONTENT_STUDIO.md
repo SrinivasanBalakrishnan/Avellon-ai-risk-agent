@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 06 December 2026
+**Date:** 07 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Eight killed after militants take hostages at Barrick mine in Pakistan - Seeking Alpha
+**Source News:** Gold's 2024 Deep Pullback: Strategic Small-Scale Position Building in Bank Wealth ... - 36氪
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Eight killed after militants take hostages at Barrick mine in Pakistan - Seeking Alpha
+- **The News:** Gold's 2024 Deep Pullback: Strategic Small-Scale Position Building in Bank Wealth ... - 36氪
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Global <b>Risks</b> Edges Up As Energy, Tariffs And Tighter Policy Converge, Says GlobalData
+**Source News:** Thailand's supply chains face rising cyber espionage <b>risks</b> in 2027
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Global <b>Risks</b> Edges Up As Energy, Tariffs And Tighter Policy Converge, Says GlobalData
+- **The News:** Thailand's supply chains face rising cyber espionage <b>risks</b> in 2027
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** When global shocks hit home, how should central banks respond? - Newspaper
+**Source News:** WTI and Brent Slide as Market Starts to Price in a 2027 Oil Glut - CMB News
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** When global shocks hit home, how should central banks respond? - Newspaper
+- **The News:** WTI and Brent Slide as Market Starts to Price in a 2027 Oil Glut - CMB News
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** The <b>regime</b> that could have fallen - Israel &amp; Jewish News - JNS
+**Source News:** Benjamin Netanyahu set to be ousted as Israeli PM - AFR
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** The <b>regime</b> that could have fallen - Israel &amp; Jewish News - JNS
+- **The News:** Benjamin Netanyahu set to be ousted as Israeli PM - AFR
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
