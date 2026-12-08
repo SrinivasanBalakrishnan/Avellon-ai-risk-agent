@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 07 December 2026
+**Date:** 08 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Gold's 2024 Deep Pullback: Strategic Small-Scale Position Building in Bank Wealth ... - 36氪
+**Source News:** How political and <b>geopolitical risks</b> are reshaping hotel operations
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Gold's 2024 Deep Pullback: Strategic Small-Scale Position Building in Bank Wealth ... - 36氪
+- **The News:** How political and <b>geopolitical risks</b> are reshaping hotel operations
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Thailand's supply chains face rising cyber espionage <b>risks</b> in 2027
+**Source News:** WTI Extends Slump as Supply Outlook Offsets Gulf <b>Risks</b> - TradingPedia
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Thailand's supply chains face rising cyber espionage <b>risks</b> in 2027
+- **The News:** WTI Extends Slump as Supply Outlook Offsets Gulf <b>Risks</b> - TradingPedia
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** WTI and Brent Slide as Market Starts to Price in a 2027 Oil Glut - CMB News
+**Source News:** Outlook 2027: Testing the resilience of the global economy - Asia Insurance Post
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** WTI and Brent Slide as Market Starts to Price in a 2027 Oil Glut - CMB News
+- **The News:** Outlook 2027: Testing the resilience of the global economy - Asia Insurance Post
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Benjamin Netanyahu set to be ousted as Israeli PM - AFR
+**Source News:** The Gulf's Guns-and-Butter Problem Could Ripple Across the Globe
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Benjamin Netanyahu set to be ousted as Israeli PM - AFR
+- **The News:** The Gulf's Guns-and-Butter Problem Could Ripple Across the Globe
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
