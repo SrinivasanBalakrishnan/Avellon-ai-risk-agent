@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 10 December 2026
+**Date:** 11 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Port of Milford Haven welcomes first cargo from Golden Pass LNG - LNG Industry
+**Source News:** Oil Prices Fall as <b>Geopolitical Risks</b> Ease - Inspenet
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Port of Milford Haven welcomes first cargo from Golden Pass LNG - LNG Industry
+- **The News:** Oil Prices Fall as <b>Geopolitical Risks</b> Ease - Inspenet
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Gold's upside potential outweighs downside <b>risk</b> – World Gold Council - YouTube
+**Source News:** Global Outlook 2027: Resilience, with a catch
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Gold's upside potential outweighs downside <b>risk</b> – World Gold Council - YouTube
+- **The News:** Global Outlook 2027: Resilience, with a catch
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** Dollar index could hold the key for base metals in 2027 - Fastmarkets
+**Source News:** WTI tumbles on rising stocks, easing <b>geopolitical risk</b> | Latest Market News - Argus Media
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Dollar index could hold the key for base metals in 2027 - Fastmarkets
+- **The News:** WTI tumbles on rising stocks, easing <b>geopolitical risk</b> | Latest Market News - Argus Media
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** What to know about Israel's new <b>government</b> - NPR
+**Source News:** Israel: Eisenkot replaces Netanyahu as PM | eurotopics.net
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** What to know about Israel's new <b>government</b> - NPR
+- **The News:** Israel: Eisenkot replaces Netanyahu as PM | eurotopics.net
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 

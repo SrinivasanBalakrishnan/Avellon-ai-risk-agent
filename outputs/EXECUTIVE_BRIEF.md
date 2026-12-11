@@ -1,90 +1,95 @@
 # AVELLON INTELLIGENCE: DAILY EXECUTIVE BRIEF
-**Date:** 10 December 2026
+**Date:** 11 December 2026
 **Classification:** INTERNAL USE ONLY
 **Focus:** Global Risk & Strategic Opportunity
 
 ---
 ## ⚓ CRITICAL CHOKEPOINTS (Daily Scan)
-- **Strait of Hormuz** (Risk Score: 11.5)
-- **Bab el-Mandeb (Red Sea)** (Risk Score: 10.5)
-- **Taiwan Strait** (Risk Score: 5.5)
+- **Strait of Hormuz** (Risk Score: 14.0)
+- **Bab el-Mandeb (Red Sea)** (Risk Score: 3.5)
 
 ---
 
 ## 🏛 GEOPOLITICS
-**🟢 Port of Milford Haven welcomes first cargo from Golden Pass LNG - LNG Industry**
-> *... <b>energy security</b> and resilience. ... It demonstrates the continued importance of Milford Haven as a strategic energy hub, connecting <b>global</b> energy&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.lngindustry.com/regasification/10122026/port-of-milford-haven-welcomes-first-cargo-from-golden-pass-lng/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3hoQRpxj_UO-CbsxyGeHiu))
+**🔴 Oil Prices Fall as <b>Geopolitical Risks</b> Ease - Inspenet**
+> *... <b>geopolitical risk</b>. Oil prices fall due to reduced <b>geopolitical risk</b>. Brent crude fell 2% to $88.38 following the U.S. House vote to limit a war with&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://inspenet.com/en/news/oil-prices-fall-geopolitical-risks-ease/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0DDh2-MP4gIkvDqcm0ZVCa))
 
-**🟢 Keeping the lights on - Nuclear Engineering <b>International</b>**
-> *Clean and secure energy. Conflicts in Iran and Ukraine have reinforced the need for national <b>energy security</b> but local, clean power generation has&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.neimagazine.com/analysis/condition-monitoring/keeping-the-lights-on/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1L4C6gC6V1HEpTVfGgN7zz))
+**🔴 Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - CNA**
+> *... minister eroded some of the <b>geopolitical risk</b> premium that has underpinned the market since March.Brent crude futures dropped $4.56, o....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.channelnewsasia.com/business/oil-falls-5-after-us-house-vote-curb-iran-war-netanyahu-ouster-6709321&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3iNGU_bcbgYXNYyBmvaeT7))
 
-**🟢 Nuclear <b>Energy</b> in the <b>Global</b> Spotlight: <b>World</b> Nuclear Association's Media Impact in 2026**
-> *... <b>energy security</b> into a front-page story. As in previous energy crises, governments, investors and large energy users have turned attention to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://world-nuclear.org/news-and-media/association-news/wna-in-the-media-2026&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2orY0vVWlaE8xM3eWxb5tI))
+**🟢 IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear <b>Security</b>**
+> *The <b>International</b> Atomic <b>Energy</b> Agency (IAEA) completed yesterday an advisory service mission to Indonesia to assess the country's nuclear&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw036rLO4n7LY1-2xVrrvPj4))
 
-**🟢 [Analysis] Pipeline <b>Security</b> in an Unstable <b>World</b>: Are Existing Protection Measures Enough?**
-> *Oil and gas pipelines are among the most strategically important components of modern <b>energy</b> infrastructure. They connect production fields,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.pipeline-journal.net/news/analysis-pipeline-security-unstable-world-are-existing-protection-measures-enough&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw23TV9f0yrcXrocLCjCvPTQ))
+**🔴 Reliance to pay $1.8 billion to settle gas dispute with India - Reuters**
+> *The settlement of the long-running dispute ​will allow Reliance to move forward with investments to bolster India's <b>energy security</b>, the company said....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/legal/litigation/indias-reliance-settles-gas-migration-dispute-with-government-2026-12-11/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3lzSb-3LzHEiqBxXsp-P5K))
 
-**🟢 The United States, Japan, and Canada Co-Host the FIRST Regional Conference in Tokyo**
-> *... <b>global energy security</b>. It works with countries exploring their nuclear energy potential, including the use of small modular reactors (SMRs) and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://jp.usembassy.gov/us-japan-canada-cohost-first-regional-conference-in-tokyo/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1UkZgEvn9U6nb4P3mdT3ge))
+**🟡 Iran economist warns <b>war</b> is making recovery harder by the day**
+> *Iran's <b>economy</b> could take up to 14 years to recover from the contraction projected during the current conflict, a prominent economist has warned,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.iranintl.com/en/202612103842&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw3pvd4tOUSbkffvsWTITxjJ))
 
 
 ## 🏛 CYBER & TECH
-**🟡 Gold's upside potential outweighs downside <b>risk</b> – World Gold Council - YouTube**
-> *... <b>geopolitical risk</b>. If those conditions hold, gold may remain range-bound within about 5% of current levels in 2027. The balance of risks around&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DNa4WCxCHb8s&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0KTuOcPUNyes_QNRpPMk1i))
+**🟢 Global Outlook 2027: Resilience, with a catch**
+> *AI – the biggest single <b>risk</b>. AI drives growth, sits on the front line of <b>geopolitical</b> rivalry, and absorbs capital at an extraordinary rate. It is&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://globalmarkets.cib.bnpparibas/global-outlook-2027-resilience/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3rnAnSSBnEYjBdloKOw00F))
 
-**🟢 Belgians see <b>geopolitical</b> threats as biggest <b>risk</b>, above climate change and AI - The Brussels Times**
-> *Belgium is the only one of the 19 countries surveyed where the general public ranks <b>geopolitical risks</b> as its top concern. Related News. Half of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.brusselstimes.com/belgium/2443752/belgians-see-geopolitical-threats-as-biggest-risk-above-climate-change-and-ai&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2zkUz69GELohNBbqYo2gaH))
+**🟢 Deutsche Bank Affirmed At 'A/A-1'; Outlook Still | S&amp;P Global Ratings**
+> *... risk profile. Targets remain sensitive to competitive ... <b>geopolitical risks</b> that materially impairs the bank's asset quality and earnings....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3676088&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0K57agOY4a1Iw0Rrjx2jyS))
 
-**🔴 Fed hikes fail to rattle markets as Huang's salary slashed - Actuarial Post**
-> *Brent crude slipping below $90 a barrel is offering some relief on the inflation front, although <b>geopolitical risks</b> remain. Broadcom's AI&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=http://www.actuarialpost.co.uk/news/article/fed-hikes-fail-to-rattle-markets-as-huang----039s-salary-slashed-28533.htm&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw259JjNuvOWRstKY1X5iQur))
+**🟡 IEA lowers 2027 <b>global</b> oil supply forecast amid rising <b>security</b> risks - Nation Thailand**
+> *Higher <b>security</b> risks and uncertainty over OPEC+ output targets led the <b>International Energy</b> Agency to cut its 2027 oil supply forecast by 1.3&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.nationthailand.com/business/economy/40074531&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0v1RcHCX9kCU16o0s99YVR))
 
-**🔴 Oil And Gas Industry Gains $1T As Middle East Conflict Reshapes <b>Energy Security</b>**
-> *The <b>global</b> oil and gas industry generated $1 trillion in 2026, as higher crude prices exposed vulnerabilities in <b>energy</b> supply chains and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.forbesmiddleeast.com/industry/energy/oil-and-gas-industry-gains-%241t-as-middle-east-conflict-reshapes-energy-security&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2A1QwTwG_bjF3mGcgpNTNJ))
+**🟢 <b>Energy Security</b>, Critical Minerals And AI: The Road Ahead For India And Canada**
+> *Critical minerals, <b>energy security</b> and artificial intelligence are emerging as key drivers of the <b>global</b> economy. As countries look to secure&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DLRkrNGFWinY&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2rdKk1fpUAjoy8qFz02Ere))
 
-**🔴 How the Strait of Hormuz Crisis Rewired the <b>World's Energy</b> - The National Interest**
-> *Fatih Birol, executive director of the <b>International</b> Energy Agency (IEA), calls it “the largest <b>energy security</b> crisis the <b>world</b> has ever faced.”....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://nationalinterest.org/blog/energy-world/how-the-strait-of-hormuz-crisis-rewired-the-worlds-energy&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3_-j4we7pvcm_R7x9qlhJd))
+**🔴 Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute | OilPrice.com**
+> *... <b>energy security</b> amid supply disruptions that drive energy prices higher. “Disruptions to <b>global</b> supply chains and major energy corridors can have&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://oilprice.com/Latest-Energy-News/World-News/Reliance-to-Pay-18-Billion-to-End-Decade-Long-Indian-Gas-Dispute.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw36fTdEBwvr4TFsVIz1cs5g))
 
 
 ## 🏛 GLOBAL ECONOMY
-**🟡 Dollar index could hold the key for base metals in 2027 - Fastmarkets**
-> *The disappearance of <b>geopolitical risk</b> premiums could initially pressure commodities and physical premiums exposed to supply disruption. But lower&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fastmarkets.com/insights/dollar-index-could-hold-the-key-for-base-metals-in-2027/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3GphHYvR_gPGvsHYnDkCY5))
+**🟡 WTI tumbles on rising stocks, easing <b>geopolitical risk</b> | Latest Market News - Argus Media**
+> *WTI tumbles on rising stocks, easing <b>geopolitical risk</b>. Market: Crude oil, Oil products; 11/12/26. Benchmark WTI crude futures were down by more than&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.argusmedia.com/en/news-and-insights/latest-market-news/2916003-wti-tumbles-on-rising-stocks-easing-geopolitical-risk&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3w_Lj8wS6r8cbVE2F6Axxn))
 
-**🟢 Gold's upside potential outweighs downside <b>risk</b> – World Gold Council - Mining Weekly**
-> *Gold's current price, the study finds, broadly reflects consensus expectations for interest rates, the dollar, growth, inflation and <b>geopolitical risk</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.miningweekly.com/article/golds-upside-potential-outweighs-downside-risk-world-gold-council-2026-12-10&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3lnX9cAFMdk3kF8M0So5i5))
+**🟡 Crude Oil Prices Ease as Curve Steepens on Inventory Build - CMB News**
+> *WTI and Brent futures edge lower as US crude stocks rise and Fed stays hawkish; <b>geopolitical risks</b> limit downside but near-term outlook points to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://commodity-board.com/crude-oil-prices-ease-as-curve-steepens-on-inventory-build&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2DTAuwVBgu6Bw9M0t91m0_))
 
-**🟢 Wheat Prices Mixed on MATIF–CBOT Divergence and Black Sea <b>Risk</b> - CMB News**
-> *This keeps a <b>geopolitical risk</b> premium in nearby pricing, even when fundamentals appear comfortable. Market reports from early December highlight&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://commodity-board.com/wheat-prices-mixed-on-matif-cbot-divergence-and-black-sea-risk&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw36pGp3YBKfhi3l9G9B0Tf0))
+**🟡 Latest Oil Market News and Analysis for Dec. 11 - Bloomberg**
+> *... risks, including <b>geopolitical risks</b>. Oil plunged in thin trading as a flight from risk swept through global markets, with crude traders focused on&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw26csHR9umiNg_iNjTUnKYX))
 
-**🔴 Oil prices: Brent and WTI outlook amid global surpluses - UkrMedia News**
-> *Brent holds near $90 and WTI trades around $82 as oil market prepares for surplus despite <b>geopolitical risks</b> ... <b>Geopolitical risk</b> premium. Tensions in&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://ukrmedia.news/en/economics/oil-prices-brent-wti-factors-forecast/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1pA_Iq0GcuHtb4SOwHnRpW))
+**🔴 Oil Tumbles Amid Broader <b>Risk</b>-off Mood, Supply Outlook - WSJ**
+> *... <b>risks</b> in the Middle East, pushing oil prices lower. “Markets have become more selective in pricing these <b>risks</b>, as <b>geopolitical</b> tensions alone may&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3-YnDLiow6cPlt2ue1B-KC))
 
-**🟢 A stronger carbon market for the next industrial era - POLITICO**
-> *... predictable carbon market drives investment, modernizes industry, accelerates electrification, and reinforces economic resilience and <b>energy security</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0UnaNaQPhcwGBHZJ1_gq2W))
+**🔴 Oil supply recovery faces fresh <b>risks</b> as IEA cuts 2027 forecast by 1.3 million barrels per day**
+> *&quot;Intensifying attacks on tanker traffic and energy infrastructure in the Middle East and Russia risk ... <b>geopolitical risks</b> to production and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.firstpost.com/business/oil-supply-recovery-faces-fresh-risks-as-iea-cuts-2027-forecast-by-1-3-million-barrels-per-day-14066060.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3VpMV0JfSXertd8TMSsOmL))
 
 
 ## 🏛 LEADERSHIP
-**🟢 What to know about Israel's new <b>government</b> - NPR**
-> *Gadi Eisenkot, leader of the Yashar party, attends a parliamentary session at the Knesset &middot; State of the World from NPR &middot; What a <b>change</b> in Israel's&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw14PXeRUCUgE6Ji9AMl_yXq))
+**🟢 Israel: Eisenkot replaces Netanyahu as PM | eurotopics.net**
+> *... <b>regime change</b> appears to have been achieved – not in Tehran, but in ... A new government may bring positive change for Jewish citizens of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.eurotopics.net/en/368632/israel-eisenkot-replaces-netanyahu-as-pm&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw2qlC7aa2SvW2Ow6m3yFjzE))
 
-**🟢 Eisenkot's incoming <b>government</b> vows major break from Netanyahu's policies - Axios**
-> *Israel's incoming <b>government</b> led by Gadi Eisenkot is pledging major shifts in foreign policy and national security — from its approach to Iran and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0qtlVjOimuGU6RVcoANrLV))
+**🟢 Who is Gadi Eisenkot, Israel's new prime minister? - CNBC**
+> *... <b>regime change</b>. &quot;It's not going to be a major change [in Israeli-Iranian relations] because Iran doesn't change, there is still an oppressive&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw3Kw58Gk4COJ8PWODjg6Isu))
+
+**🟡 Rahul provoking anarchy by seeking <b>regime change</b> like Nepal, Sri Lanka: BJP - ThePrint**
+> *New Delhi, Dec 11 (PTI) The BJP on Friday accused Rahul Gandhi of seeking “<b>regime change</b> through anarchy” and backing violence after losing&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://theprint.in/india/rahul-provoking-anarchy-by-seeking-regime-change-like-nepal-sri-lanka-bjp/3124121/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw3kPNl7AIlU4SVwwfI3YlhV))
+
+**🟢 Barley Prices Steady as UN Eyes Black Sea Export Mechanism - CMB News**
+> *<b>Price volatility</b> is concentrated in the prompt positions most sensitive to any <b>shipping</b> incident or policy move linked to the Black Sea. Supply&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://commodity-board.com/barley-prices-steady-as-un-eyes-black-sea-export-mechanism&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw2EZ9OfKpA9vB21wE7rW5sU))
 
 
 ## 🏛 GENERAL UPDATES
-**🟢 Gold struggles below $3800 as USD strengthens before US CPI - FXStreet**
-> *Hawkish Fed and <b>geopolitical risks</b> support USD. The USD experienced ... <b>geopolitical risk</b> premium in play. XAU/USD 4-hour chart. Chart Analysis&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fxstreet.com/news/gold-retreats-from-three-week-top-as-hawkish-fed-and-geopolitical-risks-revive-usd-demand-202612100430&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw34s2EDmEwdfDN8fISQfacl))
+**🟡 IT leaders fear <b>geopolitical risks</b> to cloud access - IT Brief UK**
+> *More than half of IT professionals surveyed fear legal or <b>geopolitical</b> action could cut off cloud tools, prompting a rethink of supplier&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://itbrief.co.uk/story/it-leaders-fear-geopolitical-risks-to-cloud-access&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw13OW8v5_yeLyl1GVKITnsD))
 
-**🟢 The Convergence of <b>Risk</b> | Baker McKenzie - Local strength, global excellence**
-> *Explore insights on interconnected <b>geopolitical</b>, regulatory, technological and business <b>risks</b>—and strategies for navigating growing complexity....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bakermckenzie.com/en/convergence-of-risk&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2zM-MCxifcxS2DtEspNm7Y))
+**🟢 United States and Vietnam Advance <b>Security</b> Partnership at 15th Political <b>Security</b> and ...**
+> *Discussions focused on advancing our shared goals of promoting a free and open <b>Indo</b>-<b>Pacific</b> region to deliver stability, <b>security</b>, and prosperity for&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://vn.usembassy.gov/united-states-and-vietnam-advance-security-partnership-at-15th-political-security-and-defense-dialogue/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3WCdbTR3ko7jre8wFp34LR))
 
-**🔴 The Convergence of <b>Risk</b> | Baker McKenzie – lokalna siła, globalna doskonałość**
-> *Our flagship Global Disputes Forecast highlighted three defining external pressures shaping <b>risk</b> in 2026: <b>geopolitics</b>, technological change and supply&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bakermckenzie.com/pl/convergence-of-risk&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw37T5KLj4cxw1XHxS1PvbNT))
+**🟡 Alta Resource Technologies Demonstrates Protein-Based <b>Rare Earth</b> Separation at Scale ...**
+> *AE Ventures leads new investment round in company using engineered proteins to separate critical minerals, starting with <b>rare earth elements</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.streetinsider.com/Business%2BWire/Alta%2BResource%2BTechnologies%2BDemonstrates%2BProtein-Based%2BRare%2BEarth%2BSeparation%2Bat%2BScale%252C%2BRaises%2BAdditional%2BInvestment%2Bto%2BTransform%2BMineral%2BRefining/27465892.html&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw0isbSgwrqjhZVFhVDvdSwI))
 
-**🟡 Why Pakistan's Frustration About Not Being Invited To G20 Is Absurd - NDTV**
-> *... <b>security</b>, and the <b>Indo</b>-<b>Pacific</b>. India's participation reflects the recognition that its economic trajectory and geopolitical choices have&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ndtv.com/opinion/why-pakistans-frustration-about-not-being-invited-to-g20-is-absurd-12444353&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2TiaRCnVro5Wq80eY3X_yg))
+**🟢 Mining the deep: New opportunities on the horizon for workboats | Maritime Journal**
+> *... <b>rare earth elements</b>. The Norwegian government formally opened an area of the Norwegian Sea and Greenland Sea to mineral activities in April 2024&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.maritimejournal.com/news/underwater-services/mining-the-deep-new-opportunities-on-the-horizon-for-workboats/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw3eF5Nn7SSc8aGK69I6a6K0))
 
-**🟡 No bases, no pacts? Japan's quiet <b>Pacific</b> defence bid | South China Morning Post**
-> *Japan is expanding its <b>security</b> role in the Pacific Islands, pledging ... Celine Pajon, head of Japan and <b>Indo</b>-<b>Pacific</b> research at the Centre&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.scmp.com/week-asia/politics/article/3377462/no-bases-no-pacts-japans-quiet-pacific-defence-bid&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2fMbbWAjztN4GPAIV5QEnd))
+**🔴 Ghana's <b>port</b> costs up to 70% higher than competing West African <b>ports</b>-ship agents**
+> *... <b>ports</b> in Lomé, Abidjan and Nigeria. The association argues that high operating costs, <b>congestion</b> and restrictions on shipping-line charges could&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dim7AlLkwFys&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw3QQRsbNTpenBiPJ_ksE-9L))
 
 ---
 *Generated by Avellon Risk Engine v2.0*
