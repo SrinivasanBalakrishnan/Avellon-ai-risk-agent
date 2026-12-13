@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 12 December 2026
+**Date:** 13 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** <b>Geopolitical Risks</b> Threaten Technology Access for 54% of IT Leaders, Omdia Study Finds
+**Source News:** Ukraine war threatens Black Sea trade as Russian territorial gains slow - Investing.com India
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** <b>Geopolitical Risks</b> Threaten Technology Access for 54% of IT Leaders, Omdia Study Finds
+- **The News:** Ukraine war threatens Black Sea trade as Russian territorial gains slow - Investing.com India
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Gold price forecast 2027: How stronger dollar, US Fed rates, <b>geopolitical risks</b> and inflation ... - Mint
+**Source News:** Crude oil prices may remain under pressure as supply surplus concerns outweigh <b>geopolitical risks</b>
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Gold price forecast 2027: How stronger dollar, US Fed rates, <b>geopolitical risks</b> and inflation ... - Mint
+- **The News:** Crude oil prices may remain under pressure as supply surplus concerns outweigh <b>geopolitical risks</b>
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** China Boosts Gold Reserves: The Growing Role of Central Banks - FX News Group
+**Source News:** Oil Prices Retreat, Brent Posts Second Weekly Loss At $84.97 - MarketForces Africa
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** China Boosts Gold Reserves: The Growing Role of Central Banks - FX News Group
+- **The News:** Oil Prices Retreat, Brent Posts Second Weekly Loss At $84.97 - MarketForces Africa
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Rahul cornered over '<b>regime change</b>'! Why did Brij Bhushan target Co... - YouTube
+**Source News:** Popular Resistance Committees: <b>Change</b> in Israeli leadership will not alter <b>regime's</b> policies ...
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Rahul cornered over '<b>regime change</b>'! Why did Brij Bhushan target Co... - YouTube
+- **The News:** Popular Resistance Committees: <b>Change</b> in Israeli leadership will not alter <b>regime's</b> policies ...
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 

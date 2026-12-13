@@ -1,90 +1,92 @@
 # AVELLON INTELLIGENCE: DAILY EXECUTIVE BRIEF
-**Date:** 12 December 2026
+**Date:** 13 December 2026
 **Classification:** INTERNAL USE ONLY
 **Focus:** Global Risk & Strategic Opportunity
 
 ---
 ## ⚓ CRITICAL CHOKEPOINTS (Daily Scan)
-- **Strait of Hormuz** (Risk Score: 21.5)
-- **Bab el-Mandeb (Red Sea)** (Risk Score: 8.0)
-- **Taiwan Strait** (Risk Score: 4)
+- **Strait of Hormuz** (Risk Score: 13.0)
+- **Bab el-Mandeb (Red Sea)** (Risk Score: 7.5)
 
 ---
 
 ## 🏛 GEOPOLITICS
-**🟡 <b>Geopolitical Risks</b> Threaten Technology Access for 54% of IT Leaders, Omdia Study Finds**
-> *<b>Geopolitical Risks</b> Threaten Technology Access for 54% of IT Leaders, Omdia Study Finds &middot; Geopolitical uncertainty is turning data sovereignty into a&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.cybersecurity-insiders.com/geopolitical-risks-threaten-technology-access-for-54-of-it-leaders-omdia-study-finds/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2LWXEGhuC2juCZUSH0Jk9c))
+**🔴 Ukraine war threatens Black Sea trade as Russian territorial gains slow - Investing.com India**
+> *... risks to regional trade as its territorial gains slow. Track <b>geopolitical risks</b> with InvestingPro - now 55% off. Russia's Defence Ministry claimed&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://in.investing.com/news/economy-news/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow-5755329&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0tVL11PZpnR0YCXdqhG7od))
 
-**🔴 Oil sharply lower after U.S. House vote to curb Iran war, Netanyahu ouster**
-> *Crude oil futures fell more than 6 per cent on Friday to their lowest since August, as the market's <b>geopolitical risk</b> premium faded after a vote&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.theglobeandmail.com/investing/article-oil-falls-almost-5-after-us-house-vote-to-curb-iran-war-netanyahu/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0yyyFUSGm7KufX-KslrnMu))
+**🟢 India-Canada FTA: Modi, Carney Push For Stronger Nuclear <b>Energy</b> Ties, Expanded ...**
+> *&quot;In today's <b>world</b>, <b>energy security</b> and economic security cannot be viewed separately,&quot; Modi said after talks with Carney. &quot;India and Canada are&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ndtvprofit.com/economy/india-canada-fta-modi-carney-push-for-stronger-nuclear-energy-ties-expanded-uranium-supplies-12456405&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2wp9YAQrgZByv-HpGiNHPw))
 
-**🔴 Pakistan warns Hormuz, Red Sea instability threatens <b>global energy</b> and trade**
-> *Pakistan Friday warned at an informal meeting of the UN <b>Security</b> Council that instability along vital sea lanes—including the Strait of Hormuz and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.app.com.pk/foreign-correspondent/pakistan-warns-hormuz-red-sea-instability-threatens-global-energy-and-trade-urges-diplomacy-maritime-law/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2dgUTDpjiiFNk9VqAcMfFx))
+**🟢 India, Canada to explore Small Modular Reactors cooperation: PM Modi announces ... - ANI News**
+> *... energy as well as nuclear power. &quot;In today's <b>world</b>, <b>energy security</b> and economic security cannot be viewed separately. India and Canada are&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aninews.in/news/world/us/india-canada-to-explore-small-modular-reactors-cooperation-pm-modi-announces-nsa-led-joint-committee20261213055559/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw273arIlp_VJ3GncPUzvjMt))
 
-**🟢 Business Roundtable to Host Series of High-Level Meetings in Connection with the G20**
-> *... <b>energy</b> affordable and reliable, and harnessing Super Intelligence (SI) ... <b>security</b> and expanding <b>global</b> trade and cross-border investment&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.businessroundtable.org/business-roundtable-to-host-series-of-high-level-meetings-in-connection-with-the-g-20&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3Z6QSgqBuQQsZObNo77uzj))
+**🔴 From LNG to uranium: Piyush Goyal flags Canada's role in India's <b>energy security</b> push ...**
+> *... <b>energy security</b> push, nuclear expansion ... Goyal also stressed the need for India to diversify its energy sources, citing the disruption in <b>global</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/news/india/from-lng-to-uranium-piyush-goyal-flags-canada-s-role-in-india-s-energy-security-push-nuclear-expansion-14102490.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3hg4odlHehr0aryb7Ja0y6))
 
-**🟢 Instability in Strait of Hormuz, Red Sea threatens <b>global security</b>, Pakistan warns at UN**
-> *Addressing the meeting, titled “<b>Energy</b> Geopolitics and Maritime <b>Security</b>: From Securing Sea Lanes to Strengthening <b>Global Energy</b> Resilience”, Shah&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://tribune.com.pk/story/2645207/instability-in-strait-of-hormuz-red-sea-threatens-global-security-pakistan-warns-at-un&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3GyAX1p5saJPKF-nwf3X5E))
+**🔴 Houthi Attacks Threaten MBS's Grand Ambitions for Saudi Arabia - Bloomberg.com**
+> *The <b>war</b> is now threatening every aspect of that project, from <b>economic</b> diversification and attracting international investment to sport, culture&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/articles/2026-12-13/saudi-arabia-s-mbs-faces-houthi-war-threat-to-economy-ipos-sports-ambitions&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw2yIjW71KUty3czoV5RFIWw))
 
 
 ## 🏛 CYBER & TECH
-**🟢 Gold price forecast 2027: How stronger dollar, US Fed rates, <b>geopolitical risks</b> and inflation ... - Mint**
-> *It also assumes <b>geopolitical risks</b> will remain at 2026 levels, keeping gold range-bound within ±5% of current prices....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.livemint.com/money/personal-finance/gold-price-forecast-2027-how-stronger-dollar-us-fed-rates-geopolitical-risks-and-inflation-could-shape-your-returns-11797056354090.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2phkeTYeq6QLyyiZsN1EXO))
+**🔴 Crude oil prices may remain under pressure as supply surplus concerns outweigh <b>geopolitical risks</b>**
+> *Strait of Hormuz remains a key risk. Despite the recent decline, <b>geopolitical risks</b> remain. Attacks on commercial vessels near the United Arab&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://timesofindia.indiatimes.com/business/india-business/crude-oil-prices-may-remain-under-pressure-as-supply-surplus-concerns-outweigh-geopolitical-risks/articleshow/136702411.cms&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw15gpAdGOoDaHMlN36evNlw))
 
-**🟡 Markets likely to remain range-bound amid global cues, crude oil weakness; Nifty faces key ...**
-> *... geopolitical developments in West Asia, according to market analysts at Kotak Neo ... Chainwala attributed the decline to easing <b>geopolitical risk</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aninews.in/news/business/markets-likely-to-remain-range-bound-amid-global-cues-crude-oil-weakness-nifty-faces-key-resistance-at-2615020261212181905/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3LcH8QegFzKuWOTa6lEJP0))
+**🟢 Oil prices face further pressure as global supply surplus outweighs <b>geopolitical risks</b>: Analysts**
+> *... <b>geopolitical risks</b>. However, any fresh escalation around the Strait of Hormuz could quickly reverse the trend, analysts said to news agency PTI&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/news/business/commodities/oil-prices-face-further-pressure-as-global-supply-surplus-outweighs-geopolitical-risks-analysts-14102739.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw398iFK4xMLYUltHtt4Il06))
 
-**🟢 What Does ASML Holding (ENXTAM:ASML) <b>Risk</b> From New US Chip Curbs?**
-> *ASML Holding (ENXTAM:ASML) faces fresh <b>geopolitical</b> scrutiny as US lawmakers advance tighter export controls on advanced chips and AI tools....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/technology/articles/does-asml-holding-enxtam-asml-191535874.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1Vg_lXjm_3L1fvdpAjBwJw))
+**🟡 Crude Oil Prices Bearish Amid Supply Surplus &amp; <b>Geopolitical Risks</b> - Rediff Money**
+> *Analysts predict bearish crude oil prices next week due to rising inventories and global supply surplus concerns. <b>Geopolitical risks</b> in Strait of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://money.rediff.com/news/market/crude-oil-prices-bearish-amid-supply-surplus-geopolitical-risks/59949420261213&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0hfsWKmi0IfpkqmZXFMRCf))
 
-**🟢 <b>Global</b> oil demand to stay 'well below' 2025 levels this year: IEA - Kuwait Times**
-> *Under a new Additional Response Case (ARC), the IEA said <b>energy security</b> concerns could speed up electrification, energy-efficiency measures and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://kuwaittimes.com/article/55409/business/global-oil-demand-to-stay-well-below-2025-levels-this-year-iea/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0PZdKJ_M6PDTc8bLZ4lvi3))
+**🔴 Healthcare Supply Chain <b>Geopolitical Risk</b> Guide - CASRAI**
+> *Healthcare supply chain <b>geopolitical risk</b>: what the CIPI Middle East conflict report found, FDA and GAO context, and steps for labs, trial sites,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://casrai.org/guides/healthcare-supply-chain-geopolitical-risk&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw287CkqIH12NEp7j36xRAI8))
 
-**🟡 Will America's New Permitting Law Actually Lower Your Power Bill? | OilPrice.com**
-> *... energy onto the grid fast is a critical <b>energy security</b> priority on both sides of the aisle. What's complicated and contentious, however, is that&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw226Y0Fw-E-izT4fD4Ay0Ju))
+**🟢 India, Canada seal mega trade pact following Modi-Carney talks - The New Indian Express**
+> *... <b>global</b> uncertainties. “This marks a historic ... <b>energy security</b>, and economic security cannot be viewed separately in in today's <b>world</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.newindianexpress.com/world/2026/Dec/13/india-canada-seal-mega-trade-pact-following-modi-carney-talks&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0pkUW_TA1gb8XeDjS3l70P))
 
 
 ## 🏛 GLOBAL ECONOMY
-**🟢 China Boosts Gold Reserves: The Growing Role of Central Banks - FX News Group**
-> *The episode highlighted the <b>geopolitical risks</b> associated with holding foreign currency assets within the international financial system. Although&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://fxnewsgroup.com/forex-news/institutional/china-boosts-gold-reserves-the-growing-role-of-central-banks/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0RvcVIusqlYN8HV8s1AvvV))
+**🟢 Oil Prices Retreat, Brent Posts Second Weekly Loss At $84.97 - MarketForces Africa**
+> *Although the agency lowered its previous surplus forecast of 3.8 million bpd due to heightened <b>geopolitical risks</b> and production disruptions,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://dmarketforces.com/oil-prices-retreat-brent-posts-second-weekly-loss-at-84-97/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1YRfmqKB3DnOhP778Ysl3p))
 
-**🟢 G20 leaders focus on economic growth, <b>energy security</b> and tech advances - India Today**
-> *Prime Minister Modi will attend the G20 Leaders Summit in Miami, focusing on <b>energy</b>, technology, and <b>global</b> cooperation, representing the <b>Global</b> South&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.indiatoday.in/world/video/key-agenda-priorities-at-the-g20-leaders-summit-ytvd-3060007-2026-12-12&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3WFEkIdauCalQLOV07exhf))
+**🟢 Dalal Street Week Ahead: Inflation data, FII activity among other key factors to watch**
+> *... <b>geopolitical risk</b> premium that had supported oil prices since March. Story continues below Advertisement. Remove Ad. Related Stories. Technical View&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/news/business/markets/dalal-street-week-ahead-inflation-data-fii-activity-among-other-key-factors-to-watch-14102598.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1d91hnVNzvHZrrp2P4fj0e))
 
-**🟡 <b>Energy</b> Secretary Keeps Northwest Coal Electric Generating Unit Online**
-> *WASHINGTON— U.S. Secretary of <b>Energy</b> Chris Wright issued an emergency order to keep affordable, reliable, and <b>secure</b> coal generation in the State&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.energy.gov/articles/energy-secretary-keeps-northwest-coal-electric-generating-unit-online&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1_bLnlrS8z8cnKnORbb9QY))
+**🟢 Deepening Canada-India partnership: trade, <b>security</b>, <b>energy</b> &amp; culture - islandsocialtrends.ca**
+> *... <b>energy</b> and climate action <b>globally</b>. A Canada-India Renewable <b>Energy</b> and Storage Summit in 2027. This summit will deepen cooperation on clean <b>energy</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://islandsocialtrends.ca/deepening-canada-india-partnership-trade-security-energy-culture/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3GxYwyI_YaxE2C3i5ysV4n))
 
-**🔴 How India outpaced Japan in oil crisis recovery: <b>Energy</b> economist Anas Alhajji on Russian ...**
-> *... <b>energy security</b> | India Economic Conclave 2026. Speaking at a session titled 'The <b>Energy Security</b> Equation: Can India Power Its Superpower Ambition?...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.etnownews.com/markets/india-economic-conclave-2026-anas-alhajji-russian-crude-oil-india-energy-security-hormuz-crisis-article-156658966&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3kXlUb-C9JzIAnsdILa7x4))
+**🟢 From trade to defence, how PM Modi and Carney have uplifted India-Canada ties - Firstpost**
+> *... energy, including Small Modular Reactors (SMRs). “In today's <b>world</b>, <b>energy security</b> and economic security cannot be viewed separately. India and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.firstpost.com/explainers/pm-modi-mark-carney-canada-key-agreements-trade-defence-more-14066322.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2Nxe4h1yEvh8tggrayW_oL))
 
-**🟢 The <b>Energy Security</b> Equation: Can India Power Its Superpower Ambition? | Dr Anas F Alhajji | IEC**
-> *... energy future? At the India Economic Conclave 2026, Dr Anas F Alhajji unpacks India's <b>energy security</b> equation amid shifting <b>global</b> energy markets&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DaLZh49PXzVY&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2Qtr7qkai6KH5MkZu70BIO))
+**🔴 Piyush Goyal says India's diversified <b>energy</b> sources helped avert fuel crisis**
+> *... <b>global</b> supply crisis, attributing this stability directly to Prime Minister Narendra Modi's deft management of the economy and <b>energy security</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.awazthevoice.in/business-news/piyush-goyal-says-india-s-diversified-energy-sources-helped-avert-fuel-crisis-72443.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw06-UkM8CN1breVy75DcK3P))
 
 
 ## 🏛 LEADERSHIP
-**🟢 Rahul cornered over '<b>regime change</b>'! Why did Brij Bhushan target Co... - YouTube**
-> *Brij Bhushan vs Rahul Gandhi: Rahul cornered over '<b>regime change</b>'! Why did Brij Bhushan target Co... @ABPGanga 25 likes 2.7K views 6h ago. Auto&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Du7x5Iptcpc0&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw2VJf85j7rY-NhpxMtzfQAJ))
+**🟢 Popular Resistance Committees: <b>Change</b> in Israeli leadership will not alter <b>regime's</b> policies ...**
+> *On the transition of power within the Israeli <b>regime</b>, the statement emphasized that while the faces coming to the helm of power may <b>change</b>, the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://en.abna24.com/news/1901087/Popular-Resistance-Committees-Change-in-Israeli-leadership-will&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw2WCg2WKJ98CDVqLNWbJ9B4))
 
-**🟢 Barley Prices Steady as UN Eyes Black Sea Export Mechanism - CMB News**
-> *<b>Price volatility</b> is concentrated in the prompt positions most sensitive to any <b>shipping</b> incident or policy move linked to the Black Sea. Supply&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://commodity-board.com/barley-prices-steady-as-un-eyes-black-sea-export-mechanism&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw2EZ9OfKpA9vB21wE7rW5sU))
+**🟢 News Ki Pathshala | Israel | Netanyahu | Mradul Sharma | How did Israel's power <b>change</b>? - YouTube**
+> *... <b>regime change</b>? #shorts #newskipathshala #mradulsharma #israel #netanyahu #globalnews #bignews #geopolitics #worldnews #gadieisenkot #hamas&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/GKjmzaQaQg4&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0Q931yE3IKZ0RHGCvhaFOC))
+
+**🟢 How did Nikita Khrushchev <b>change</b> Soviet legal policies after Stalin's death? - Britannica**
+> *... <b>regime</b> and restore a sense of &quot;socialist legality&quot;.12. Key <b>changes</b> to Soviet legal policies under Khrushchev included: Rehabilitation: Many&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.britannica.com/topic/How-did-Nikita-Khrushchev-change-Soviet-legal-policies-after-Stalins-death&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0mRmxl180oM-NVQWAUyQf4))
 
 
 ## 🏛 GENERAL UPDATES
-**🟡 Critical To The Future Funding The Next Generation Of Global Mining | JD Supra**
-> *Jurisdiction shapes its risk profile, while resource grade and position on ... <b>Geopolitical Risks</b>. + Follow x Following x Following - Unfollow....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.jdsupra.com/legalnews/critical-to-the-future-funding-the-next-6650578/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2_1eVlzxtRWw5xOCxMzi-l))
+**🟢 &quot;Money controls the world&quot; — David Baverez | Conflits : Revue de Géopolitique**
+> *... <b>Geopolitical Risk</b> and Opportunity. Risk and opportunity: one must keep both in mind. You say that geopolitics and economics are « merging ». What&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.revueconflits.com/money-controls-the-world-david-baverez/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0U4wNLTlNKENBD9FS8eJ_r))
 
-**🟢 He 'should have led the CIA'. Now he keeps <b>danger</b> zones open for business - The Times**
-> *Those were my first experiences of <b>geopolitics</b> in a way, and how the <b>geopolitical</b> becomes very personal, and how individual motivations intersect with&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thetimes.com/business/companies-markets/article/bill-udell-cia-counter-terrorism-control-risks-vtntqk0p3&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1WMiVdCVXbZdaLa7lUm8Lf))
+**🔴 Wheat Prices Firm as Odesa Ship Attacks Renew Black Sea Export Fears - CMB News**
+> *Risk premium: Expect a firmer <b>geopolitical risk</b> premium on Black Sea‑linked wheat futures and basis in the coming days, with headlines around&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://commodity-board.com/wheat-prices-firm-as-odesa-ship-attacks-renew-black-sea-export-fears&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw07qCWLd4v8V2yDwfVS0dCB))
 
-**🟢 Peru | BCRP holds its rate but signals a possible near-term adjustment - BBVA Research**
-> *... risks such as the El Niño phenomenon and geopolitical tensions. The ... Tags. Tags; Interest rates &middot; CPI &middot; <b>Geopolitical risk</b> &middot; Economic forecasts. Was&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bbvaresearch.com/en/publicaciones/peru-bcrp-holds-its-rate-but-signals-a-possible-near-term-adjustment/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3t6PDssHKSus9Y1f888zL0))
+**🟡 Brent crude falls below $85, hits August low - Inshorts**
+> *Brent crude dropped over 5 to below 85 per barrel — its lowest since August — as <b>geopolitical risk</b> premiums eased following US House moves to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://inshorts.com/en/news/brent-crude-falls-below--85--hits-august-low-1797079923919&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3lZyuB5TULGem_Fjd0p47Q))
 
-**🟢 Nobody Wants to Be the Last One Holding <b>Risk</b> Heading Into a Fortnight of Thin Liquidity**
-> *Those sitting on substantial annual profits are hardly going to <b>risk</b> undoing eleven months of successful trading simply because another <b>geopolitical</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://thedarksideoftheboom.substack.com/p/the-weekender-nobody-wants-to-be&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3THRNj7q665tWp1e7Uq-Pf))
+**🟢 'We will work resolutely': India, Canada agree to counter terrorism, set up joint <b>security</b> task force ...**
+> *... <b>security</b> channels. India backs Canada's <b>Indo</b>-<b>Pacific</b> engagement. Modi also backed Canada's growing engagement in the <b>Indo</b>-<b>Pacific</b>, saying a free&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/news/india/we-will-work-resolutely-india-canada-agree-to-counter-terrorism-set-up-joint-security-task-force-amid-khalistan-concerns-14102702.html&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw14skrcqvA2QuPCU9aMYFHw))
 
-**🟢 Diplomacy Amid Maritime Expansion: Beijing's South China Sea Code of Conduct Strategy**
-> *China maritime strategy &middot; China's grey-zone strategy &middot; <b>Indo</b>-<b>Pacific security</b> ... His research focuses on national security issues in Asia, China's&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.orfonline.org/expert-speak/diplomacy-amid-maritime-expansion-beijing-s-south-china-sea-code-of-conduct-strategy&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw27Qpt_TU9YSL441G_REaXw))
+**🟢 Canada and India conclude comprehensive economic partnership agreement expanding ...**
+> *... <b>Indo</b>-<b>Pacific</b> strategy and national <b>security</b>. Read More. More videos from World. VIDEOS FROM OTHER SECTIONS. India &middot; NewsMo &middot; Fact Check &middot; Programmes&nbsp;...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.indiatoday.in/world/video/canada-and-india-conclude-comprehensive-economic-partnership-agreement-ytvd-3060124-2026-12-13&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3lj2qdq06ALw2c-w11VQmy))
 
 ---
 *Generated by Avellon Risk Engine v2.0*
