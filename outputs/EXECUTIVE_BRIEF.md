@@ -1,93 +1,92 @@
 # AVELLON INTELLIGENCE: DAILY EXECUTIVE BRIEF
-**Date:** 15 December 2026
+**Date:** 16 December 2026
 **Classification:** INTERNAL USE ONLY
 **Focus:** Global Risk & Strategic Opportunity
 
 ---
 ## ⚓ CRITICAL CHOKEPOINTS (Daily Scan)
-- **Strait of Hormuz** (Risk Score: 6.0)
-- **Panama Canal** (Risk Score: 6.0)
-- **Bab el-Mandeb (Red Sea)** (Risk Score: 1.5)
+- **Strait of Hormuz** (Risk Score: 14.0)
+- **Panama Canal** (Risk Score: 3.5)
 
 ---
 
 ## 🏛 GEOPOLITICS
-**🔴 Fitch Ratings Revises Global Seaport Outlook to Neutral on Resilient Volumes**
-> *<b>Geopolitical risks</b> remain the largest uncertainty. Fitch's new baseline is a tentative de-escalation of the US-Iran war from the conditions&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fitchratings.com/research/corporate-finance/fitch-ratings-revises-global-seaport-outlook-to-neutral-on-resilient-volumes-15-12-2026&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2_JCUYgDhWqk7_W_HmyBdx))
+**🔴 Fitch flags four <b>geopolitical risks</b> to global credit in 2027 - The Economic Times**
+> *Fitch warned <b>geopolitical</b> shocks could pressure credit conditions in 2027 through conflict and shipping disruptions. Fitch identified <b>risks</b>:&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://m.economictimes.com/news/international/world-news/fitch-flags-four-geopolitical-risks-to-global-credit-in-2027/articleshow/136778596.cms&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3qTJe74Kx6W1ChVtQtHz8c))
 
-**🟢 Modi draws G20's attention to <b>energy</b> abundance, nuclear expansion and seafarer welfare**
-> *... <b>global energy security</b> and called for concrete measures for their safety and welfare. ... G20 Summit LIVE: Prime Minister Narendra Modi has joined world&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.hindustantimes.com/india-news/india-us-trade-deal-live-updates-g20-summit-pm-modi-trump-miami-us-florida-piyush-goyal-latest-bjp-congress-101797297498885.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0i1YJMGusA9u4oB8SrD18J))
+**🟢 FULL G20 SUMMIT: Trump, Modi, Carney, Merz,Xi, Meloni,Lula &amp; <b>World</b> Leaders Debate <b>Energy</b> &amp; AI**
+> *... <b>global energy security</b>, artificial intelligence, renewable energy, nuclear power and economic cooperation. Leaders address AI governance, critical&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D3rbBlqjzzYg&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2TiVvAX70DMQAs3Sxs542Y))
 
-**🟢 Europe's dilemma over the <b>war</b> in Ukraine - Meer**
-> *According to the Kiel Institute for the World <b>Economy</b>, the top donors to Ukraine by share of GDP include Denmark, with 3–4% of its <b>economic</b> output&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.meer.com/en/113828-europes-dilemma-over-the-war-in-ukraine&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw0jm-sw4xVUVd2wbvKBxbPA))
+**🟢 G20 summit text drops climate change, Ukraine <b>war</b> in historic shift - Daily Sabah**
+> *... <b>economic</b> growth, without directly addressing Russia's <b>war</b> in Ukraine. At the 2022 summit in Indonesia's Bali, most G20 members strongly condemned&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw1BU23F-CO87ognNrX8OdkT))
 
-**🟢 <b>Economic</b> Security After Hormuz : Democracy Journal**
-> *Donald Trump and Israel's <b>war</b> on Iran, launched last February, upended a cornerstone of the post-World <b>War</b> II international order: free passage at sea&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://democracyjournal.org/magazine/83/economic-security-after-hormuz/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw0XplKL6giwvf22OtShFGu9))
+**🟡 Ukraine <b>war</b> is not an invasion, Putin declares as European leaders confront him at G20**
+> *European leaders faced off with Russia's Vladimir Putin as the US President Donald Trump opened the G20 <b>economic</b> forum at his Trump National Doral&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://saudigazette.com.sa/article/666968/world/ukraine-war-is-not-an-invasion-putin-declares-as-european-leaders-confront-him-at-g20&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw14s5dKiVq_Tmq8o5bBLsqI))
 
-**🔴 From Saigon to Supply Chains: Vietnam's Long Journey from War to Electrification - EVWORLD.COM**
-> *Following reunification, Vietnam experienced years of <b>economic</b> hardship under a tightly centralized <b>economy</b>. The Communist Party consolidated&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.evworld.com/article.php%3Fid%3D858%26slug%3D&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw16ighBFAMc3UKfUtt0UWha))
+**🔴 An <b>Economic</b> Strategy for the Gulf in 2027 and Beyond**
+> *What <b>war</b> has failed to impose through military force could well be brought about by rapid <b>economic</b> and geopolitical shifts. Perhaps the greatest&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://mecouncil.org/blog_posts/an-economic-strategy-for-the-gulf-in-2027-and-beyond/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw1tAXOZLNBNcohqiDg4eAnM))
 
 
 ## 🏛 CYBER & TECH
-**🟢 Family Offices Keep Borrowing Capacity In Reserve - Deutsche Bank PB Study**
-> *<b>Geopolitical risks</b> and market volatility ranked lower. Overall borrowing has stayed broadly stable, the bank said, with family offices&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.wealthbriefing.com/posts/family-offices-keep-borrowing-capacity-in-reserve-deutsche-bank-pb-study&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw24jKd23Ril9P_I6t0z9ZMY))
+**🟢 <b>Geopolitics</b> eclipses costs as top 2027 worry for Hong Kong, Singapore businesses: survey**
+> *<b>Geopolitical risks</b> remain the top concern for businesses in Hong Kong and Singapore heading into 2027, with many already feeling the &middot; The findings&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.scmp.com/business/companies/article/3378267/geopolitics-eclipses-costs-top-2027-worry-hong-kong-singapore-businesses-survey&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0sdvHtOdu3jHREJ-SMp-1G))
 
-**🟢 COMMODITIES 2027: <b>Geopolitical</b> tailwinds to buoy Atlantic thermal coal market**
-> *<b>Geopolitical</b> uncertainty, shifting energy policies and supply ... Credit &amp; <b>Risk</b> &middot; Supply Chain &middot; Data &amp; Artificial Intelligence. Featured&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.spglobal.com/energy/en/news-research/latest-news/coal/121526-commodities-2027-geopolitical-tailwinds-to-buoy-atlantic-thermal-coal-market-keeping-buyers-cautious&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3rQQ3qsvIjs2RQoXi9sN5C))
+**🟢 Easing US-Iran tensions to support global credit conditions in 2027: Fitch | World News**
+> *Still, risks that could create further headwinds will remain wide-ranging,&quot; it said in a report on 'Global <b>Geopolitical Risk</b> Outlook 2027'. Also&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.business-standard.com/world-news/easing-us-iran-tensions-to-support-global-credit-conditions-in-2027-fitch-126121600634_1.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3FSdNZfa-x8NQzjE6htNz-))
 
-**🟢 Nvidia at a crossroads: is its AI dominance at <b>risk</b> in 2027? | Al Majalla**
-> *... risk are now issues of extreme interest to US Democrats. ... Still, it reflects growing investor unease over the legal and <b>geopolitical risks</b> facing the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://en.majalla.com/node/334790/infographics/nvidia-crossroads-its-ai-dominance-risk-2027&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3tvpkS9IaeyZoXxkU9ER1x))
+**🔴 Commodity outlook 2027: Between cyclical headwinds and structural tailwinds - Saxo Bank**
+> *... <b>geopolitical risk</b> premiums. Elevated refining margins are likely to cushion the impact of falling crude prices, keeping diesel and other&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.home.saxo/en-mena/content/articles/commodities/commodity-outlook-2027-16122026&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1oPPZZ6XzQ8FMYhH-fIkin))
 
-**🟢 Cyber attacks and <b>geopolitical risk</b> are the new normal for corporate Britain - The Telegraph**
-> *A McKinsey survey found that 72 per cent of bosses viewed <b>geopolitics</b> as the greatest <b>threat</b> to economic growth, more than any other <b>risk</b> – and up&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.telegraph.co.uk/news/2026/12/15/cyber-attacks-and-geopolitical-risk-are-the-new-normal-for/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2m4JGnEJ8NPMuHay4EAvTu))
+**🟢 Kroll Launches National Security Advisory Solutions**
+> *Cybersecurity, privacy and nation-state <b>threat</b> advisory; Counterintelligence, insider-<b>risk</b> and intellectual property protection; <b>Geopolitical</b> and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.kroll.com/en/newsroom/kroll-launches-national-security-advisory-solutions-organizations-navigate-business-risk&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0K4XaVjh6bTlnDrdtBWm4I))
 
-**🔴 <b>Geopolitical</b> tensions, fiscal imbalances pose severe <b>risks</b> to Romania's financial stability - c-bank**
-> *<b>Geopolitical</b> tensions, persistent fiscal and external imbalances, and growing uncertainty over the global economic outlook pose severe <b>risks</b> to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://seenews.com/news/geopolitical-tensions-fiscal-imbalances-pose-severe-risks-to-romanias-financial-stability-c-bank-1306816&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0duvRnzZZWwyJq7VSWc0f9))
+**🔴 Monitoring Turkey: Reserve pressures delay monetary easing - ING Think**
+> *Global commodity prices, particularly oil prices against the current <b>geopolitical</b> backdrop, will remain the key <b>risk</b> factors for PPI and CPI in the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://think.ing.com/articles/monitoring-turkey-reserve-pressures-delay-monetary-easing/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3fYN85yKAGPNEPbkV0LKzo))
 
 
 ## 🏛 GLOBAL ECONOMY
-**🟢 <b>Energy Security</b> Is Key priority&quot;: PM Modi At G20 Summit In Miami - YouTube**
-> *<b>Energy security</b> is a key priority in the <b>world</b> today and the G20 can play an important role in realising our shared vision of it, Prime Minister&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Ds8WQ18cGkRc&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1uq4CZ4WqcuCPwLKP6XabY))
+**🟡 US-Iran Tensions to Ease Global Credit by 2027: Fitch - Rediff Money**
+> *Significant <b>geopolitical risks</b>, including Middle East conflict and trade disruptions, continue to pose headwinds. Past geopolitical shocks, like the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://money.rediff.com/news/market/us-iran-tensions-to-ease-global-credit-by-2027-fitch/60149620261216&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2l83mdHgm6I2IVj2Ml1zfY))
 
-**🟢 Doral Declaration - The White House**
-> *... security of critical infrastructure are essential to <b>global</b> economic stability and <b>energy security</b>. Ensuring the safety of seafarers is vital to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3Jfdpx3pLFWE_Hnx07jBmm))
+**🔴 Oil prices rise on US crude stock draw, Middle East supply <b>risks</b>**
+> *- Renewed regional tensions offset expectations of easing <b>geopolitical risks</b> ... <b>geopolitical risk</b> premiums, while attacks on regional shipping keep oil&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aa.com.tr/en/energy/oil/oil-prices-rise-on-us-crude-stock-draw-middle-east-supply-risks/61573&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3c7Fw-hDapgbECJIrduDTs))
 
-**🟢 G20 summit live: Trump–Xi talks among Day 2 highlights as session under way - Al Jazeera**
-> *China's Xi has told <b>world</b> leaders at the G20 that <b>global energy</b> ... “We believe that <b>global energy</b> supply <b>security</b> can be strengthened&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw379UP5ZA9iua_IJ1MaoxyG))
+**🟢 Further <b>geopolitical</b> shocks could test global credit resilience in 2027 despite easing tensions: Fitch**
+> *Global credit conditions could face fresh pressure from <b>geopolitical</b> shocks in 2027, with <b>risks</b> from the Middle East, Europe, trade restrictions&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aninews.in/news/business/further-geopolitical-shocks-could-test-global-credit-resilience-in-2027-despite-easing-tensions-fitch20261216102803&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0Pe-J4NShjuZG0tPiYmivN))
 
-**🟢 G20 Summit: PM Modi का <b>Energy Security</b> पर बड़ा प्लान, दुनिया को दिए 3 सुझाव - YouTube**
-> *G20 Summit: At the G20 Summit in Miami, Prime Minister Narendra Modi presented India's vision for <b>global energy security</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DzFeS88_soe8&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1FlgD1XV_q9Ipf2c9gjOLW))
+**🟢 Goldman Sachs expects Hormuz disruption to spur <b>global energy</b> investment - Reuters**
+> *... <b>global</b> energy ​investment as countries seek to diversify supplies, expand ‌infrastructure and strengthen <b>energy security</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/business/energy/goldman-sachs-expects-hormuz-disruption-spur-global-energy-investment-2026-12-16/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw00POCUlDUmh4y7PR8CK2f1))
 
-**🔴 G20's <b>Crisis</b> of Relevance - MillenniumPost**
-> *Trade disruptions, rising <b>sovereign debt</b>, volatile energy prices and geopolitical conflicts continue to expose the vulnerabilities of an&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.millenniumpost.in/editorial/g20s-crisis-of-relevance-687085&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw0EqfYqphfve--6GGGORWUh))
+**🟢 Goldman Sachs expects Hormuz disruption to spur <b>global energy</b> investment**
+> *Goldman Sachs forecasts Hormuz disruption to boost <b>global</b> energy investment, oil pipelines, and LNG growth as nations seek <b>energy security</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.globalbankingandfinance.com/goldman-sachs-expects-hormuz-disruption-spur-global-energy/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw13IXXJuVwpTkCPDyOLoQzj))
 
 
 ## 🏛 LEADERSHIP
-**🟢 SDC holds seminar on Syria's future two years after <b>regime change</b> - ANHA**
-> *SDC holds seminar on Syria's future two years after <b>regime change</b> &middot; The Syrian Democratic Council (SDC) held a discussion seminar in the city of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://hawarnews.com/en/sdc-holds-seminar-on-syrias-future-two-years-after-regime-change&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw13HXkK4RtZYmhIU3lOIdtr))
+**🟢 Trump's response on possible exile deal for Cuban leaders draws mixed reactions in South Florida**
+> *... political transition, a Cuban scholar cautioned that removing the island's top leaders would not necessarily result in <b>regime change</b>. During a&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.cbsnews.com/miami/news/trumps-response-on-possible-exile-deal-for-cuban-leaders-draws-mixed-reactions-in-south-florida/%3Fftag%3DCNM-00-10aag7e&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0Tr7mNmTLHzTCJGaHwBA2w))
 
-**🟢 Cuba pays tribute to Nelson Mandela with life-size statue unveiled in Havana - YouTube**
-> *... •576K views &middot; 14:42 &middot; Go to channel Breaking Points. Tucker FLAMES Rubio As Cuba <b>Regime Change</b> Op IMMINENT. Breaking Points. New. 266K views &middot; 27:23....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DJ31aKUtPYHc&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1KlGDLTGXA7OPrhAdfjE37))
+**🟢 Chhattisgarh में Adivasi Andolan की आड़ में '<b>Regime Change</b>' की साज़िश? - YouTube**
+> *AdivasiAndolan #TribalProtest #<b>RegimeChange</b> #AdivasiSamaj #TribalMovement #AdivasiNews #TribalPolitics #BreakingNews #PoliticalNews #HindiNews&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DjJw9QdYo5sM&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw2fbQgo18gsmI5dI4h6Dekt))
 
-**🔴 <b>Rare Earth</b> Mining in Chile Amid Environmental Protests - Havana Times**
-> *The 17 chemical elements known as <b>rare earths</b> are not uncommon, but they are found in deposits that are difficult to exploit, separate and purify....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://havanatimes.org/features/rare-earth-mining-in-chile-amid-environmental-protests/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw2uG0xwYqUYW-kH-pkgopSm))
+**🟢 The big mouths of Donald Trump and Vladimir Putin - The Economist**
+> *He has growled about ending Iranian civilisation and boasted of already having achieved <b>regime change</b>, before musing aloud that he and Israel may&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.economist.com/international/2026/12/15/the-big-mouths-of-donald-trump-and-vladimir-putin&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0k4OBdb_EL-ZGoX5fa838E))
 
 
 ## 🏛 GENERAL UPDATES
-**🟢 The Gray Area Between Business and Power Is Exposing American Industry to <b>Geopolitical Risk</b>**
-> *Published: December 15, 2026. The increasing overlap between business ventures, industrial investments, and levers of <b>geopolitical</b> influence is&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://globalsecurityreview.com/the-gray-area-between-business-and-power-is-exposing-american-industry-to-geopolitical-risk/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0FNOLoK-YWOS-NHXp3T-sZ))
+**🟢 Gold drifts lower as Fed hike bets and <b>geopolitical risks</b> revive USD demand - FXStreet**
+> *Firming Fed hike bets counter Tuesday's mixed US PPI report and weigh on the bullion. <b>Geopolitical risks</b> further underpin the safe-haven buck, which&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fxstreet.com/news/gold-drifts-lower-as-fed-hike-bets-and-geopolitical-risks-revive-usd-demand-202612160417&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3_ULYZr4GhomDR6X4k16nE))
 
-**🟢 Global <b>Geopolitical Risk</b> Outlook 2027 - Fitch Ratings**
-> *Global <b>Geopolitical Risk</b> Outlook 2027. Tue 15 Dec, 2026 - 1:42 PM ET. Geopolitical disruption to global credit conditions is expected to ease in&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fitchratings.com/research/corporate-finance/global-geopolitical-risk-outlook-2027-15-12-2026&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0NflegmPxq-eHTcSWWiuG9))
-
-**🟢 <b>Geopolitical</b> Disruption to Global Credit Eases Under 2027 Base Case - Fitch Ratings**
-> *Related Content: Global <b>Geopolitical Risk</b> Outlook 2027Fitch Ratings-London-15 December 2026: Fitch Ratings expects de-escalating tensions between&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fitchratings.com/research/corporate-finance/geopolitical-disruption-to-global-credit-eases-under-2027-base-case-15-12-2026&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw30_CEhMz3TMpGmnxbXnGJX))
-
-**🟢 APAC CFOs: <b>Geopolitical</b> conflict as the greatest business <b>risk</b> in 2027 - FutureCFO**
-> *CFOs and treasurers in the Asia-Pacific see <b>geopolitical</b> conflict as the greatest <b>risk</b> to their business in 2027, according to a recent study by&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://futurecfo.net/apac-cfos-geopolitical-conflict-as-the-greatest-business-risk-in-2027/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3wkHOpX31-beP8VmsyQpxQ))
+**🟢 When Trump and Xi Dine, Accountability and Alliances Will Be on the Menu | Hudson Institute**
+> *... <b>Indo</b>-<b>Pacific</b> region safe and <b>secure</b> for our common prosperity. America First isn't America alone, after all. There are crucial parts our allies&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.hudson.org/foreign-policy/when-trump-xi-dine-accountability-alliances-will-be-menu-nicholas-snyder&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3q9iL8a0aHS_b7f1lJQQqe))
 
 **🟢 HMCS Regina returns from Operations HORIZON and NEON - Canadian Defence Review**
 > *HMCS Regina returned home, following a six-month deployment to the <b>Indo</b>-<b>Pacific</b> region in support of Operations HORIZON and NEON....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://canadiandefencereview.com/hmcs-regina-returns-from-operations-horizon-and-neon/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2gqcKqrZ0YGTff5EPEWJfd))
+
+**🟢 My Say: <b>Rare earth</b> ambitions must avoid a new dependency - The Edge Malaysia**
+> *Malaysia already hosts one of the world's largest rare earth processing facilities outside China, operated by Australia's Lynas <b>Rare Earths</b> in Gebeng,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://theedgemalaysia.com/node/829664&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw1xUNzoN4gKfzVnx-CDiN0G))
+
+**🟢 Malawi Turns to <b>Rare Earths</b> to Ease Foreign Exchange Crunch**
+> *Malawi is counting on critical mineral exports to alleviate a dollar shortage that has disrupted imports of essential goods such as fuel and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://news.metal.com/newscontent/WGMNS4ALJ3LUQWLAY6QSDZNJMWD2SSDLYKI2E3Y-malawi-turns-to-rare-earths-to-ease-foreign-exchange-crunch&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw0iX9eS76lTVc-vPTk_mkoy))
 
 ---
 *Generated by Avellon Risk Engine v2.0*

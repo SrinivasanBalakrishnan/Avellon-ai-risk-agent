@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 15 December 2026
+**Date:** 16 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Fitch Ratings Revises Global Seaport Outlook to Neutral on Resilient Volumes
+**Source News:** Fitch flags four <b>geopolitical risks</b> to global credit in 2027 - The Economic Times
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Fitch Ratings Revises Global Seaport Outlook to Neutral on Resilient Volumes
+- **The News:** Fitch flags four <b>geopolitical risks</b> to global credit in 2027 - The Economic Times
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Family Offices Keep Borrowing Capacity In Reserve - Deutsche Bank PB Study
+**Source News:** <b>Geopolitics</b> eclipses costs as top 2027 worry for Hong Kong, Singapore businesses: survey
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Family Offices Keep Borrowing Capacity In Reserve - Deutsche Bank PB Study
+- **The News:** <b>Geopolitics</b> eclipses costs as top 2027 worry for Hong Kong, Singapore businesses: survey
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** <b>Energy Security</b> Is Key priority&quot;: PM Modi At G20 Summit In Miami - YouTube
+**Source News:** US-Iran Tensions to Ease Global Credit by 2027: Fitch - Rediff Money
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** <b>Energy Security</b> Is Key priority&quot;: PM Modi At G20 Summit In Miami - YouTube
+- **The News:** US-Iran Tensions to Ease Global Credit by 2027: Fitch - Rediff Money
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** SDC holds seminar on Syria's future two years after <b>regime change</b> - ANHA
+**Source News:** Trump's response on possible exile deal for Cuban leaders draws mixed reactions in South Florida
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** SDC holds seminar on Syria's future two years after <b>regime change</b> - ANHA
+- **The News:** Trump's response on possible exile deal for Cuban leaders draws mixed reactions in South Florida
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
