@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 16 December 2026
+**Date:** 17 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Fitch flags four <b>geopolitical risks</b> to global credit in 2027 - The Economic Times
+**Source News:** #Video_News:-enewed conflict, tensions with #Eritrea and drought put #Ethiopia third ... - Facebook
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Fitch flags four <b>geopolitical risks</b> to global credit in 2027 - The Economic Times
+- **The News:** #Video_News:-enewed conflict, tensions with #Eritrea and drought put #Ethiopia third ... - Facebook
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** <b>Geopolitics</b> eclipses costs as top 2027 worry for Hong Kong, Singapore businesses: survey
+**Source News:** Middle East Daily - MUFG Research
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** <b>Geopolitics</b> eclipses costs as top 2027 worry for Hong Kong, Singapore businesses: survey
+- **The News:** Middle East Daily - MUFG Research
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** US-Iran Tensions to Ease Global Credit by 2027: Fitch - Rediff Money
+**Source News:** Fitch expects lower US-Iran tensions to ease global credit pressures in 2027
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** US-Iran Tensions to Ease Global Credit by 2027: Fitch - Rediff Money
+- **The News:** Fitch expects lower US-Iran tensions to ease global credit pressures in 2027
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Trump's response on possible exile deal for Cuban leaders draws mixed reactions in South Florida
+**Source News:** Attack on Chhattisgarh Assembly | Garjana: <b>Regime change</b> conspiracy using tribals as a shield?
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Trump's response on possible exile deal for Cuban leaders draws mixed reactions in South Florida
+- **The News:** Attack on Chhattisgarh Assembly | Garjana: <b>Regime change</b> conspiracy using tribals as a shield?
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
