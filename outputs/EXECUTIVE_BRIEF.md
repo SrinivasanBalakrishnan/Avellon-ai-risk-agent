@@ -1,94 +1,97 @@
 # AVELLON INTELLIGENCE: DAILY EXECUTIVE BRIEF
-**Date:** 18 December 2026
+**Date:** 19 December 2026
 **Classification:** INTERNAL USE ONLY
 **Focus:** Global Risk & Strategic Opportunity
 
 ---
 ## ⚓ CRITICAL CHOKEPOINTS (Daily Scan)
-- **Strait of Hormuz** (Risk Score: 27.0)
+- **Bab el-Mandeb (Red Sea)** (Risk Score: 16.5)
+- **Strait of Hormuz** (Risk Score: 7.0)
 - **Taiwan Strait** (Risk Score: 3)
-- **Bab el-Mandeb (Red Sea)** (Risk Score: 1)
-- **Panama Canal** (Risk Score: 1)
+- **Panama Canal** (Risk Score: 2)
 
 ---
 
 ## 🏛 GEOPOLITICS
-**🟡 India seeks boost to <b>energy security</b> in landmark trade deals with EU and US**
-> *Climate Home News is an award-winning independent digital publication reporting on the <b>international</b> politics of the climate crisis. News &middot; Clean&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.climatechangenews.com/2026/12/18/india-seeks-boost-to-energy-security-in-landmark-trade-deals-with-eu-and-us/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2-av9WwvwETJ6_fXq5SFRe))
+**🔴 Canada's Reko Diq dilemma: From Proxy Wars to a New Regional Security Crisis**
+> *For Canada, Reko Diq is a reminder that commercial investment and <b>geopolitical risk</b> cannot be treated as separate considerations. Barrick's&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://opencanada.org/canadas-reko-diq-dilemma-from-proxy-wars-to-a-new-regional-security-crisis/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2kh2dh_sm_QmCLxYWPUqRr))
 
-**🟡 Soaring LNG Prices Push <b>Global</b> Coal Demand Toward Another Record High | OilPrice.com**
-> *... <b>Energy</b> Markets and <b>Security</b> Shinichi Kihara. By Tsvetana Paraskova for Oilprice.com. More Top Reads From Oilprice.com. India's Reliance Joins $7.5&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1KHgHU7sDWxJRxI4Cn7OCs))
+**🟢 1. Introduction - Climate change and Nordic security: <b>risks</b>, interdependencies and strategic ...**
+> *... <b>geopolitical</b> threats <b>risks</b> obscuring the systemic character of climate <b>risk</b>. Drawing on the assessment, they emphasized that climate impacts&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://pub.norden.org/temanord2026-547/1-introduction.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3xMkjWWfmuOwlI-wju7BOT))
 
-**🔴 2026 was supposed to be year of declining coal use. Instead, it hit record 8.9 billion metric tons**
-> *... <b>International</b> Energy Agency report released Thursday. The agency, a ... “The Iran War is a reminder that <b>energy security</b> depends on what&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw36cBm1HzU3gjhUc3F18KYu))
+**🟢 1. Introduction - Climate change and Nordic <b>security</b>: risks, interdependencies and strategic ...**
+> *<b>Energy security</b> also depends on <b>global</b> fuel and equipment supply chains, including oil products used in transport, traded gas and refined fuels in&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://pub.norden.org/temanord2026-547/1-introduction.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3xMkjWWfmuOwlI-wju7BOT))
 
-**🔴 Iran's Biggest Hormuz Assault Hits Multiple Tankers in Record Strike Wave - YouTube**
-> *... economic crisis, warning that US <b>economic warfare</b> is causing severe hardship, unemployment and damage to critical infrastructure. With oil prices&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DQtpYefdA8HI&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw2BUBa884UnJ_mvoDB09gpe))
+**🟢 <b>Global Energy</b> Metals Announces Results of Annual General and Special Meeting, Provides ...**
+> *With growing recognition of uranium's role in nuclear power generation, North American <b>energy security</b> and the increasing demand for reliable&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thenewswire.com/press-releases/1AlpFZReO-global-energy-metals-announces-results-of-annual-general-and-special-meeting-provides-2026-year-end-update-and-outlines-strategic-priorities-for-2027.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1z4M6P5Zee5Nb0g16bmj6m))
 
-**🔴 <b>Economic war</b> 'more dangerous, more complex' than military conflict: Iranian president**
-> *“This <b>war</b> is more dangerous, more complex and quieter than military <b>warfare</b>. Its sound is the <b>economic</b> hardships, imbalances and unemployment&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.muslimnetwork.tv/economic-war-more-dangerous-more-complex-than-military-conflict-iranian-president/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw0eDpdNYmA01o4qQu5YEGFC))
+**🔴 Wars see Europe “<b>energy security</b>, affordability take centre stage” - montelnews**
+> *“It's not just about the wars in the Middle East and Ukraine but a profound transformation of the <b>global</b> order,” said Andres Cala, senior geopolitical&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.montelnews.com/news/wars-see-europe-energy-security-affordability-take-centre-stage/3531008&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3rtyzkAggkq1BTo873g6SP))
 
 
 ## 🏛 CYBER & TECH
-**🔴 Brent crude may remain at USD 80-90 a barrel through 2027, fall below USD 80 only in Q4**
-> *&quot;<b>Geopolitical risks</b> to delay price normalisation,&quot; the report said, pointing to continued uncertainty around the Middle East conflict and the risk&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aninews.in/news/business/brent-crude-may-remain-at-usd-80-90-a-barrel-through-2027-fall-below-usd-80-only-in-q4-icici-report20261218075637/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2uEAGh5_mAOG4kfuIKb72o))
+**🟢 Pro-growth Budget, resilient earnings to drive Indian markets in 2027 despite <b>geopolitical</b> turmoil**
+> *Crude oil prices have eased from peaks but normalisation is slow with escalation <b>risks</b> remaining, while AI investment continues despite some unwinding&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aninews.in/news/business/pro-growth-budget-resilient-earnings-to-drive-indian-markets-in-2027-despite-geopolitical-turmoil-ajay-bagga20261218150733/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0OI-ZNKm6DlaXNlSQfJfmG))
 
-**🔴 Oil slips but Middle East tanker attacks reboot <b>risk</b> premium - CNBC**
-> *&quot;At this stage the attacks appear to be adding to the <b>geopolitical risk</b> premium rather than causing material disruption to flows through the Strait of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.cnbc.com/2026/12/18/oil-price-today-wti-brent-hormuz.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw20Ss-24-Pyb91LRXyEIDCB))
+**🔴 Why Disputes <b>Risk</b> Is Rising – And What You Can Do About It | JD Supra**
+> *... <b>geopolitical</b> tension increases, creating a concomitant rise in litigation. ... Regulatory change is underway across numerous key sectors, driven by AI&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.jdsupra.com/legalnews/why-disputes-risk-is-rising-and-what-8387775/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1d6saRp9_xkfljWYAUNNxf))
 
-**🟢 Commodities Update December 2026 - Westpac IQ**
-> *Brent also fell sharply (-12.3%mth) as the <b>geopolitical risk</b> premium unwound, while copper declined 9.5%mth amid the broader AI sell-off. Gold&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.westpaciq.com.au/economics/2026/12/commodities-update-december-2026&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3NLw41gj2-xxbmM-bbmtGo))
+**🔴 Oil Prices Pull Back After Two-Day Rally but Remain on Track for Weekly Gains Amid Middle ...**
+> *Increasing attacks against commercial vessels in the Middle East continue to support <b>geopolitical risk</b> premiums. The escalating threat to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://energynow.com/2026/12/oil-prices-pull-back-after-two-day-rally-but-remain-on-track-for-weekly-gains-amid-middle-east-supply-risks/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw33jmXfbJuFGk1-DnBb-o5i))
 
-**🟡 Oil Prices Dip as Middle East Tanker Attacks Raise <b>Risk</b> Premium**
-> *Oil prices fall but post weekly gains as Iran's attacks on Middle East tankers stir supply concerns and increase the <b>geopolitical risk</b> premium....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.globalbankingandfinance.com/oil-slips-middle-east-tanker-attacks-reboot-risk-premium/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw00OsLGDYspI7K7JHN2GhCu))
+**🟢 Six Big Climate Questions To Watch for in 2027 - TIME**
+> *... next year, from AI and record global temperatures to U.S. climate policy and <b>global energy security</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://time.com/article/2026/12/18/climate-trends-to-watch-2027/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1yMBm97Wxt1RY-66P4zrTv))
 
-**🟡 Geopolitical Risks Escalate Again, Crude Oil Futures Surge on Thursday - Sunsirs**
-> *Sunsirs: <b>Geopolitical Risks</b> Escalate Again, Crude Oil Futures Surge on Thursday,WTI crude oil,Energy....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.sunsirs.com/commodity-news/petail-38565.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw25VpuskMVwmg3qyhAMETmr))
+**🟢 What's Next for U.S. <b>Energy</b> Diplomacy After the NDAA Setback? - CSIS**
+> *The energy market and supply chain disruptions of 2026 have underscored the importance of <b>international</b> engagement to U.S. <b>energy security</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.csis.org/analysis/whats-next-us-energy-diplomacy-after-ndaa-setback&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2caamR4-7G5zgFp2HzoOPL))
 
 
 ## 🏛 GLOBAL ECONOMY
-**🟢 Oil Declines; Market Caught Between <b>Geopolitical Risk</b>, Rising Supply - WSJ**
-> *Oil Declines; Market Caught Between <b>Geopolitical Risk</b>, Rising Supply. Dec. 17, 2026 8:29 pm&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1CgkdU8MeW0QDzKTezKxwi))
+**🟡 Q&amp;A: Three Big Questions Shaping Global Markets in 2027 - OpenMarkets - CME Group**
+> *... <b>geopolitical risk</b> premium comes out of the market. On the other hand, if the conflict continues or escalates, the market is much more exposed than&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.cmegroup.com/openmarkets/economics/2026/QA-Three-Big-Questions-Shaping-Global-Markets-in-2027.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0oQZ2IlF8HE12jTFi5qS3j))
 
-**🟡 Crude Oil Prices Jump as Iran Tanker Strikes Escalate in Hormuz - CMB News**
-> *Crude oil prices are rising as markets rapidly reprice <b>geopolitical risk</b> after Iran hit at least eight oil tankers across the Middle East in the past&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://commodity-board.com/crude-oil-prices-jump-as-iran-tanker-strikes-escalate-in-hormuz&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2ZwJNP9U6OATcA7VOlqUZ8))
+**🟢 China +1 Strategy: 5 Best Practices for Sourcing Shifts - The National Law Review**
+> *For many companies, moving production out of China is one of the most discussed responses to tariff volatility and broader <b>geopolitical risk</b>. But&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://natlawreview.com/article/five-checks-moving-production-out-china&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1i6cPf8KC-rH5yPxvuiba4))
 
-**🟢 The Unexpected Solar Champions of 2026: Romania, Nigeria and the Philippines**
-> *Imports to Southeast Asia reached 120 gigawatts, up 50% year-on-year. The numbers exclude re-exports. Taking <b>energy security</b> into their own hands....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://energyandcleanair.org/unexpected-solar-champions-of-2026/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2aVqH_l9qspUTryI9QMJq6))
+**🟢 Singapore, Canada step up cooperation in <b>energy security</b>, emerging technologies**
+> *The move formed part of Singapore's efforts to expand <b>international</b> cooperation, diversify supply sources and safeguard economic <b>security</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://en.vietnamplus.vn/singapore-canada-step-up-cooperation-in-energy-security-emerging-technologies-post357444.vnp&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3g9twxGeRteyj3fP0haLk9))
 
-**🔴 <b>Global</b> coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA**
-> *<b>Global</b> coal demand is set to rise slightly in 2026 after disruptions to <b>energy</b> ... <b>Energy</b> Markets and <b>Security</b> Shinichi Kihara. “Coal demand could start&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0yIhEGmOTTU4Brzz0wGFam))
+**🟢 <b>Energy</b> reforms to restore public control to bring down bills - GOV.UK**
+> *Department for <b>Energy Security</b> and Net Zero and The Rt Hon Miatta Fahnbulleh MP ... <b>global</b> energy price shocks. As a cost-of-living government, the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1VptApPcHHmXE3zvj0WkrD))
 
-**🟢 Off Guangdong a 16 MW turbine floats on steel cables above an oilfield, and its electricity ...**
-> *A <b>tension</b> leg platform works the opposite way, moored to the seafloor by ... Typhoons form routinely in the <b>South China Sea</b>, so the structure&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://energiesmedia.com/16-mw-turbine-floats-oilfield-crude/&ct=ga&cd=CAIyGmQxMDEzNWQyYThlOGM3NmE6Y29tOmVuOklO&usg=AOvVaw0vSJ6vy3YuUeqIOJ3696Dg))
+**🟢 Critical Minerals and <b>Energy Security</b>: Insights from CRU's Washington Seminar**
+> *Analysis and data to navigate technological change. ... Comprehensive coverage of <b>global</b> fertilizer markets. ... Transparent data and insight for markets&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.crugroup.com/en/about-us/news/2026/critical-minerals-and-energy-security-insights-from-cru-s-washington-seminar/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2XzPwvngOjnEBZ4PhMWi_V))
 
 
 ## 🏛 LEADERSHIP
-**🟡 Anträge zur Situation in Georgien erörtert - Deutscher Bundestag**
-> *Antrag der AfD. Die AfD-Fraktion wendet sich gegen eine „<b>Regime</b>-<b>Change</b>-Politik in Georgien“ und hat dazu einen Antrag (&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-georgien-1244654&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw3Pczf9vbAtzFA0dse8DziD))
+**🟢 DND eyes closer defense ties as Japan revises <b>security</b> policies - Global News**
+> *... <b>security</b> policy documents amid shared <b>security</b> challenges in the <b>Indo</b>-<b>Pacific</b>. Defense Secretary Gilberto Teodoro Jr. welcomed on Saturday the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://globalnation.inquirer.net/353196/dnd-eyes-closer-defense-ties-as-japan-revises-security-policies&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3AYqHPrkkSzvASbzZzZjTh))
 
-**🟡 Petrogenesis and geological significance of the basalts from the Jizhong depression, North ...**
-> *Analysis of <b>rare earth</b> and trace <b>elements</b>. <b>Rare earth</b> and trace <b>element</b> analyses were performed using an ICAP QC inductively coupled plasma mass&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.nature.com/articles/s41598-026-84494-z&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw3kKGZWB33w8L0x9HoLNjxb))
+**🟡 China says Japan's <b>security</b> strategy overhaul violates defense-oriented policy**
+> *<b>Asia</b> - <b>Pacific</b>. China says Japan's <b>security</b> strategy overhaul violates ... Japan announced the revisions earlier in the day to three documents: the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aa.com.tr/en/asia-pacific/china-says-japan-s-security-strategy-overhaul-violates-defense-oriented-policy/4164134&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw34nOo5jmfP2Rc3CW-5wBOH))
 
-**🟢 South Korea plans $8.2m shipbuilding subsidies to develop <b>Arctic shipping</b> - Portnews**
-> *... <b>Arctic Route</b> Committee in Busan on 17 December. The government plans to extend trials to different vessel types and <b>routes</b>, provide policy&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://en.portnews.ru/news/401061/&ct=ga&cd=CAIyGmY2ZjM2ZDQ0ZDliYWRmYWE6Y29tOmVuOklO&usg=AOvVaw3pFeh0ijAh47x2gDgtdUUa))
+**🟢 Trump predicts very dramatic events in Cuba in next 2 years - A News**
+> *... <b>regime change</b> in the communist nation. AFP WORLD. Published December 19,2026 02:23 AM. Subscribe. TRUMP PREDICTS VERY DRAMATIC EVENTS IN CUBA IN NEXT&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.anews.com.tr/world/2026/12/18/trump-predicts-very-dramatic-events-in-cuba-in-next-2-years&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw2iaU8pfCV-S7Q_nP1hCaCN))
+
+**🟢 Investing in climate <b>resilience</b> - LSBR**
+> *... <b>Logistics</b> Education &amp; Teaching. © 2026 London School of Business and Research Limited. All Rights Reserved. Terms and Conditions | Privacy Policy&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.lsbr.uk/news/investing-in-climate-resilience&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw2pahEVmUCDEwEwhUvtk_UA))
 
 
 ## 🏛 GENERAL UPDATES
-**🟢 China's new measures to promote global yuan use - Reuters**
-> *... and finance to reflect the size of its economy, cut its reliance on the dollar and ​limit its exposure to <b>geopolitical risks</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/sustainability/boards-policy-regulation/chinas-new-measures-promote-global-yuan-use-2026-12-17/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw32rty3D2oTdW9ZkVVWyt5n))
+**🟢 Companies say <b>geopolitical risks</b> are costing them money, yet few have anyone monitoring them**
+> *According to a McKinsey survey of more than 200 senior executives, eight in ten say the <b>geopolitical</b> environment has negatively affected their&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.escudodigital.com/en/experts/opinion/companies-say-geopolitical-risks-are-costing-them-money-yet-few-have-anyone-monitoring-them.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw28Mye01PcbHmVcUF6Xar7e))
 
-**🟡 Closing the Chinese-Visa Loophole in the Northern Mariana Islands: A Clear U.S. National ...**
-> *... <b>Indo</b>–<b>Pacific security</b>. Chinese nationals have exploited access to the CNMI for suspected espionage, illegal migration, drug trafficking, birth&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.heritage.org/china/report/closing-the-chinese-visa-loophole-the-northern-mariana-islands-clear-us-national&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1sG4oVwnj-BoCamQ9adGT_))
+**🟢 <b>Geopolitical Risk</b> Brief: December 2026 | S&amp;P Global**
+> *Israel's new Eisenkot government improves stability and lowers Iran strike <b>risk</b>, while an AfD-led Saxony-Anhalt government tests Germany's&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/geopolitical-risk-brief-december-2026&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw305NFqxMspNEG9xX7Pkxq0))
 
-**🟢 US PACOM Commander Hosts Republic of Korea Minister of National Defense**
-> *Following the ceremony, Adm. Paparo and Minister Kang held an office call to discuss the <b>security</b> environment in the <b>Indo</b>-<b>Pacific</b> region and reaffirm&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.pacom.mil/Media/News/News-Articles/Article/4681339/us-pacom-commander-hosts-republic-of-korea-minister-of-national-defense/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2MQIPJXEEUyvUZOcw-A5rG))
+**🟢 Year in Review: Looking Back at Our 2026 Top <b>Risk</b> Predictions | Steptoe**
+> *Year in Review: Looking Back at Our 2026 Top Risk Predictions. Authors. Anni Coonan, Chris Dantes, Carter Spahn. <b>Geopolitical Risks</b>. Overview. In&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.steptoe.com/en/news-publications/stepwise-risk-outlook/year-in-review-looking-back-at-our-2026-top-risk-predictions.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw02Pi2nUr_bUPd1ehcFiJZc))
 
-**🔴 Eastern <b>European</b> Block Party - PEI Private Equity**
-> *“Poland is the star of the region,” he says, citing the economic growth that continued even during the worst of the recent global <b>financial crisis</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.privateequityinternational.com/eastern-european-block-party/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw2lo7pxjGiZ6UTcOiFk6iJ2))
+**🟢 Kishida's Razor: Why the Black Sea Matters for Japan's <b>Security</b> - The Japan News**
+> *... Asia tomorrow.” <b>Security</b> in the Euro-Atlantic region and the <b>Indo</b>-<b>Pacific</b> is interconnected. Indeed, developments in Eastern Europe could be a&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://japannews.yomiuri.co.jp/editorial/outside-contributors/20261219-364790/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2Ipd82Zwy1EDlYWR-oC4CW))
 
-**🟢 Realignment in the US, Reshuffling in Israel: 2026 in Review - Jewish Currents**
-> *And so <b>changing</b> the <b>government</b> is not going to <b>change</b> many Americans' opinions, even if it's going to <b>change</b> how some of their elected officials&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://jewishcurrents.org/realignment-in-the-us-reshuffling-in-israel-2026-in-review&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw34gPosWDlVPtg82Hh0m4Jo))
+**🟢 Drones, arms exports: What's in Japan's new national <b>security</b> strategy? - Al Jazeera**
+> *On Friday, Japan approved revisions to its <b>security</b> strategy documents, including a sharp increase in defence spending ... <b>Asia Pacific</b> &middot; Europe &middot; Latin&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1Oc8CEcDOzp5z9D094f4FF))
 
 ---
 *Generated by Avellon Risk Engine v2.0*

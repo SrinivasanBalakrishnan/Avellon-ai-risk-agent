@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 18 December 2026
+**Date:** 19 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** India seeks boost to <b>energy security</b> in landmark trade deals with EU and US
+**Source News:** Canada's Reko Diq dilemma: From Proxy Wars to a New Regional Security Crisis
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** India seeks boost to <b>energy security</b> in landmark trade deals with EU and US
+- **The News:** Canada's Reko Diq dilemma: From Proxy Wars to a New Regional Security Crisis
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Brent crude may remain at USD 80-90 a barrel through 2027, fall below USD 80 only in Q4
+**Source News:** Pro-growth Budget, resilient earnings to drive Indian markets in 2027 despite <b>geopolitical</b> turmoil
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Brent crude may remain at USD 80-90 a barrel through 2027, fall below USD 80 only in Q4
+- **The News:** Pro-growth Budget, resilient earnings to drive Indian markets in 2027 despite <b>geopolitical</b> turmoil
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** Oil Declines; Market Caught Between <b>Geopolitical Risk</b>, Rising Supply - WSJ
+**Source News:** Q&amp;A: Three Big Questions Shaping Global Markets in 2027 - OpenMarkets - CME Group
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Oil Declines; Market Caught Between <b>Geopolitical Risk</b>, Rising Supply - WSJ
+- **The News:** Q&amp;A: Three Big Questions Shaping Global Markets in 2027 - OpenMarkets - CME Group
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Anträge zur Situation in Georgien erörtert - Deutscher Bundestag
+**Source News:** DND eyes closer defense ties as Japan revises <b>security</b> policies - Global News
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Anträge zur Situation in Georgien erörtert - Deutscher Bundestag
+- **The News:** DND eyes closer defense ties as Japan revises <b>security</b> policies - Global News
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
