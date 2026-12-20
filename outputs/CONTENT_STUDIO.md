@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 19 December 2026
+**Date:** 20 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Canada's Reko Diq dilemma: From Proxy Wars to a New Regional Security Crisis
+**Source News:** Central bank gold reserves: sanctions <b>risk</b> and the dollar | CEO Magazine Poland
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Canada's Reko Diq dilemma: From Proxy Wars to a New Regional Security Crisis
+- **The News:** Central bank gold reserves: sanctions <b>risk</b> and the dollar | CEO Magazine Poland
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Pro-growth Budget, resilient earnings to drive Indian markets in 2027 despite <b>geopolitical</b> turmoil
+**Source News:** US inflation test and West Asia tensions to drive commodities in Christmas-shortened week
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Pro-growth Budget, resilient earnings to drive Indian markets in 2027 despite <b>geopolitical</b> turmoil
+- **The News:** US inflation test and West Asia tensions to drive commodities in Christmas-shortened week
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** Q&amp;A: Three Big Questions Shaping Global Markets in 2027 - OpenMarkets - CME Group
+**Source News:** Natural Resources and <b>Geopolitical Risk</b> Impact on Energy Security Risk: The Role of ... - EBSCO
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Q&amp;A: Three Big Questions Shaping Global Markets in 2027 - OpenMarkets - CME Group
+- **The News:** Natural Resources and <b>Geopolitical Risk</b> Impact on Energy Security Risk: The Role of ... - EBSCO
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** DND eyes closer defense ties as Japan revises <b>security</b> policies - Global News
+**Source News:** Israel to prioritize Iran's enriched uranium over <b>regime change</b>, Eisenkot adviser says
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** DND eyes closer defense ties as Japan revises <b>security</b> policies - Global News
+- **The News:** Israel to prioritize Iran's enriched uranium over <b>regime change</b>, Eisenkot adviser says
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
