@@ -1,96 +1,92 @@
 # AVELLON INTELLIGENCE: DAILY EXECUTIVE BRIEF
-**Date:** 20 December 2026
+**Date:** 21 December 2026
 **Classification:** INTERNAL USE ONLY
 **Focus:** Global Risk & Strategic Opportunity
 
 ---
 ## ⚓ CRITICAL CHOKEPOINTS (Daily Scan)
-- **Bab el-Mandeb (Red Sea)** (Risk Score: 4.5)
-- **Taiwan Strait** (Risk Score: 2)
-- **Malacca Strait** (Risk Score: 1)
+- **Strait of Hormuz** (Risk Score: 24.0)
+- **Bab el-Mandeb (Red Sea)** (Risk Score: 9.0)
 
 ---
 
 ## 🏛 GEOPOLITICS
-**🟡 Central bank gold reserves: sanctions <b>risk</b> and the dollar | CEO Magazine Poland**
-> *A four-decade study of 37 central banks finds that <b>geopolitical risk</b> increases gold's appeal, especially in countries less politically aligned&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://ceo.com.pl/en/central-bank-gold-reserves-sanctions-dollar-68290/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2FX8wmV3TEYEzCAsCFYGT0))
+**🔴 EUR/USD Price Forecast: Hangs near March 2025 low, seems vulnerable below 1.0700**
+> *Fed hike bets and <b>geopolitical risks</b> could limit USD losses, warranting caution for bullish traders. The technical setup further warrants caution&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.tmgm.com/en-in/analysis/market-news/article/eur-usd-price-forecast-hangs-near-march-2025-low-seems-vulnerable-below-10700-202612210307&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0Z5VP3mRm_-WD6naMidR-r))
 
-**🟡 With four documents, Takaichi government designs Fortress Japan - Asia Times**
-> *Accordingly, if <b>geopolitical risks</b>, including in contingencies, disrupt ... risk. Japan must anticipate these various risks and strategically&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://asiatimes.com/2026/12/with-four-documents-takaichi-government-designs-fortress-japan/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw20pl2wrpFrGQwqxDMhshP5))
+**🟢 Diplomatic Bluebook ｜ 4 Economic <b>Security</b> - Ministry of Foreign Affairs of Japan**
+> *... <b>global energy security</b>. (D) Energy Charter Treaty. The Energy Charter Treaty (ECT) is a multilateral treaty that entered into force in April 1998&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.mofa.go.jp/policy/other/bluebook/2026/en_html/chapter3/c030304.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2xqn69_w5lSVRTsmsJfzZn))
 
-**🔴 <b>Geopolitics</b> fuels global commodity shocks - Arab News**
-> *Food is one commodity market where there are growing signals of forward <b>risks</b>. Andrew Hammond. The World Bank estimates that a 1 percent drop in oil&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.arabnews.com/opinion/geopolitics-fuels-global-commodity-shocks-3017040&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1Arzlusmr7PvgcyXbA3xui))
+**🔴 Ukraine Changed the Rules of <b>War</b> in 2026 – How the Course of Hostilities Will Change in 2027**
+> *... <b>war</b> back onto the aggressor's territory, leading to Russia's <b>economic</b> exhaustion. In 2026, Ukraine once again revised its concept of modern <b>warfare</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://24tv.ua/en/ukraine-changed-the-rules-of-war-in-2026-how-the-course-of-hostilities-will-change-in-2027-forecasts-and-assessments_n3225902&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw0qS3aOGuUpxUGhdAZlFIIH))
 
-**🔴 The 10 Biggest <b>Energy</b> Stories Of 2026 - Forbes**
-> *1. The Iran War Triggered A <b>Global Energy</b> Crisis &middot; 2. Diesel Prices Became A Major Economic Headwind &middot; 3. U.S. Oil Production Set Another Record &middot; 4....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.forbes.com/sites/rrapier/2026/12/19/the-10-biggest-energy-stories-of-2026/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2LFQ3aMBaLcutpbRiaVRhb))
+**🟡 Iran imported gold at start of conflict in preparation for weathering <b>economic</b> blockade**
+> *... <b>war</b> with the United States and Israel, The New York Times reported on Thursday. According to the NYT, the Iranian regime, oil companies, and other&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/middle-east/iran-news/article-918829&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw2lyIm3vJhAOJPI_7QEpy4w))
 
-**🟢 Morocco's Reverse-Flow Strategy: From <b>Energy Security</b> to Industrial Sovereignty**
-> *Since June 2022, Morocco has purchased liquefied natural gas (LNG) on <b>international</b> markets, regasified cargoes at Spanish coastal terminals, and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.indrastra.com/2026/12/moroccos-reverse-flow-strategy-from.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1hNO7eIn7s66JSZ0sRJDMS))
+**🟡 The <b>War</b> of the Machines: 2026–2075. The Industrialization of Death**
+> *The United States, China, Russia, the European Union, and India represent five major centers of <b>economic</b>, technological, and strategic power....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.pressenza.com/2026/12/the-war-of-the-machines-2026-2075-the-industrialization-of-death/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw3aPU3bY0USsH_aASLvWAJu))
 
 
 ## 🏛 CYBER & TECH
-**🔴 US inflation test and West Asia tensions to drive commodities in Christmas-shortened week**
-> *This created conflicting forces for gold, as <b>geopolitical</b> uncertainty supported safe-haven demand while inflation <b>risks</b> reinforced dollar and yield&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/news/business/commodities/us-inflation-test-and-west-asia-tensions-to-drive-commodities-in-christmas-shortened-week-14107698.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0Gx_mJAMcdO7s_k55bfO5u))
+**🟢 Oil Advances for Fourth Day as Vessels, Port Targeted in Mideast - Bloomberg.com**
+> *The recent escalation serves as a reminder that the <b>geopolitical risk</b> premium can return to oil prices, with a sustained rally requiring evidence of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw37OYen8sXodarh47wn9fs5))
 
-**🟢 Eight countries call for secure navigation through #Bab_al_Mandeb amid #Red_Sea tensions watch**
-> *This is an educational animated video posted in August 2026 by Globe Tales explaining the <b>geopolitical risk</b> of the Bab-el-Mandeb Strait closing....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/AddisstandardEng/videos/video_news-eight-countries-call-for-secure-navigation-through-bab_al_mandeb-amid/29574815315503227/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2Pxs9LbO0JuNbzRfVhlvHd))
+**🔴 Oil prices up as Middle East attacks stoke supply uncertainty | The State**
+> *The recent escalation in attacks on tankers serves as a reminder that the <b>geopolitical risk</b> ... risks to vessels crossing the Strait of Hormuz....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thestate.com/news/nation-world/national/article318656307.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2JpzjuvErrlXBGoFnu0q0g))
 
-**🟡 Project Vault: A Blunt Tool for a Precise Problem - THE INTERNATIONAL AFFAIRS REVIEW**
-> *Thomas Vedder is a second-year <b>International</b> Science and Technology Policy Master's student with a concentration in <b>energy security</b> and managing&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.iar-gwu.org/blog/project-vault-thomas-vedder&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0ZI9tz-RC3tiZp1I3FHf0B))
+**🟢 Canadian Dollar extends recovery from March 2025 amid higher oil prices, softer USD**
+> *Oil prices preserve recovery gains amid <b>geopolitical risks</b>, underpinning the Loonie. The risk-on mood weighs on the safe-haven USD, contributing to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.tmgm.com/en/analysis/market-news/article/canadian-dollar-extends-recovery-from-march-2025-amid-higher-oil-prices-softer-usd-202612210213&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2uS-Y-CUahzQ453da-zuPD))
 
-**🟢 U.S. &quot;Welcomes&quot; Japan's New <b>Security</b> Documents: Spokesman | JIJI PRESS**
-> *... <b>security</b> and reinforcing the U.S.-Japan alliance, the cornerstone of peace and <b>security</b> in the <b>Indo</b>-<b>Pacific</b>,” he said. The United States commends&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://jen.jiji.com/japan/politics/2026122000163/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1dQK17xqqlTiyWFwzxMebN))
+**🟢 Asia Pacific businesses embed AI to manage <b>geopolitical risk</b> and rising raw material prices**
+> *Nine in ten Asia Pacific (APAC) companies (91%) report a moderate or strong impact from <b>geopolitics</b> on their supply chains, compared with no more&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://asianews.network/asia-pacific-businesses-embed-ai-to-manage-geopolitical-risk-and-rising-raw-material-prices/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2VUuoGVlBpou5gcdSIIZDF))
 
-**🟢 U.S. &quot;Welcomes&quot; Japan's New <b>Security</b> Documents: Spokesman - Nippon.com**
-> *... <b>security</b> and reinforcing the U.S.-Japan alliance, the cornerstone of peace and <b>security</b> in the <b>Indo</b>-<b>Pacific</b>,&quot; he said. The United States commends&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.nippon.com/en/articles/-/59259&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw38yuCX-6ApC8v1BuLJye_2))
+**🟢 Oil Exports through Hormuz Have Rebounded, At A Cost | OilPrice.com**
+> *Despite forecasts of a substantial oil glut in 2027, persistent <b>geopolitical risks</b> are keeping a floor under oil prices and shipping rates. Strait of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3_Z-B1vKL2uTbABwJ-wevz))
 
 
 ## 🏛 GLOBAL ECONOMY
-**🟢 Natural Resources and <b>Geopolitical Risk</b> Impact on Energy Security Risk: The Role of ... - EBSCO**
-> *... <b>geopolitical risk</b>, CO2 emissions, and renewable energy consumption. Foreign direct investment is negatively associated with the energy security&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ebsco.com/articles/economics/asn-194139420/natural-resources-and-geopolitical-risk-impact-on-energy-security-risk-the-role-of-renewable-energy-consumption-and-foreign-direct-investment/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0h5DkkoTL2F8tYZSJtAf2Z))
+**🟢 Geopolitical Risks Profoundly Impact the Global Natural Gas Market - SunSirs**
+> *While climatic factors might mitigate the negative impact of <b>geopolitical risks</b> on natural gas supply, they could also trigger significant volatility&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.sunsirs.com/commodity-news/petail-38603.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3wlpRRlVQMuJ9pk5ZGJK_n))
 
-**🟢 When prospects of peace in Middle East become a <b>threat</b> to oil prices - Northlines**
-> *The global oil market is undergoing a remarkable reversal in its perception of <b>geopolitical risk</b>. For much of 2026, every additional barrel of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://thenorthlines.com/when-prospects-of-peace-in-middle-east-become-a-threat-to-oil-prices/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1IVotQwipBNVqg8RMSlA8y))
+**🟢 Interview: China shows <b>world</b> how to build massive <b>energy</b> system at speed and scale**
+> *This is a path that massively enhances <b>energy security</b> and independence ... Buckley cited data from <b>global</b> energy think tank Ember showing&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://en.people.cn/n3/2026/1221/c90000-20531282.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2-nmdcaI1tTH3kg_KDpi5m))
 
-**🔴 'Every Euro Funds Bombs!': EU Lawmakers Launch Furious Attack on Russian <b>Energy</b>**
-> *... <b>global</b> economy updates, and market insights. Connect with us: On ... <b>Security</b> Fears Over Russia. The Financial Express. New. No views &middot; 21:38....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DH6zIRYPUgnU&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0DVMHn5FxtStl1NfR-mj_S))
+**🔴 US stress builds as housing slumps and inflation persists, prompting hard-asset and ...**
+> *Stress signals are accumulating across the US economy. Existing home sales have fallen back to Global <b>Financial Crisis</b> lows and are running at&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.vtmarkets.com/en-ca/live-updates/us-stress-builds-as-housing-slumps-and-inflation-persists-prompting-hard-asset-and-hedging-strategies/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw3h4Ps-tdBUpEbnOM5MyAbr))
 
-**🟢 Genesis on building <b>energy security</b> and resilience - Upstream**
-> *As the <b>global energy</b> system faces increasing geopolitical volatility, rising demand, and the transition to lower-carbon solutions, the ability to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.upstreamonline.com/sponsored-content/genesis/genesis-on-building-security-and-resilience/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3VBzlqYNEUQzcmt0VW5v8G))
+**🟡 Europe's economic <b>crisis</b>: beyond the numbers, the question of the model**
+> *This is why the European <b>crisis</b> cannot be understood simply by looking at <b>national debt</b> levels, annual growth rates, or isolated competitiveness&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.nuovogiornalenazionale.com/europes-economic-crisis-beyond-the-numbers-the-question-of-the-model/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw0vMHMfc0aZJWwEwbaFXsqM))
 
-**🟢 Mark your calendar: The 13th China and Globalization Forum - Pekingnology**
-> *... <b>global</b> economic growth, <b>energy security</b> and technological innovation into renewed focus. ... • Enterprise Going <b>Global</b>: Strategies for <b>International</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.pekingnology.com/p/mark-your-calendar-the-13th-china&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw08UkPkA86EuNZwsfAG2x8b))
+**🟡 Is the Abdullah Fiefdom Over? - Kashmir Images**
+> *<b>Sovereign</b>-<b>debt crisis</b>, unpopular austerity measures, disillusionment with established parties and the rise of SYRIZA. 2. Rajapaksa family — Sri&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://thekashmirimages.com/2026/12/21/is-the-abdullah-fiefdom-over/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw26nSU1Y-X9K7xr_-n7EC9k))
 
 
 ## 🏛 LEADERSHIP
-**🟢 Israel to prioritize Iran's enriched uranium over <b>regime change</b>, Eisenkot adviser says**
-> *Israeli Prime Minister Gadi Eisenkot is seeking a lasting solution to the Iranian threat rather than <b>regime change</b>, Axios reported on Saturday, as his&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.iranintl.com/en/202612205030&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw2E_CJd-DmuVRdICTd2FWcN))
+**🟢 Bangladesh deploys thousands of <b>security</b> personnel after protest deaths - France 24**
+> *Africa &middot; Middle East &middot; Americas &middot; Europe &middot; <b>Asia</b>-<b>Pacific</b>. Previous Next. France &middot; Africa &middot; Middle East &middot; Americas &middot; Europe &middot;...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2nZrgij7pSzfoCPx4vfGU0))
 
-**🟢 Exhibition shows long history of Iranian student activism - University of Exeter News**
-> *“This was a time when <b>political change</b> was a real possibility in a ... This date was commemorated annually as Students' Day, a legacy of anti-regime&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://news.exeter.ac.uk/faculty-of-humanities-arts-and-social-sciences/exhibition-shows-long-history-of-iranian-student-activism/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0pAkxE_eG26j7jXBeTLSmD))
+**🟢 Repeal by Surrender - Virginia Law Review**
+> *. 1100, 1118–27 (2022) [hereinafter Davis Noll &amp; Revesz, Presidential Transitions]; Cristina M. Rodríguez, Foreword, <b>Regime Change</b>, 135 Harv. L&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://virginialawreview.org/articles/repeal-by-surrender/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw2ebu5-ZUcKGQz_sgVwSvdp))
 
-**🟡 Trump is considering resuming large-scale strikes on Iran in 2027 - УНН**
-> *Unlike his predecessor, Benjamin Netanyahu, Eisenkot is not seeking <b>regime change</b> in Iran. His priority is to prevent Tehran from acquiring&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://unn.ua/en/news/trump-is-considering-large-scale-strikes-on-iran-after-the-new-year&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1TtVfL5-4egx2iKod3_JMN))
-
-**🟢 BJP national executive meet begins; southern expansion, youth outreach as priorities**
-> *“We will not allow the agenda of '<b>regime</b>-<b>change</b>' backed by foreign powers, to succeed. ... In India the right to change the government rests solely with&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.newindianexpress.com/india/2026/Dec/19/bjp-national-executive-meet-begins-in-new-delhi-poll-strategy-on-agenda&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0HjmKcVI8hANXriAFhCUfo))
+**🟢 “Looking North” – the European Union's <b>Arctic</b> Vision | Global Policy Journal**
+> *Indeed, the theory may increase geopolitical tensions as the melting ice facilitates access to new <b>shipping routes</b> and significant hydrocarbon and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.globalpolicyjournal.com/blog/21/12/2026/looking-north-european-unions-arctic-vision&ct=ga&cd=CAIyGmY2ZjM2ZDQ0ZDliYWRmYWE6Y29tOmVuOklO&usg=AOvVaw3DB5OTYU9LnV4ffVlA32mt))
 
 
 ## 🏛 GENERAL UPDATES
-**🟢 A dismal year for gold. And for 2027, keep an eye on the dollar and interest rates**
-> *Geopolitics: a steady 50-point rise in the <b>Geopolitical Risk</b> Index would push the price of gold up by 10 per cent, and vice versa. Central banks&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.repubblica.it/en/economy/2026/12/20/news/a_dismal_year_for_gold_and_for_2027_keep_an_eye_on_the_dollar_and_interest_rates-425810524/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2U9_xveQcxh45OzQJUwAqD))
+**🟡 Stress test for the economy: How political wear and tear threatens growth | eKathimerini.com**
+> *Dennis Shen, an economist and lecturer at the International School of Management in Berlin, highlights the risk ... <b>geopolitical risk</b>: “A renewed&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ekathimerini.com/economy/1325022/stress-test-for-the-economy-how-political-wear-and-tear-threatens-growth/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3XuWY6lRgxlJrKEMgkbMHA))
 
-**🟢 PSX extends weekly losses amid <b>geopolitical</b> concerns | Dawn - Investify**
-> *Investing involves <b>risk</b>, and users are responsible for verifying original sources and consulting qualified advisers before making investment decisions&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.investify.pk/news/100000165940/psx-extends-weekly-losses-amid-geopolitical-concerns&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw37wPDU6F-IdEKc1hj_ohXg))
+**🟢 China tech's rush for Singaporean identity runs into reality check - KrASIA**
+> *For many Chinese founders, having a Singapore entity no longer promises the same benefits it once did: lower <b>geopolitical risks</b>, better access to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://kr-asia.com/china-techs-rush-for-singaporean-identity-runs-into-reality-check&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1ZvThirB5yZPdFhfUeq0J8))
 
-**🟢 <b>Geopolitical Risks</b> and the Predictability of Green Investments: A GARCH‐Based Mixed Data ...**
-> *... <b>geopolitical risk</b> threats. The country‐specific analysis shows more heterogeneous impacts, although a positive relationship is found in most cases&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ebsco.com/articles/environmental-sciences/bsu-188606241/geopolitical-risks-and-the-predictability-of-green-investments-a-garchbased-mixed-data-sampling-approach/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw24T-LRIlPQavSp9q3WnmdA))
+**🟢 <b>Indo</b>-<b>Pacific</b> naval leaders plan and prepare - Defence**
+> *JMSDF Rear Admiral Toshihiko Sawada reaffirmed the importance of regional partners working together for a <b>secure</b> and stable <b>Indo</b>-<b>Pacific</b> where&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.defence.gov.au/news-events/news/2026-12-21/indo-pacific-naval-leaders-plan-prepare&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1kpSt-m657DGyPo6ACdMAX))
 
-**🟢 US welcomes revisions to Japan's <b>security</b> documents | NHK WORLD-JAPAN News**
-> *... <b>security</b> and reinforcing the US-Japan Alliance, the cornerstone of peace and <b>security</b> in the <b>Indo</b>-<b>Pacific</b>.&quot; The statement also says the US&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www3.nhk.or.jp/nhkworld/news/20261220de94496/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw0yCOj0Buntao79JHtGCCm2))
+**🟢 261112-A-GJ727-3009 - PACOM (.mil)**
+> *U.S. Pacific Command is committed to enhancing stability in the <b>Indo</b>-<b>Pacific</b> region by promoting <b>security</b> cooperation, encouraging peaceful&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.pacom.mil/Media/Photos/igphoto/2004027171/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2wEbOJJzY9z7fMobnMkbtq))
 
-**🟢 Japan's re-militarization threatens <b>Asia</b>-<b>Pacific</b> peace, <b>security</b>: Russian experts - 巴士的報**
-> *The resurgence of militaristic tendencies in Japan threatens <b>Asia</b>-<b>Pacific</b> peace and <b>security</b> and ris....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bastillepost.com/global/article/6474145-japans-re-militarization-threatens-asia-pacific-peace-security-russian-experts&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3Jvjdy_bdpluLSRk_la1f7))
+**🟢 Manila welcomes Japan's major defense overhaul | Business Mirror - newspaper - Magzter**
+> *... <b>security</b> policies, calling the move a timely response to a rapidly ... <b>Indo</b>-<b>Pacific</b> tensions, maritime disputes, and threats to vital sea lanes....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.magzter.com/stories/newspaper/Business-Mirror/MANILA-WELCOMES-JAPANS-MAJOR-DEFENSE-OVERHAUL&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3X3yvbsX5WARyXr0EykHN7))
 
 ---
 *Generated by Avellon Risk Engine v2.0*
