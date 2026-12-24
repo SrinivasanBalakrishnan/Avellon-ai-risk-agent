@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 23 December 2026
+**Date:** 24 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Oil prices fall after Trump says no immediate plan on Iran - Reuters
+**Source News:** <b>Global Energy</b>: US-Iran War Triggers Profound Shift In Markets: IEA - WE News English
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Oil prices fall after Trump says no immediate plan on Iran - Reuters
+- **The News:** <b>Global Energy</b>: US-Iran War Triggers Profound Shift In Markets: IEA - WE News English
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Sweeping US Chip Export Curbs Rattle Asian Stock Markets
+**Source News:** <b>Geopolitical risks</b>, AI to keep volatility high: Tata Sons' Chandrasekaran - Uniindia.com
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Sweeping US Chip Export Curbs Rattle Asian Stock Markets
+- **The News:** <b>Geopolitical risks</b>, AI to keep volatility high: Tata Sons' Chandrasekaran - Uniindia.com
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** From <b>Geopolitical</b> Premium to Supply-Demand Balance: 2026 Oil Market Review and 2027 Forecast
+**Source News:** Indian Rupee clings to recent losses due to higher oil prices | FXStreet
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** From <b>Geopolitical</b> Premium to Supply-Demand Balance: 2026 Oil Market Review and 2027 Forecast
+- **The News:** Indian Rupee clings to recent losses due to higher oil prices | FXStreet
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows
+**Source News:** My top <b>Security</b> Conference of the year: Israel, China, Iran - Liberal Democrat Voice
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows
+- **The News:** My top <b>Security</b> Conference of the year: Israel, China, Iran - Liberal Democrat Voice
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
