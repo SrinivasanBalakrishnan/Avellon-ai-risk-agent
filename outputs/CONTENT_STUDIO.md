@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 24 December 2026
+**Date:** 25 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** <b>Global Energy</b>: US-Iran War Triggers Profound Shift In Markets: IEA - WE News English
+**Source News:** Oil steady as Iran fears ease, eyes 40% annual gain | The Star
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** <b>Global Energy</b>: US-Iran War Triggers Profound Shift In Markets: IEA - WE News English
+- **The News:** Oil steady as Iran fears ease, eyes 40% annual gain | The Star
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** <b>Geopolitical risks</b>, AI to keep volatility high: Tata Sons' Chandrasekaran - Uniindia.com
+**Source News:** More Than 25% Of Global Sectors Face Deteriorating Credit Outlook In 2027: Fitch
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** <b>Geopolitical risks</b>, AI to keep volatility high: Tata Sons' Chandrasekaran - Uniindia.com
+- **The News:** More Than 25% Of Global Sectors Face Deteriorating Credit Outlook In 2027: Fitch
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** Indian Rupee clings to recent losses due to higher oil prices | FXStreet
+**Source News:** NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Indian Rupee clings to recent losses due to higher oil prices | FXStreet
+- **The News:** NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** My top <b>Security</b> Conference of the year: Israel, China, Iran - Liberal Democrat Voice
+**Source News:** Trump Won't Rule Out <b>Regime Change</b> in Cuba: 'We'll See What Happens' as Fears ... - TradingView
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** My top <b>Security</b> Conference of the year: Israel, China, Iran - Liberal Democrat Voice
+- **The News:** Trump Won't Rule Out <b>Regime Change</b> in Cuba: 'We'll See What Happens' as Fears ... - TradingView
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
