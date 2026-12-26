@@ -1,20 +1,24 @@
 {
-    "generated_at": "25 December 2026",
+    "generated_at": "26 December 2026",
     "stats": {
-        "GEOPOLITICS": 34,
-        "CYBER & TECH": 59,
-        "GLOBAL ECONOMY": 21,
+        "GEOPOLITICS": 53,
+        "CYBER & TECH": 44,
+        "GLOBAL ECONOMY": 9,
         "LEADERSHIP": 2,
-        "GENERAL UPDATES": 17
+        "GENERAL UPDATES": 18
     },
     "top_chokepoints": [
         {
-            "name": "Strait of Hormuz",
-            "score": 14.0
+            "name": "Bab el-Mandeb (Red Sea)",
+            "score": 13.5
         },
         {
-            "name": "Bab el-Mandeb (Red Sea)",
-            "score": 0
+            "name": "Strait of Hormuz",
+            "score": 8.0
+        },
+        {
+            "name": "Taiwan Strait",
+            "score": 7.0
         },
         {
             "name": "Malacca Strait",
@@ -23,177 +27,200 @@
         {
             "name": "Panama Canal",
             "score": 0
-        },
-        {
-            "name": "Taiwan Strait",
-            "score": 0
         }
     ],
     "industry_risks": [
         {
             "name": "TECH",
-            "score": 167.0
+            "score": 210.5
         },
         {
             "name": "LOGISTICS",
-            "score": 138.5
+            "score": 133.5
         },
         {
             "name": "FINANCE",
-            "score": 84.5
+            "score": 72.0
         },
         {
             "name": "ENERGY",
-            "score": 32.5
+            "score": 42.5
         },
         {
             "name": "DEFENSE",
-            "score": 22.0
+            "score": 34.0
         }
     ],
     "items": {
         "GEOPOLITICS": [
             {
-                "title": "Oil steady as Iran fears ease, eyes 40% annual gain | The Star",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thestar.com.my/business/2026/12/25/oil-steady-as-iran-fears-ease-eyes-40-annual-gain&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1edjVQR45iMXxym-xU26UW",
-                "summary": "Energy Aspects analyst Richard Price said oil prices unwound some <b>geopolitical risk</b> premium &quot;following Trump's dismissal of imminent military action&nbsp;......",
+                "title": "US Warship Spotted Near Cuba: Should Oil Markets Brace For A <b>Geopolitical</b> Shock?",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.timesnownews.com/business-economy/economy/us-warship-spotted-near-cuba-should-oil-markets-brace-for-a-geopolitical-shock-article-156726304&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3BtFBGgLtg3geBTwxcLsMx",
+                "summary": "Rising US-Cuba military tensions have raised concerns over a potential <b>geopolitical</b> flashpoint, but could an escalation trigger a fresh <b>risk</b>&nbsp;......",
                 "source": "Google Alert - Geopolitical Risk",
-                "published": "2026-12-25T06:40:03Z",
+                "published": "2026-12-26T02:49:23Z",
+                "risk_score": 3,
+                "risk_color": "yellow"
+            },
+            {
+                "title": "Trump chip bill threatens US-China truce \u2014 <b>Geopolitical</b> Daily - Buttondown",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://buttondown.com/geodaily/archive/trump-chip-bill-threatens-us-china-truce/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw33NZ2N8q4gjNpwHh6rgVTn",
+                "summary": "Beijing warned it would fight back firmly, raising the <b>risk</b> of a new trade fight just after both sides extended their truce. How the World Covers&nbsp;......",
+                "source": "Google Alert - Geopolitical Risk",
+                "published": "2026-12-25T23:02:09Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "US-Iran War Live Updates: 2 more oil tankers catch fire after hitting mines near Hormuz, says IRGC",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://indianexpress.com/article/world/us-israel-iran-war-live-updates-two-oil-tankers-ablaze-the-strait-of-hormuz-shipping-indian-crude-oil-prices-today-11021291/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw36JiqPYGrWLY8g65Sa5h42",
+                "summary": "<b>Energy</b>: The <b>International Energy</b> Agency said this year's supply ... <b>security</b>, <b>international</b> trade and <b>global energy</b> supplies. The tanker&nbsp;......",
+                "source": "Google Alert - Global Energy Security",
+                "published": "2026-12-26T04:35:20Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "Iran war updates: Iraqi armed group claims Kuwait drone attack - Al Jazeera",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3lCH1YT_WSU3CeR6XfO4l1",
+                "summary": "... <b>international</b> law and the UN Charter, posing a serious threat to maritime <b>security</b>, <b>international</b> trade and <b>global energy</b> supplies. Qatar said&nbsp;......",
+                "source": "Google Alert - Global Energy Security",
+                "published": "2026-12-26T00:23:18Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "The wrong war's dirty dividend - Editorials - Business Recorder",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.brecorder.com/news/amp/40455334&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1Y2r1BO3tD1wkUJqKtWqb6",
+                "summary": "... <b>global</b> energy mix just when the <b>world</b> can least afford one. ... China Pakistan LNG Iran electricity coal <b>International</b> Energy Agency <b>energy security</b>&nbsp;......",
+                "source": "Google Alert - Global Energy Security",
+                "published": "2026-12-26T00:21:17Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "IEA chief warns of potential copper supply shortages - AzerNews",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.azernews.az/business/269922.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3ppT10uiY9jcqkn8cQ264P",
+                "summary": "Commenting on the potential impact of <b>energy security</b> concerns on <b>global</b> energy trade, Birol said that several countries would become increasingly&nbsp;......",
+                "source": "Google Alert - Global Energy Security",
+                "published": "2026-12-25T19:28:21Z",
+                "risk_score": 3,
+                "risk_color": "yellow"
+            },
+            {
+                "title": "<b>Global Security</b> Challenges Intensify in 2026 Amidst Rising Military Spending and ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://english.ratopati.com/story/92103/2026-world-in-arms-race-challenges-and-uncertainty-in-peacekeeping&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3MpsPU6GBdoZhBCGamk0Mw",
+                "summary": "This affected not only the <b>security</b> situation in the Middle East but also the <b>world's energy</b> supply and <b>international</b> trade. In particular, the&nbsp;......",
+                "source": "Google Alert - Global Energy Security",
+                "published": "2026-12-25T15:19:07Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "AI <b>risks</b> are mounting as Fitch warns of global credit pressures in 2027",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.economictimes.com/news/international/business/ai-risks-are-mounting-as-fitch-warns-of-global-credit-pressures-in-2027/articleshow/137031686.cms&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0f_1eGsftijb98G3NYH7WM",
-                "summary": "The agency cites uncertain artificial intelligence returns, elevated interest rates, <b>geopolitical</b> tensions and fiscal pressures as key <b>risks</b>. Global&nbsp;......",
-                "source": "Google Alert - Geopolitical Risk",
-                "published": "2026-12-25T04:01:21Z",
-                "risk_score": 3,
-                "risk_color": "yellow"
+                "title": "&quot;Time Is Not on Our Side!&quot; Murphy Warns Hegseth in Fiery Iran Showdown! | WORLD NEWS",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dj4rIt_GHs-M&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw3DI60rStOWFyUZ5otweiIJ",
+                "summary": "Sen. Chris Murphy challenges Defense Secretary Pete Hegseth and military officials over the Trump administration's Iran <b>war</b> strategy during a&nbsp;......",
+                "source": "Google Alert - Economic Warfare",
+                "published": "2026-12-26T01:32:12Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
             },
             {
-                "title": "Oil steady as Iran fears ease; crude set for 40% annual gain | Reuters",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1WF3bbrHKpFj_DHD6ECcsf",
-                "summary": "Energy Aspects analyst Richard \u200bPrice said oil prices unwound some <b>geopolitical risk</b> premium &quot;following Trump's dismissal of imminent military \u2060action&nbsp;......",
-                "source": "Google Alert - Geopolitical Risk",
-                "published": "2026-12-24T23:26:10Z",
+                "title": "Iranians mark Christmas amid <b>war</b> and <b>economic</b> hardship | Arts and Culture - Al Jazeera",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw0oCUE-rCLv8ELb2R-WkNyQ",
+                "summary": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead as the country faces <b>war</b> and <b>economic</b> hardship....",
+                "source": "Google Alert - Economic Warfare",
+                "published": "2026-12-26T01:22:26Z",
+                "risk_score": 1.5,
+                "risk_color": "green"
+            },
+            {
+                "title": "Russian Oligarchs Expect Two More Years of <b>War</b> in Ukraine After Closed-Door Meeting With Putin",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://united24media.com/war-in-ukraine/russian-oligarchs-expect-two-more-years-of-war-in-ukraine-after-closed-door-meeting-with-putin-25566&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw1e9dfOF35fQCD6xUfGD87G",
+                "summary": "Deripaska described annual <b>economic</b> growth of around 1% as \u201chumiliating.\u201d According to a meeting participant who spoke to Faridaily, Putin reacted&nbsp;......",
+                "source": "Google Alert - Economic Warfare",
+                "published": "2026-12-26T01:02:26Z",
+                "risk_score": 1.5,
+                "risk_color": "green"
+            },
+            {
+                "title": "Oligarchs predict 2 more years of <b>war</b> after meeting with Putin - The Bell - RBC-Ukraine",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://newsukraine.rbc.ua/news/oligarchs-predict-2-more-years-of-war-after-1798214913.html&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw0om4D5zGfNuBA8f5-d_HhZ",
+                "summary": "The <b>war</b> has brought Russia <b>economic</b> isolation and losses of about 1.5 million people killed and wounded, but Putin's strategic goals have not&nbsp;......",
+                "source": "Google Alert - Economic Warfare",
+                "published": "2026-12-25T16:19:59Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "China Warns of Global <b>Economic</b> Turmoil as Trump Signs AI Chip Bill Amid Trade <b>War</b> Fears",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://openthemagazine.com/world/china-warns-of-global-economic-chaos-over-trumps-ai-chip-bill-is-another-trade-war-coming&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw36wmhNFX0z-oMwXDPBcF6K",
+                "summary": "China warns of global <b>economic</b> turmoil as President Trump signs the AI Chip Bill, sparking fears of a renewed trade <b>war</b>....",
+                "source": "Google Alert - Economic Warfare",
+                "published": "2026-12-25T15:14:07Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "China warns of global <b>economic</b> chaos over US chip law - BBC",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bbc.com/news/articles/c9x22ny8pjpno&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw1k_MNKom6oW3YFSlCvjsd1",
+                "summary": "Trump has acknowledged that the legislation would &quot;likely cause a large-scale trade <b>war</b>, and worse&quot;....",
+                "source": "Google Alert - Economic Warfare",
+                "published": "2026-12-25T15:05:38Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "What Did Thailand's <b>War</b> on Cambodian Scams Achieve? - The Diplomat",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw1Qi-KpwPU5tK2jQIcZJ74u",
+                "summary": "Thailand's brief 2025 <b>war</b> and continued occupation of Cambodian border ... Southeast Asia's&nbsp;......",
+                "source": "Google Alert - Economic Warfare",
+                "published": "2026-12-25T15:02:44Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "US and Israel shift to covert tactics against Iran as Senate summons Hegseth - Bankingnews",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bankingnews.gr/diethni/articles/919183/us-and-israel-shift-to-covert-tactics-against-iran-as-senate-summons-hegseth&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw3GMmmLpqO21SInrgbOUKm-",
+                "summary": "... economy,&quot; he noted. Shift toward <b>economic warfare</b>? Iran's long-standing energy crisis has been exacerbated by the war launched by the US and&nbsp;......",
+                "source": "Google Alert - Economic Warfare",
+                "published": "2026-12-25T13:42:04Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "IRGC: US Has Failed to Defeat Iran Through <b>War</b> or Sanctions - WANA News",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://wanaen.com/irgc-us-has-failed-to-defeat-iran-through-war-or-sanctions/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw3LAwDxuxZYoPU2pn_I5Ehw",
+                "summary": "The spokesperson for the Islamic Revolutionary Guards Corps (IRGC) said the US military and <b>economic</b> strategies against Iran had failed......",
+                "source": "Google Alert - Economic Warfare",
+                "published": "2026-12-25T13:35:57Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "Political <b>Economy</b> Of Terror: How TTP Finances Its Insurgency And Why Pakistan Must Confront The",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thefridaytimes.com/25-Dec-2026/political-economy-terror-ttp-finances-insurgency-pakistan-must-confront-entire-network&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw2a8UPO3E3Gn6SqNgayFbmC",
+                "summary": "In hybrid <b>warfare</b>, the objective may simply be to cause disruption rather than establish a new political organisation. This form of violence can deter&nbsp;......",
+                "source": "Google Alert - Economic Warfare",
+                "published": "2026-12-25T12:32:25Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "Japan agrees to record $10.25 billion payment for hosting US troops - Free Press Kashmir",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://freepresskashmir.news/2026/12/25/japan-agrees-to-record-10-25-billion-payment-for-hosting-us-troops/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw0T2nJ3O4UBcSRpxP_Pvm1t",
+                "summary": "... <b>security</b> and deterrence amid growing tensions in the <b>Indo</b>-<b>Pacific</b>. Under its <b>security</b> treaty with the United States, Japan hosts tens of thousands&nbsp;......",
+                "source": "Google Alert - Indo-Pacific Security",
+                "published": "2026-12-25T11:18:51Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "Beyond Hormuz: The Chokepoints Still Holding <b>Global Energy</b> Hostage - Yahoo Finance",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/energy/articles/beyond-hormuz-chokepoints-still-holding-220000830.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2NNmZMAiDf51-eC-7Wd-S9",
-                "summary": "&quot;Disruptions to critical maritime chokepoints can trigger cascading effects across <b>global energy</b> markets, manufacturing networks, food <b>security</b>,&nbsp;......",
-                "source": "Google Alert - Global Energy Security",
-                "published": "2026-12-24T23:17:28Z",
-                "risk_score": 2.5,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "Beyond Hormuz: The Chokepoints Still Holding <b>Global Energy</b> Hostage | OilPrice.com",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://oilprice.com/Energy/Energy-General/Beyond-Hormuz-The-Chokepoints-Still-Holding-Global-Energy-Hostage.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2mzEsW3psEvmYZhum3hFM1",
-                "summary": "\u201cDisruptions to critical maritime chokepoints can trigger cascading effects across <b>global energy</b> markets, manufacturing networks, food <b>security</b>,&nbsp;......",
-                "source": "Google Alert - Global Energy Security",
-                "published": "2026-12-24T22:03:33Z",
-                "risk_score": 2.5,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "What Japan Must Do in <b>Energy</b> Policy After the Iran War: The \u201cAsia Shock\u201d Triggered by the ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nippon.com/en/articles/-/58292&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw22sQjBxhW0ctxUjfLcaleI",
-                "summary": "According to the <b>International</b> Energy ... However, coal still offers advantages for <b>energy security</b>: diverse production regions and greater storability&nbsp;......",
-                "source": "Google Alert - Global Energy Security",
-                "published": "2026-12-24T21:14:47Z",
-                "risk_score": 3,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "The <b>War</b> Keeps Taking an <b>Economic</b> Toll on Ukraine. IMF Warns Its Need For International ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ibtimes.com/imf-approves-1-6-billion-ukraine-economic-recovery-2028-3811266&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw2AS4OQaJgY5WTZVDErfnne",
-                "summary": "The IMF approved a $1.6 billion disbursement to Ukraine, warning that Russia's <b>war</b> is worsening <b>economic</b> risks, delaying recovery to 2028 and&nbsp;......",
-                "source": "Google Alert - Economic Warfare",
-                "published": "2026-12-25T00:22:10Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "Iran's <b>war</b> is raising the cost of keeping the lights on across the Middle East - Ynetnews",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ynetnews.com/opinions-analysis/article/r111z00nqwqx&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw2seQopYWly3lYp_cbA5t1U",
-                "summary": "Opinion: The conflict is exposing the vulnerability of countries dependent on imported energy; rising fuel costs are testing <b>economic</b> resilience,&nbsp;......",
-                "source": "Google Alert - Economic Warfare",
-                "published": "2026-12-24T22:17:46Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "Even if Putin Ends the <b>War</b> in Ukraine, Russia's <b>Economy</b> Could Suffer for Decades",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://gvwire.com/2026/12/24/even-if-putin-ends-the-war-in-ukraine-russias-economy-could-suffer-for-decades/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw31rU4w8dRFu2nDhNra3lJn",
-                "summary": "Russia could face years of <b>economic</b> stagnation even if the <b>war</b> in Ukraine ends, as labor shortages, lost export markets, and heavy dependence on&nbsp;......",
-                "source": "Google Alert - Economic Warfare",
-                "published": "2026-12-24T21:29:56Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "AOAV academic citations and research impact, 2018\u20132026",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://aoav.org.uk/2026/aoavs-academic-citations/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw15MXMEVHf1hCHyYGfYuUW_",
-                "summary": "Stavrianakis, A. (2025) 'The arms trade, <b>war</b> economies, and global circuits of violence', in <b>War Economy</b>: Gendered Circuits of Violence and Capital....",
-                "source": "Google Alert - Economic Warfare",
-                "published": "2026-12-24T20:25:22Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "Iran's answer to its energy crisis is more sacrifice from citizens",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.iranintl.com/en/202612240639&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw2tkMgic9pD9cwGyAUIbCe4",
-                "summary": "... <b>economic warfare</b>. Hazrati also acknowledged that Iran had faced an imbalance between energy supply and demand for years. From Friday prayers to&nbsp;......",
-                "source": "Google Alert - Economic Warfare",
-                "published": "2026-12-24T19:49:29Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "Canada's <b>economy</b> appears to be withstanding U.S. trade <b>war</b>, but at a cost: expert",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ctvnews.ca/world/trumps-tariffs/article/canadas-economy-appears-to-be-withstanding-us-trade-war-but-at-a-cost-expert/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw0da8Wt-16A_EUl6PO-H2qY",
-                "summary": "A small rebound in the Canadian <b>economy</b> \u2013 as displayed in October's 0.2 per cent climb in real GDP \u2013 is proof Canada can withstand the trade <b>war</b>&nbsp;......",
-                "source": "Google Alert - Economic Warfare",
-                "published": "2026-12-24T14:29:15Z",
-                "risk_score": 3,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "Europe must prepare for a <b>war economy</b> as Finland shoots down suspected drone - FIIA",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.intellinews.com/europe-must-prepare-for-a-war-economy-as-finland-shoots-down-suspected-drone-fiia/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw3DOPzn0ukXoAxdPGvWLzUp",
-                "summary": "... <b>war</b> in Ukraine and 28 expert interviews. For most of Europe the last direct experience of a <b>war economy</b> was the Second World <b>War</b>. The paper names&nbsp;......",
-                "source": "Google Alert - Economic Warfare",
-                "published": "2026-12-24T14:17:49Z",
-                "risk_score": 3,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "US export controls: Containing China or fragmenting the world <b>economy</b>? - CGTN",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.cgtn.com/news/2026-12-24/US-export-controls-Containing-China-or-fragmenting-the-world-economy--1T8lLGVuARW/p.html&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw1kCVasGTZd9wpmrC-YrdkM",
-                "summary": "... <b>economic warfare</b> with China. Indeed, the timing is very significant. On the next day, the Trump administration announced that Washington and&nbsp;......",
-                "source": "Google Alert - Economic Warfare",
-                "published": "2026-12-24T13:42:36Z",
-                "risk_score": 3,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "The Reko Diq Siege And The Limits Of Proxy <b>Economic Warfare</b> - The Friday Times",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thefridaytimes.com/24-Dec-2026/reko-diq-siege-limits-proxy-economic-warfare&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw36aO2PLfR60fgV4VeP4KMR",
-                "summary": "The attack on Reko Diq was designed to undermine investor confidence and portray Pakistan as incapable of protecting its strategic <b>economic</b> assets&nbsp;......",
-                "source": "Google Alert - Economic Warfare",
-                "published": "2026-12-24T12:06:46Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "IMF warns Ukraines debt remains unsustainable amid <b>war</b> - A News",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.anews.com.tr/webtv/world/imf-warns-ukraines-debt-remains-unsustainable-amid-war&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw109e2R6RO7XjjDo6zETBl6",
-                "summary": "The International Monetary Fund has warned that Ukraines debt remains unsustainable despite fresh <b>financial</b> assistance, as the prolonged <b>war</b>&nbsp;......",
-                "source": "Google Alert - Economic Warfare",
-                "published": "2026-12-24T10:41:03Z",
+                "title": "Penny Wong warns China will fight back in <b>Pacific</b> after treaty deals | The Australian",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.theaustralian.com.au/nation/politics/labor-warns-of-push-by-stung-china-after-pacific-security-tilt/news-story/27372189ba69d513e9e61fbef61707e1&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw0dH4RV8lVC-ZYJ-Ml7nxhL",
+                "summary": "After a year in which Canberra signed <b>security</b> treaties with the Solomon Islands, Fiji and Vanuatu to lock China out, Senator Wong warned that the&nbsp;......",
+                "source": "Google Alert - Indo-Pacific Security",
+                "published": "2026-12-25T10:55:28Z",
                 "risk_score": 4.5,
                 "risk_color": "red"
             },
@@ -207,211 +234,400 @@
                 "risk_color": "green"
             },
             {
-                "title": "Yearender-World Insights: A year of energy pressure: <b>Asia</b>-<b>Pacific</b> turns to renewables, EVs ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://english.news.cn/20261224/20e1f7a0b0964825aab30bda49884719/c.html&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw0i2PWBjj-gZI_wUV-KQmgw",
-                "summary": "The upheaval has lent fresh urgency to the region's push for greater energy <b>security</b>, spurring advances in renewable power and cross-border energy&nbsp;......",
-                "source": "Google Alert - Indo-Pacific Security",
-                "published": "2026-12-24T16:51:12Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Japan protests <b>South</b> Korea over military drill near disputed Takeshima islands",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://businessupturn.com/asia/east-asia/japan/japan-protests-south-korea-over-military-drill-near-disputed-takeshima-islands/&ct=ga&cd=CAIyGmQxMDEzNWQyYThlOGM3NmE6Y29tOmVuOklO&usg=AOvVaw2Nx12sM07rMVT0navu6XIj",
-                "summary": "The dispute has remained a recurring source of <b>tension</b> in bilateral relations, with both governments issuing diplomatic protests over military&nbsp;......",
+                "title": "Malaysia Rejects Philippines' Sabah Claim as US Military Access Expands Just 50km Away",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://defencesecurityasia.com/en/malaysia-philippines-sabah-claim-us-military-balabac/&ct=ga&cd=CAIyGmQxMDEzNWQyYThlOGM3NmE6Y29tOmVuOklO&usg=AOvVaw0lENGclSvoe03SC55iDt_1",
+                "summary": "<b>South China Sea Tensions</b> Bring New Strategic Risks to Malaysia's Northern Borneo Defences. Malaysia now confronts two distinct military and&nbsp;......",
                 "source": "Google Alert - South China Sea Tension",
-                "published": "2026-12-24T11:59:10Z",
+                "published": "2026-12-25T17:06:57Z",
                 "risk_score": 3.5,
                 "risk_color": "red"
             },
             {
-                "title": "China-US strategic stability could last beyond 2035, scholar says - AL Circle",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.alcircle.com/news/press-release/china-us-strategic-stability-could-last-beyond-2035-scholar-says-122488&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw1Lk2E1xBWrHxIpel0dCqTh",
-                "summary": "US-China trade tensions, 2027 Trump tariffs, AI chip rivalry and <b>European debt crisis</b> risks may reshape global markets....",
-                "source": "Google Alert - Sovereign Debt Crisis",
-                "published": "2026-12-24T11:12:35Z",
+                "title": "New LPG applicants to pay more for 10-kg composite cylinders - The Federal",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://thefederal.com/category/business/new-lpg-applicants-to-pay-more-for-10-kg-composite-cylinders-267506&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw2uintId1mBhhR1lEv869bX",
+                "summary": "... <b>supply chain disruption</b> due to military friction between the US and Iran in the Strait of Hormuz. Oil companies offer 10-kg composite cylinders....",
+                "source": "Google Alert - Supply Chain Disruption",
+                "published": "2026-12-26T05:53:00Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "\u6bcf\u65e5\u4e00\u7206 'Massive <b>disruption</b> and chaos in international <b>supply</b> c... - moomoo Community",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.moomoo.com/community/feed/massive-disruption-and-chaos-in-international-supply-chains-is-what-117850869989382&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw2R1ZR_pyAXKTblmnJN3S8_",
+                "summary": "'Massive <b>disruption</b> and chaos in international <b>supply chains</b>' is what China's Commerce Ministry warned of Friday if the bill becomes law,&nbsp;......",
+                "source": "Google Alert - Supply Chain Disruption",
+                "published": "2026-12-26T05:11:20Z",
                 "risk_score": 4.5,
                 "risk_color": "red"
             },
             {
-                "title": "China calls for collective efforts to back WTO-led <b>trading</b> system - CGTN",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.cgtn.com/news/2026-12-24/China-calls-for-collective-efforts-to-back-WTO-led-trading-system-1T8GI4rwkw0/p.html&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw3-mVUKL8RUsB_fMGyYy3j4",
-                "summary": "... <b>trade</b> remedies, export controls and economic <b>sanctions</b>, among other issues. It calls on the United States to fulfill its responsibilities as a&nbsp;......",
+                "title": "China warns of global economic chaos over US chip law - Barta 24",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://barta24.com/english/details/business-en/286397&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw1Oh_IprpwguoIXm1K_iI57",
+                "summary": "China has warned that new US controls on chip exports will lead to &quot;massive <b>disruption</b> and chaos in international <b>supply chains</b>&quot; if they become law....",
+                "source": "Google Alert - Supply Chain Disruption",
+                "published": "2026-12-26T03:44:38Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "China Warns US of <b>Supply Chain</b> Chaos as Trump Backs Chip Bill, Says Washington Must ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tradingview.com/news/benzinga:d2a95eb51094b:0-china-warns-us-of-supply-chain-chaos-as-trump-backs-chip-bill-says-washington-must-take-blame-for-disruptions/&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw2SgbE3tg4KaIL9ga0Xyekl",
+                "summary": "In a statement issued on Friday, the Chinese Commerce Ministry said the U.S. should bear full responsibility for the <b>disruption</b>. Read the full article....",
+                "source": "Google Alert - Supply Chain Disruption",
+                "published": "2026-12-26T03:36:34Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "China Threatens Retaliation Over US Chip Export Crackdown - NVIDIA (NASDAQ:NVDA) - Benzinga",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.benzinga.com/news/politics/26/12/64441256/china-us-chip-export-crackdown-rare-earth-retaliation&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw1qNQEEVRaDLrJ1Dni8-59z",
+                "summary": "China Warns US of Responsibility for <b>Supply Chain Disruptions</b>. In a statement issued on Friday, the Chinese Commerce Ministry said the U.S. should&nbsp;......",
+                "source": "Google Alert - Supply Chain Disruption",
+                "published": "2026-12-26T03:10:47Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "China warns US chip bill will trigger 'massive <b>disruption</b> and chaos' in <b>supply chains</b> - Nine",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nine.com.au/world-news/china-warns-us-chip-export-bill-supply-chain-chaos-20261226-p61otb.html&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw1gJlpjHk7YYoqzPjlts8ZQ",
+                "summary": "\u201cIf the US legislation is implemented, it will inevitably trigger massive <b>disruption</b> and chaos in international <b>supply chains</b>, and the US should bear&nbsp;......",
+                "source": "Google Alert - Supply Chain Disruption",
+                "published": "2026-12-26T00:35:37Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "China vows resolute countermeasures over US chip export bill, warning of <b>supply chain</b> chaos",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.socialnews.xyz/2026/12/25/china-vows-resolute-countermeasures-over-us-chip-export-bill-warning-of-supply-chain-chaos/&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw19aD7Y05i2Iomq5ted-5lu",
+                "summary": "... <b>disruption</b> and chaos' in global <b>supply chains</b>. The Commerce Ministry said in a statement released at 11:51 GMT that the bill 'seriously interferes&nbsp;......",
+                "source": "Google Alert - Supply Chain Disruption",
+                "published": "2026-12-25T21:39:01Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "China calls on Washington to end threats and lift <b>sanctions</b> on Cuba - Goa Chronicle",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://goachronicle.com/china-calls-on-washington-to-end-threats-and-lift-sanctions-on-cuba/&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw0TkxUbswizUz2Y6yWZBp7y",
+                "summary": "... <b>restrictions</b> that affects <b>trade</b> and financial dealings with Cuba. Washington would have to take separate decisions to change those <b>restrictions</b>....",
                 "source": "Google Alert - Trade Sanctions",
-                "published": "2026-12-24T20:33:17Z",
+                "published": "2026-12-26T04:50:34Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "Fair <b>Trade</b> Commission Fines Hit Record 4.7 Trillion Won This Year",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chosun.com/english/market-money-en/2026/12/26/7HARLNZNMRHI5M63PGCCXO7VYQ/&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw3syn21IIv649R5VC_vvgTr",
+                "summary": "Interpretations suggest this is the result of strengthened <b>sanctions</b> against unfair practices by large corporations since Korea Fair <b>Trade</b>&nbsp;......",
+                "source": "Google Alert - Trade Sanctions",
+                "published": "2026-12-26T03:54:44Z",
                 "risk_score": 1.5,
                 "risk_color": "green"
             },
             {
-                "title": "Trump to Sign Bill Restricting China's Access to US Chip Technology, With Rare Earths ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com/news/64b53635-72c7-415b-8f01-b5ce56361d04&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw2x1izbUfVA90LxHqcx6YCK",
-                "summary": "How does this combination of the Export Control Modernization Act and rare earth retaliation differ from previous US-China <b>trade</b> friction <b>sanctions</b>?...",
+                "title": "Turkey holds a key to Trump's economic blockade of Iran",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.iranintl.com/en/202612262809&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw0YFgZSpitrUg7ev1r0bJdk",
+                "summary": "... <b>trade</b>. On the Turkish side ... They could be hit by US secondary <b>sanctions</b>, which penalize foreign firms for doing <b>business</b> with sanctioned ones....",
                 "source": "Google Alert - Trade Sanctions",
-                "published": "2026-12-24T20:03:24Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "Pashinian Signals No Russian <b>Sanctions</b> Relief - Azatutyun.am",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.azatutyun.am/a/33927350.html&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw1x7vZCSbO5XV2AN_FPX8Wq",
-                "summary": "... <b>trade</b> bloc. The leaders of Belarus, Kazakhstan and Kyrgyzstan joined Russian President Vladimir Putin in calling for an Armenian referendum on the&nbsp;......",
-                "source": "Google Alert - Trade Sanctions",
-                "published": "2026-12-24T19:18:36Z",
+                "published": "2026-12-26T03:50:00Z",
                 "risk_score": 3,
                 "risk_color": "yellow"
             },
             {
-                "title": "Britain Could Block Argentina's Bid to Join Pacific <b>Trade</b> Pact Over Falklands Dispute",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://fish4news.co.uk/uk-argentina-cptpp-trade-bid-falklands-dispute/&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw2xfbPm3BDFPqOFUZeZA9b2",
-                "summary": "A minister has also set out when UK firms could get protection from Argentine <b>sanctions</b>. Staff Reporter 24 December 2026. Britain could block&nbsp;......",
+                "title": "War, US <b>sanctions</b> deepen Iran's economic crisis, but resisting collapse | The Korea Times",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.pressreader.com/korea-republic/the-korea-times/20261225/281913075259959&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw3aFmNp4abKNII9ez_3zlrb",
+                "summary": "Domestic production and alternative <b>trade</b> routes cushion blow. 2026-12-25 - <b>Business</b> \u00b7 Finance \u00b7 Middle East Politics \u00b7 Middle East News&nbsp;......",
                 "source": "Google Alert - Trade Sanctions",
-                "published": "2026-12-24T19:13:40Z",
+                "published": "2026-12-26T01:29:44Z",
                 "risk_score": 4.5,
                 "risk_color": "red"
             },
             {
-                "title": "Inside The US-China <b>Trade</b> Truce Extension And Why It Matters To The World - YouTube",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dm5ZyvjHxl5U&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw0ef0t_JjlNdt-MnWqcgpis",
-                "summary": "... <b>trade</b>, and policies Finance news &amp; global economy trends <b>Business</b> ... ' | ICC CONFRONTS US <b>Sanctions</b> At European Parliament. The Financial&nbsp;......",
+                "title": "'Cuba has the right to build its own society and to help others' \u2013 The Militant",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://themilitant.com/2026/12/25/cuba-has-the-right-to-build-its-own-society-and-to-help-others/&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw2WXzIjFNJXZeEV4MP3GLZo",
+                "summary": "... <b>sanctions</b>. Along with a near total oil blockade and suffocating <b>trade</b> and financial <b>sanctions</b>, Cuba faces escalating threats of military attack&nbsp;......",
                 "source": "Google Alert - Trade Sanctions",
-                "published": "2026-12-24T18:31:26Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "Korea Fair <b>Trade</b> Commission <b>Sanctions</b> Coupang for Obstructing Investigation",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chosun.com/english/market-money-en/2026/12/24/N2HPTVMVKZEZDHCTWSSR3MROME/&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw2wOwn-30rXrEKlMcVTZGVM",
-                "summary": "The Korea Fair <b>Trade</b> Commission has launched <b>sanctions</b> against Coupang, which is suspected of obstructing an on-site investigation in September&nbsp;......",
-                "source": "Google Alert - Trade Sanctions",
-                "published": "2026-12-24T18:30:30Z",
-                "risk_score": 1.5,
-                "risk_color": "green"
-            },
-            {
-                "title": "EU Adopts Broad 22nd <b>Sanctions</b> Package and Extends Validity of <b>Sanctions</b> Through 2029",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.morganlewis.com/pubs/2026/12/eu-adopts-broad-22nd-sanctions-package-and-extends-validity-of-sanctions-through-2029&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw3NhTsbzMh7ezVjxNHzgf6Q",
-                "summary": "The 22nd package further aligns EU <b>sanctions</b> against Belarus with those targeting Russia, particularly in the military-industrial, <b>trade</b>, and sports&nbsp;......",
-                "source": "Google Alert - Trade Sanctions",
-                "published": "2026-12-24T14:12:25Z",
+                "published": "2026-12-25T23:11:14Z",
                 "risk_score": 3,
                 "risk_color": "yellow"
             },
             {
-                "title": "Trump says chip export bill could trigger 'large-scale trade war' as US allies also voice opposition",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=http://www.china.org.cn/2026-12/25/content_118827665.shtml&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw0nXSjg6vJcODqCZekwqsFN",
-                "summary": "... value chains and drive up prices worldwide. &quot;The Act could further disrupt global <b>semiconductor supply chains</b>, exacerbating existing shortages and&nbsp;......",
+                "title": "Yacht Brokerage Firms Sue Treasury Over Russia <b>Sanctions</b> Designations",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://tradelawdaily.com/article/2026/12/28/yacht-brokerage-firms-sue-treasury-over-russia-sanctions-designations-2612220077%3FBC%3Dbc_6b2eaf89b074a&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw0Ek_QQ2lLrKh9GWICqNzbG",
+                "summary": "21, seeking to overturn U.S. <b>sanctions</b> that they say destroyed their <b>business</b> in 2022 and have since prevented them from completing their liquidation....",
+                "source": "Google Alert - Trade Sanctions",
+                "published": "2026-12-25T18:02:16Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "China urges U.S. to halt military threats against Cuba and lift <b>embargo</b>",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://sana.sy/en/international/2371575/&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw3Q98nvhDSbGFnLGVL_jM8x",
+                "summary": "... <b>trade embargo</b> since 1962. HB/ABD. Salam : Lebanon is an independent state, no one negotiates on its behalf &middot; Saudi, Kuwaiti and UAE forces intercept&nbsp;......",
+                "source": "Google Alert - Trade Sanctions",
+                "published": "2026-12-25T16:23:29Z",
+                "risk_score": 3.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "Fair <b>Trade</b> Commission Faces Backlash Over Record Fines and Lawsuits",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chosun.com/english/market-money-en/2026/12/26/KGED47BIYBA2TO67B5VN3NCNP4/&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw28Op_66Hk59g5kQGfWzjUs",
+                "summary": "Professor Hong Dae-sik of Sogang University Law School said, &quot;In the past, companies thought they could receive lower <b>sanctions</b> by arguing well at&nbsp;......",
+                "source": "Google Alert - Trade Sanctions",
+                "published": "2026-12-25T16:23:17Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "Why Does China Get a Pass on Ukraine? - Unpublished.ca",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://unpublished.ca/opinion/why-does-china-get-a-pass-on-ukraine&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw1ip5h8kIPBcKNKmZsRhVex",
+                "summary": "Western governments could enforce existing <b>sanctions</b> far more aggressively without launching a <b>trade</b> war against China. But we should stop&nbsp;......",
+                "source": "Google Alert - Trade Sanctions",
+                "published": "2026-12-25T15:58:05Z",
+                "risk_score": 3,
+                "risk_color": "yellow"
+            },
+            {
+                "title": "China Launches All-Out Offensive, Vowing to \u201cRetaliate Decisively\u201d Over Trump's Pledge to ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://en.fnnews.com/news/202612252351209910&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw2CLNQuwoX0L1fRCuvqEE5F",
+                "summary": "... <b>Supply Chain</b> Disruption. Chinese Foreign Ministry spokesperson Guo Jiakun urged the United States to stop pushing the bill toward enactment and&nbsp;......",
                 "source": "Google Alert - Semiconductor Supply Chain",
-                "published": "2026-12-25T02:52:15Z",
+                "published": "2026-12-26T03:24:58Z",
                 "risk_score": 4.5,
                 "risk_color": "red"
             },
             {
-                "title": "Trump doesn't rule out US military action against Cuba - DW News",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.dw.com/en/trump-doesnt-rule-out-us-military-action-against-cuba/a-80293716&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw3zR-WKW5fngdd70PkwPMCr",
-                "summary": "Rubio is a son of Cuban immigrants, who has advocated for <b>regime change</b> in the island nation for years. ... government. The Trump administration&nbsp;......",
-                "source": "Google Alert - Regime Change",
-                "published": "2026-12-25T04:34:50Z",
-                "risk_score": 2,
-                "risk_color": "green"
-            },
-            {
-                "title": "Trump leaves Cuba <b>regime change</b> option open amid reports of US military plans - Mid-Day",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mid-day.com/news/world-news/article/trump-calls-cuba-a-failed-nation-refuses-to-rule-out-regime-change-23665491&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1WJwyV1Jzp2x_c_TpGd8OQ",
-                "summary": "US President Donald Trump has called Cuba a failed nation and declined to rule out <b>regime change</b>, while warning Iran against actions....",
-                "source": "Google Alert - Regime Change",
-                "published": "2026-12-25T04:33:26Z",
+                "title": "Tariff War Paused, but <b>Semiconductor</b> War Continues, Uncertainty Over 'Samsung-SK hynix ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.news1.kr/en/economy/1000023979&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw1gFMdIkqmKTNSa6F-i_tGS",
+                "summary": "The announcement also eased some of the uncertainty in the global <b>semiconductor supply chain</b>, and is seen as creating a more favorable environment for&nbsp;......",
+                "source": "Google Alert - Semiconductor Supply Chain",
+                "published": "2026-12-25T22:06:04Z",
                 "risk_score": 4.5,
                 "risk_color": "red"
             },
             {
-                "title": "The Domino Theory in Our Region.. Will <b>Regime Change</b> Start and Never Stop?! - YouTube",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DI7wuIL1YdWM&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw2C85FZBVhr3cM834_KV8LW",
-                "summary": "The Domino Theory in Our Region.. Will <b>Regime Change</b> Start and Never Stop?! | Free Opinion. @alhiwarchannel 454 likes 26K views 10h ago....",
+                "title": "UP BJP leader's call for 'reservation-free India' by 2047 draws Rahul Gandhi's ire",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.newindianexpress.com/states/uttar-pradesh/2026/Dec/25/up-bjp-leaders-call-for-reservation-free-india-by-2047-draws-rahul-gandhis-ire&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0V5i1iP-ftURBWngUANSMW",
+                "summary": "LUCKNOW: BJP leader and former MLA Udaybhan Karwariya has triggered a <b>political</b> controversy by calling for a roadmap to make India 'aarakshan-mukt' (&nbsp;......",
                 "source": "Google Alert - Regime Change",
-                "published": "2026-12-25T03:10:56Z",
+                "published": "2026-12-26T05:16:35Z",
                 "risk_score": 3,
                 "risk_color": "yellow"
             },
             {
-                "title": "Morocco\u2013Spain, The Strategic Interdependence of the Two Countries' National Security",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.atalayar.com/en/opinion/cherkaoui-roudani/morocco-spain-the-strategic-interdependence-of-the-two-countries-national-security/20261224144352231525.html&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw22EnOZmRjvaX2Sa3r9_si7",
-                "summary": "Security in this area depends on several functions: <b>maritime</b> surveillance, protection of <b>trade routes</b>, prevention of illicit trafficking, securing&nbsp;......",
+                "title": "Trump-Eisenkot meeting exposes gaps over Iran, Syria, and US military aid | The Jerusalem Post",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jpost.com/israel-news/politics-and-diplomacy/article-919306&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw08DFlXihbgC7BsAaCl3MFG",
+                "summary": "There is also the question of <b>regime change</b>. Unlike Netanyahu, Eisenkot ... But it will take more than a change of government in Israel to&nbsp;......",
+                "source": "Google Alert - Regime Change",
+                "published": "2026-12-26T04:46:05Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "US escalates military threats against Cuba - Chinadaily.com.cn",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chinadaily.com.cn/a/202612/26/WS6b2f0f7ee4b03ebf851a47fe.html&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw14_cwRhGuympfgvDGnWn1e",
+                "summary": "The US demands <b>regime change</b>, privatization of state-owned enterprises, and the release of political prisoners, while Cuba is only willing to make&nbsp;......",
+                "source": "Google Alert - Regime Change",
+                "published": "2026-12-26T01:08:02Z",
+                "risk_score": 2.5,
+                "risk_color": "yellow"
+            },
+            {
+                "title": "400 Arab <b>political</b> figures back Iranian Resistance, reject war, appeasement, and dictatorship |",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://english.mojahedin.org/news/400-arab-political-figures-back-iranian-resistance-reject-war-appeasement-and-dictatorship/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1_ux8brtiwMNAbhxltlMVo",
+                "summary": "... <b>regime</b>, and a return to the shah's dictatorship, endorsing democratic <b>change</b> by the Iranian people and their organized Resistance. The signatories&nbsp;......",
+                "source": "Google Alert - Regime Change",
+                "published": "2026-12-26T00:51:52Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "400 Arab <b>Political</b> Figures from 15 Countries Declare Support for Iran's Democratic Resistance",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://irannewsupdate.com/news/iranian-opposition/400-arab-political-figures-from-15-countries-declare-support-for-irans-democratic-resistance/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1vns-i1NDt3971eHvGXBhc",
+                "summary": "... <b>change</b> in Iran through the will of its population rather than foreign military intervention or <b>political</b> accommodation with the ruling <b>regime</b>. The&nbsp;......",
+                "source": "Google Alert - Regime Change",
+                "published": "2026-12-25T23:21:39Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "How the US-China chip war could trigger global trade chaos - Daily Times Of Bangladesh",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://tob.news/how-the-us-china-chip-war-could-trigger-global-trade-chaos/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw00CFYGoFRKX8f73JJItKPX",
+                "summary": "That agreement was intended to remove tariff uncertainty and guarantee the flow of <b>rare earth elements</b> from China to the United States. <b>Rare earths</b>&nbsp;......",
+                "source": "Google Alert - Rare Earth Elements",
+                "published": "2026-12-26T00:01:56Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "MSC warns of unauthorized cargo release risks in Ghana - Container News",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://container-news.com/msc-warns-of-unauthorized-cargo-release-risks-in-ghana/&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw1UiTK7DW14C2dmRuYnN6ds",
+                "summary": "... <b>port congestion</b>. According to MSC, the measures, issued under reference MOF/RPD/RAU/CCP.D1/10/26, prevent shipping lines from releasing delivery&nbsp;......",
+                "source": "Google Alert - Port Congestion",
+                "published": "2026-12-25T11:22:46Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "SDHI secures order from Norway's Wilson ASA to build Four 9,000 DWT Methanol Ready ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://indiashippingnews.com/maritime/sdhi-secures-order-from-norways-wilson-asa-to-build-four-9000-dwt-methanol-ready-dry-cargo-vessels/&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw3Lr1A-o4DpWGVpNFohJtwl",
+                "summary": "<b>Maritime</b>CompanyShipbuildingTrade &middot; Join WhatsApp Channel ... Strategically located on the west coast of India, close to key global <b>trade routes</b>&nbsp;......",
                 "source": "Google Alert - Maritime Trade Routes",
-                "published": "2026-12-24T16:07:47Z",
+                "published": "2026-12-26T03:05:50Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "Nexus Industrial REIT: Own A Piece Of Canada's <b>Logistics</b> Warehouses Below Book Value",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://seekingalpha.com/article/4980094-nexus-industrial-reit-own-a-piece-of-canadas-logistics-warehouses-below-book-value&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw3qfn4ZLCgWUw6uBwdPNnJ7",
-                "summary": "Nexus Industrial REIT earns a Buy rating on <b>resilient logistics</b> demand, revenue and earnings growth, investment-grade credit,&nbsp;......",
+                "title": "Iran, Uzbekistan Move to Expand Strategic Transport Links",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://kayhan.ir/en/news/156986/iran-uzbekistan-move-to-expand-strategic-transport-links&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw1Z3hRmqAm-IrQUv7VBfunO",
+                "summary": "... shipping routes and overseas markets. ... Iranian ports, including Bandar Abbas and Chabahar, offer additional access to <b>maritime trade routes</b>....",
+                "source": "Google Alert - Maritime Trade Routes",
+                "published": "2026-12-25T19:53:33Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Iran's <b>transport</b> lifelines keep moving through war: deputy <b>transport</b> minister - Tehran Times",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tehrantimes.com/news/533428/Iran-s-transport-lifelines-keep-moving-through-war-deputy-transport&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw2hBBcETlJPBKOG3LbTSdPB",
+                "summary": "Some details of those efforts would be released at an appropriate time, he added. Wartime <b>resilience</b> and rapid repairs. Ghorbani said road freight&nbsp;......",
                 "source": "Google Alert - Logistics Resilience",
-                "published": "2026-12-24T11:16:24Z",
-                "risk_score": 1.5,
-                "risk_color": "green"
+                "published": "2026-12-25T10:38:11Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
             },
             {
-                "title": "The <b>Arctic</b> is Turning into a Military Outpost: Newsweek Showed a Map of 53 Military Facilities",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.inbox.eu/1515ecs-the-arctic-is-turning-into-a-military-outpost-newsweek-showed-a-map-of-53-military-facilities%3Flanguage%3Den&ct=ga&cd=CAIyGmY2ZjM2ZDQ0ZDliYWRmYWE6Y29tOmVuOklO&usg=AOvVaw3qscEZ5vxG6P_oO7MXnbne",
-                "summary": "### **Struggle for <b>Shipping Routes</b> and Natural Resources** Military rivalry in the <b>Arctic</b> also has an economic component. The melting ice&nbsp;......",
-                "source": "Google Alert - Arctic Trade Routes",
-                "published": "2026-12-24T17:08:08Z",
-                "risk_score": 1,
+                "title": "Indian OMCs face \u20b91.4 lakh crore funding requirement in FY27 amid crude <b>price volatility</b>: CareEdge",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://auto.economictimes.indiatimes.com/news/oil-and-lubes/indian-omcs-face-1-4-lakh-crore-funding-requirement-in-fy27-amid-crude-price-volatility-careedge/137041484&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw38zghXl12rHmGq1c1vr8Fg",
+                "summary": "... <b>price volatility</b>: CareEdge. Indian oil marketing companies are likely to ... Higher <b>freight rates</b>, war-risk insurance premiums and longer <b>shipping</b>&nbsp;......",
+                "source": "Google Alert - Freight Rate Volatility",
+                "published": "2026-12-25T15:28:15Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "Fuel retailers face \u20b91.4 lakh cr funding needs in FY27 as crude <b>volatility</b>, capex push debt higher",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.livemint.com/focus/fuel-retailers-face-rs-1-4-lakh-cr-funding-needs-in-fy27-as-crude-volatility-capex-push-debt-higher-11798176821752.html&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw0vQcx0bWKXZ1KThVf4hAYr",
+                "summary": "... <b>costs</b> for Indian refiners. Higher <b>freight rates</b>, war-risk insurance premiums and longer <b>shipping</b> routes have also increased the amount of working&nbsp;......",
+                "source": "Google Alert - Freight Rate Volatility",
+                "published": "2026-12-25T08:34:55Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "Oil companies face Rs 1.4 lakh crore funding gap in FY27 as crude <b>costs</b> rise: Report",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.economictimes.com/industry/energy/oil-gas/oil-companies-face-rs-1-4-lakh-crore-funding-gap-in-fy27-as-crude-costs-rise-report/articleshow/137033527.cms&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw1cI5MAySLHmThiE6MUsA44",
+                "summary": "... <b>volatility</b> and LPG losses constrained overall cash generation ... Higher <b>freight rates</b>, war-risk insurance premiums and longer <b>shipping</b>&nbsp;......",
+                "source": "Google Alert - Freight Rate Volatility",
+                "published": "2026-12-25T06:05:55Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "WVU Tech included in $5 million <b>mining</b> workforce development effort - The Register-Herald",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.register-herald.com/news/local_news/wvu-tech-included-in-5-million-mining-workforce-development-effort/article_0aa7fb6a-1544-45ec-84b1-897960b738ec.html&ct=ga&cd=CAIyGmU0ZDE2NzA0MThmMTdhNzI6Y29tOmVuOklO&usg=AOvVaw1G_BdfEWtG4PGF2I-jkKob",
+                "summary": "MORGANTOWN \u2014 To help address a national <b>shortage</b> of mining and <b>critical minerals</b> professionals, West Virginia University has been awarded a $5&nbsp;......",
+                "source": "Google Alert - Critical Mineral Shortage",
+                "published": "2026-12-25T16:06:41Z",
+                "risk_score": 1.5,
                 "risk_color": "green"
             }
         ],
         "CYBER & TECH": [
             {
-                "title": "More Than 25% Of Global Sectors Face Deteriorating Credit Outlook In 2027: Fitch",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.businessworld.in/article/more-than-25-of-global-sectors-face-deteriorating-credit-outlook-in-2027-fitch-639948&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1ZqfTewOC70kAccA8hH8b8",
-                "summary": "Fitch identifies AI investment uncertainty, high interest rates, <b>geopolitical risks</b> and sovereign debt pressures as key threats to global credit&nbsp;......",
+                "title": "Credit <b>risks</b> set to widen across global sectors in 2027 amid AI and <b>geopolitical</b> uncertainty: Fitch",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://asiainsurancepost.com/archives/87305&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw33F9NmwFJMGoeKVHU3pUL0",
+                "summary": "Fitch identified uncertainty surrounding AI monetisation and capital expenditure, higher interest rates, <b>geopolitical risks</b> and fiscal&nbsp;......",
                 "source": "Google Alert - Geopolitical Risk",
-                "published": "2026-12-25T05:37:56Z",
-                "risk_score": 2.5,
+                "published": "2026-12-26T02:42:29Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Fair Value, Friday, December 25, 2026 - Buttondown",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://buttondown.com/fairvalue/archive/fair-value-friday-december-25-2026/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3al673FQrRBYuc3yxPPKcv",
+                "summary": "... <b>geopolitical risk</b> premiums. The big story. The quiet holiday week masks a profound shift in global liquidity. While headline equity indices drift&nbsp;......",
+                "source": "Google Alert - Geopolitical Risk",
+                "published": "2026-12-26T02:36:49Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0zp1GGsDsuhFB5dyOCHeKU",
+                "summary": "... <b>geopolitical risks</b> and the sustainability of demand for advanced computing chips ... For Indian investors, the bigger risk is concentration, not missing&nbsp;......",
+                "source": "Google Alert - Geopolitical Risk",
+                "published": "2026-12-26T01:03:13Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Political violence puts human rights at <b>risk</b> | The Daily Star",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thedailystar.net/news/bangladesh/news/political-violence-puts-human-rights-risk-4369666&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2Abx9nuoURp5S10jp3Bb7U",
+                "summary": "... <b>Geopolitical</b> Insights &middot; Big Picture &middot; Wisdom &middot; Unheard Voices &middot; Youth &middot; Academics &middot; Career and Skills &middot; Campus Life &middot; Off Campus &mid...",
+                "source": "Google Alert - Geopolitical Risk",
+                "published": "2026-12-26T00:00:55Z",
+                "risk_score": 3,
                 "risk_color": "yellow"
             },
             {
-                "title": "Over a quarter of global sectors face worsening credit outlook in 2027: Fitch - Business Line",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thehindubusinessline.com/economy/over-a-quarter-of-global-sectors-face-worsening-credit-outlook-in-2027-fitch/article71855609.ece&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1P37CFq6vZohLkU53wqg3E",
-                "summary": "Fitch says over a quarter of 300 sectors face deteriorating credit outlooks in 2027 amid AI, higher rates, and <b>geopolitical risks</b>....",
+                "title": "<b>Geopolitical risk</b> hotspots for 2027 - Crisis Monitor",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://crisismonitor.gr/en/2026/12/25/geopolitical-risk-hotspots-2027/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2cMYs67DMzxIB5wml3dL3A",
+                "summary": "Ukraine, Iran, the Red Sea and cybersecurity top the CFR's list of <b>risks</b> for 2027. Chatham House identifies the political and economic tests&nbsp;......",
                 "source": "Google Alert - Geopolitical Risk",
-                "published": "2026-12-25T05:00:59Z",
-                "risk_score": 1,
-                "risk_color": "green"
+                "published": "2026-12-25T19:50:58Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
             },
             {
-                "title": "Credit <b>risks</b> set to widen across global sectors in 2027 amid AI and <b>geopolitical</b> uncertainty",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.aninews.in/news/business/credit-risks-set-to-widen-across-global-sectors-in-2027-amid-ai-and-geopolitical-uncertainty-fitch20261225083646&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2NUQLBI9sk0rWlrkixDwdc",
-                "summary": "Fitch identified uncertainty surrounding AI monetisation and capital expenditure, higher interest rates, <b>geopolitical risks</b> and fiscal vulnerabilities&nbsp;......",
+                "title": "Cyprus Economy Faces <b>Risks</b> Despite Strong Growth Prospects - POLITIS",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://en.politis.com.cy/news/economy/1088807/cyprus-economy-faces-risks-despite-strong-growth-prospects&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1bpbA2YgofUGBT4adY-n8D",
+                "summary": "The <b>risks</b> include an escalation of <b>geopolitical</b> tensions, disruptions to supply chains, extreme weather events and potential wage increases and profit&nbsp;......",
                 "source": "Google Alert - Geopolitical Risk",
-                "published": "2026-12-25T03:11:53Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Front-loaded <b>risk</b> planning urged for firms going global - Chinadaily.com.cn",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chinadaily.com.cn/a/202612/25/WS6b2dc57de4b03ebf851a458a.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0B6Rjgw74I0RSPxzxIE3za",
-                "summary": "... <b>geopolitical risk</b> management, and incorporating cybersecurity and data security into its scope. Disruptions to shipping can delay the delivery of&nbsp;......",
-                "source": "Google Alert - Geopolitical Risk",
-                "published": "2026-12-25T02:03:42Z",
+                "published": "2026-12-25T19:38:33Z",
                 "risk_score": 3.5,
                 "risk_color": "red"
             },
             {
-                "title": "Green growth outpaces stalled climate talks - Chinadaily.com.cn",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chinadaily.com.cn/a/202612/25/WS6b2dc2d2e4b03ebf851a4557.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1BtPA059vKErBhlnTHa0_i",
-                "summary": "The <b>International</b> Energy Agency's <b>Global</b> Energy ... <b>energy security</b> concerns would leave emissions reductions well short of <b>global</b> climate goals....",
-                "source": "Google Alert - Global Energy Security",
-                "published": "2026-12-25T01:47:42Z",
+                "title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading \u2013 Kitco PM Report",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0VKl1TV64Q8k1rPN1v4mwo",
+                "summary": "... <b>geopolitical risk</b> premium over the past two sessions has provided some relief for financial markets. Advertisement. Asian equity markets were&nbsp;......",
+                "source": "Google Alert - Geopolitical Risk",
+                "published": "2026-12-25T19:16:04Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "Opinion: Why building a competitive UK supply chain is our greatest <b>energy security</b> imperative",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.energyvoice.com/renewables-energy-transition/wind/608987/opinion-why-building-a-competitive-uk-supply-chain-is-our-greatest-energy-security-imperative/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0l_a2l7_1qvLPwUldGQMiF",
-                "summary": "For over two decades, the UK has led the <b>world</b> in deploying offshore wind. From towering turbines in the North Sea to pioneering floating arrays off&nbsp;......",
+                "title": "The rise of critical minerals diplomacy - Mining.com.au",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://mining.com.au/the-rise-of-critical-minerals-diplomacy/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1BdslMCr3sl6t34RlseRni",
+                "summary": "In the <b>global</b> race to secure critical mineral supply chains, it's no ... <b>world</b>, including defence, <b>energy security</b>, and the green transition....",
                 "source": "Google Alert - Global Energy Security",
-                "published": "2026-12-24T23:13:08Z",
+                "published": "2026-12-25T16:31:09Z",
+                "risk_score": 2.5,
+                "risk_color": "yellow"
+            },
+            {
+                "title": "Despite Geopolitical Challenges, Saudi Exports Continue Flowing to <b>Global</b> Markets",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://english.aawsat.com/business/5356716-despite-geopolitical-challenges-saudi-exports-continue-flowing-global-markets&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3H8CJUaYp7CiFYg8ujwRvC",
+                "summary": "Beyond boosting domestic trade and economic performance, the results support <b>global energy security</b>, maintain market stability, and ensure continued&nbsp;......",
+                "source": "Google Alert - Global Energy Security",
+                "published": "2026-12-25T13:51:18Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "<b>Asia</b>-<b>Pacific</b> banks strengthen cyber defences ahead of Christmas holidays",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://indonesiabusinesspost.com/8159/markets-and-finance/asia-pacific-banks-strengthen-cyber-defences-ahead-of-christmas-holidays&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2AhWLZoeMo2C8GcO2sspBm",
+                "summary": "The holiday season can create opportunities for hackers to exploit gaps in corporate <b>security</b> coverage. The growing use of artificial intelligence&nbsp;......",
+                "source": "Google Alert - Indo-Pacific Security",
+                "published": "2026-12-25T14:01:36Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "T\u00fcrkiye's S-400 Exit Could Unlock F-35 Deal and Reshape <b>Indonesia's</b> Air Defences",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://defencesecurityasia.com/en/turkiye-s400-indonesia-f35-south-china-sea/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1HD5EFHMFZyCC1G0YVRVju",
+                "summary": "(DEFENCE <b>SECURITY ASIA</b>) \u2014 T\u00fcrkiye has begun relinquishing its Russian-made S-400 Triumf air defence systems, with <b>Indonesia</b> identified as their&nbsp;......",
+                "source": "Google Alert - Indo-Pacific Security",
+                "published": "2026-12-25T09:51:25Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
@@ -425,836 +641,557 @@
                 "risk_color": "green"
             },
             {
-                "title": "China's information manipulation hits Japan, Philippines, Taiwan, researchers say",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://ipdefenseforum.com/2026/12/china-s-information-manipulation-hits-japan-philippines-taiwan-researchers-say/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw0hHeEfSdNjK-6viordN4Ts",
-                "summary": "We continue standing with friends and allies \u200bacross the <b>Indo</b>-<b>Pacific</b> to advance our shared prosperity, <b>security</b> and values \u2014 that \u200bincludes Taiwan.\u201d....",
+                "title": "Japan is rearming, and Beijing is running out of words - Firstpost",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.firstpost.com/opinion/japan-is-rearming-and-beijing-is-running-out-of-words-14069068.html/amp&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2qx0uzEXz_DClYkaz_W7OP",
+                "summary": "Japan is preparing ... (Aadil Brar is a Taiwan-based reporter and analyst who covers China, Taiwan, and <b>security</b> in East Asia....",
                 "source": "Google Alert - Indo-Pacific Security",
-                "published": "2026-12-24T21:46:36Z",
+                "published": "2026-12-25T07:38:50Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "The Atlantic Council's greatest hits of 2026",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.atlanticcouncil.org/dispatches/the-atlantic-councils-greatest-hits-of-2026/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1mSuOPK5ebYhtrhoV0LjQ_",
-                "summary": "Meanwhile, our Cyber Statecraft Initiative highlighted <b>security</b> risks to the very infrastructure that the AI race depends on. And our Economic&nbsp;......",
-                "source": "Google Alert - Indo-Pacific Security",
-                "published": "2026-12-24T15:23:34Z",
-                "risk_score": 1,
+                "title": "<b>China</b> Taiwan <b>Tension</b>: \u091a\u0940\u0928 \u0915\u094b \u091f\u0915\u094d\u0915\u0930 \u0926\u0947\u0928\u0947 \u0915\u0940 \u0924\u093e\u0907\u0935\u093e\u0928 \u092d\u0940 \u0915\u0930 \u0930\u0939\u093e \u0924\u0948\u092f\u093e\u0930\u0940 - YouTube",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D8lqpUO6SEu4&ct=ga&cd=CAIyGmQxMDEzNWQyYThlOGM3NmE6Y29tOmVuOklO&usg=AOvVaw2QddZw0my4SUx4fGeJ25oo",
+                "summary": "'Sindoor Declassified' | BrahMos Spreads Across <b>South China Sea</b>: A Conversation With General Shankar. Taiwan Talks\u20221.8M views &middot; 10:35 &middot; Go to channel&nbsp;......",
+                "source": "Google Alert - South China Sea Tension",
+                "published": "2026-12-25T21:57:51Z",
+                "risk_score": 2,
                 "risk_color": "green"
             },
             {
-                "title": "China's Reported Il-78 Tanker Order Could Extend <b>Pacific</b> Air Reach",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://defencesecurityasia.com/en/china-russia-il-78-tanker-order-pacific-air-power/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2mGQuvFDFkNMrRJHtFFN-D",
-                "summary": "(DEFENCE <b>SECURITY ASIA</b>) \u2014 China has reportedly ordered Russian Il-78MK-90A aerial refuelling aircraft, a potential addition to its growing tanker&nbsp;......",
-                "source": "Google Alert - Indo-Pacific Security",
-                "published": "2026-12-24T15:16:24Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Cyberattacks on banks worldwide prompt calls to keep cash at home - Nation Thailand",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nationthailand.com/news/world/40075038&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw2UvewFAiZbwmNq24MLZN_u",
-                "summary": "The <b>disruption</b> has spread beyond the financial sector, affecting supermarket <b>supply chains</b>, food refrigeration systems and government services&nbsp;......",
-                "source": "Google Alert - Supply Chain Disruption",
-                "published": "2026-12-25T05:16:30Z",
-                "risk_score": 3,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "Daymond John Reveals Sudden Success Problem for Businesses - Shark Tank Blog",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.sharktankblog.com/daymond-john-shark-tank-business-challenges/&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw1La33zQxvp5Ph9RtDg4A2_",
-                "summary": "Daymond John Highlights the Risks of Sudden Business Growth. In today's geopolitical scenario, <b>supply chain disruptions</b> have become the new norm....",
-                "source": "Google Alert - Supply Chain Disruption",
-                "published": "2026-12-25T01:35:43Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Page 313 | State Street SPDR S&amp;P 500 Fssl Fuel Rsrvs Free ETF (SPYX) Related Stock Analysis",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://seekingalpha.com/symbol/SPYX/related-analysis%3Fpage%3D313&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw0kF8Fk_w1jIu-trShqo4c5",
-                "summary": "Global Trade Outlook 2022: Moderate Growth; <b>Supply Chain Disruption</b> Likely To Continue In H1 &middot; Markit Wed, Jan 12, 2022. Save. 7 Reasons Markets&nbsp;......",
-                "source": "Google Alert - Supply Chain Disruption",
-                "published": "2026-12-25T01:03:01Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "How can companies identify which suppliers are affected by a critical event? - Everbridge",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.everbridge.com/how-can-companies-identify-which-suppliers-are-affected-by-a-critical-event/&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw10SvuFp-lPMZMEfzUpHe2J",
-                "summary": "See <b>supply chain</b> risks before they become <b>disruptions</b>. Explore how Everbridge Risk Intelligence provides real-time threat monitoring and contextual&nbsp;......",
-                "source": "Google Alert - Supply Chain Disruption",
-                "published": "2026-12-25T00:21:45Z",
-                "risk_score": 2.5,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "Bridgnorth Aluminium \u201ccautiously optimistic\u201d but energy costs, international trade policy and ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.insidermedia.com/news/midlands/bridgnorth-aluminium-cautiously-optimistic-but-energy-costs-international-trade-policy-and-supply-chain-security-to-remain-major-themes-for-uk-manufacturing&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw1FimwCJI2tC1ACs3l1BB0y",
-                "summary": "&quot;All of this has been achieved against a backdrop of significant <b>disruption</b> to global aluminium <b>supply chains</b>, particularly following events in the&nbsp;......",
-                "source": "Google Alert - Supply Chain Disruption",
-                "published": "2026-12-24T20:03:47Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Closing the Lead-Time Gap: A System Dynamics Model of Construction <b>Supply Chain</b> Mitigation",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://ascelibrary.org/doi/10.1061/JCEMD4.COENG-19204&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw1r14uiTFHdFegLFaE2BOp8",
-                "summary": "SD offers a powerful alternative to model causal feedback loops, accumulations, and time delays, enabling the analysis of how <b>supply</b>-<b>chain disruptions</b>&nbsp;......",
-                "source": "Google Alert - Supply Chain Disruption",
-                "published": "2026-12-24T19:42:00Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "DOE Releases NOPR Meant to Cut Risks from Foreign Grid Components - RTO Insider",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.rtoinsider.com/154062-doe-releases-nopr-meant-to-cut-risks-from-foreign-grid-components/&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw2ra93RvIki7BH113l8rUpr",
-                "summary": "... <b>supply chains</b> are more vulnerable to <b>disruptions</b>. \u201cThese concerns may arise from an individual transaction, a class of transactions, or the&nbsp;......",
-                "source": "Google Alert - Supply Chain Disruption",
-                "published": "2026-12-24T19:29:37Z",
-                "risk_score": 2.5,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "Trump to sign chip export controls into law 'soon,' NBC News reports - CNBC TV18",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.cnbctv18.com/world/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-20060598.htm&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw3OF4EZGT34q5D5UUBzhjdj",
-                "summary": "Find out how impacted tech giants plan to navigate the impending <b>supply chain disruption</b>. +Follow on Google Add as preferred source. US President&nbsp;......",
-                "source": "Google Alert - Supply Chain Disruption",
-                "published": "2026-12-24T18:55:08Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "US China Trade Truce Extended 6 Months Until July 2027 | Manufacturing.net",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.manufacturing.net/supply-chain/news/22980606/us-china-trade-truce-extended-6-months-until-july-2027&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw1Qua2Uf8aj2j4LzwcnBCOU",
-                "summary": "<b>Supply Chain</b>. U.S. and China Extend Trade Truce Six Months Amid Chip ... Extending the truce again &quot;avoids unnecessary <b>disruption</b> to the&nbsp;......",
-                "source": "Google Alert - Supply Chain Disruption",
-                "published": "2026-12-24T16:45:00Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "First Shift: U.S.\u2013China truce extended as freight risks shift",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.scmr.com/article/first-shift-u.s.china-truce-extended-as-freight-risks-shift&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw1Rh4CgWmOlWS8IrFXS8DiT",
-                "summary": "Why do <b>supply chains</b> need to (re)design for polycrisis, not <b>disruption</b>? ... The 2026 NextGen <b>Supply Chain</b> Conference will give <b>supply chain</b> leaders an\u2026...",
-                "source": "Google Alert - Supply Chain Disruption",
-                "published": "2026-12-24T13:55:25Z",
-                "risk_score": 3,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "Strong Public Finances Boost Cyprus' Credit Rating Outlook - POLITIS",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://en.politis.com.cy/news/economy/1088783/strong-public-finances-boost-cyprus-credit-rating-outlook&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw0beNthJE2ZQV8fUl6UJL4-",
-                "summary": "... <b>debt crisis</b>. \u201cIn Europe, <b>sovereign</b> credit rating developments remained the most dynamic globally. The credit ratings of countries such as Greece&nbsp;......",
-                "source": "Google Alert - Sovereign Debt Crisis",
-                "published": "2026-12-24T10:13:17Z",
+                "title": "Taiwan tells ships to defy <b>Chinese</b> traffic control orders as Beijing launches enforcement ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://goachronicle.com/taiwan-tells-ships-to-defy-chinese-traffic-control-orders-as-beijing-launches-enforcement-operation-east-of-island/&ct=ga&cd=CAIyGmQxMDEzNWQyYThlOGM3NmE6Y29tOmVuOklO&usg=AOvVaw14XHxyI_UVIf_Ksitoowf3",
+                "summary": "China Taiwan conflict &middot; Chinese traffic control orders &middot; Freedom of navigation &middot; G7 Taiwan statement &middot; <b>South China Sea</b> &middot; Taiwan China <b>tensions</b>&nbsp;......",
+                "source": "Google Alert - South China Sea Tension",
+                "published": "2026-12-25T16:33:14Z",
                 "risk_score": 1.5,
                 "risk_color": "green"
             },
             {
-                "title": "<b>Financial</b> Agency Relocation Driven by Politics Sidelines <b>Crisis</b> Readiness - Seoul Economic Daily",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://en.sedaily.com/opinion/2026/12/24/financial-agency-relocation-driven-by-politics-sidelines&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw0f53SX63LzfY1vPjHzIOVK",
-                "summary": "The <b>government</b> on Dec. 23 announced its second plan to relocate public institutions outside the capital region, the first such push in 21 years since&nbsp;......",
-                "source": "Google Alert - Sovereign Debt Crisis",
-                "published": "2026-12-24T09:41:42Z",
-                "risk_score": 3,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "Reconciling Fiscal Discipline with Human Capital Development - DailyNews",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://dailynews.lk/2026/12/24/general-opinion/1058992/reconciling-fiscal-discipline-with-human-capital-development/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw3xpleR3ncc9CIkLj6GE_JK",
-                "summary": "These are indispensable elements, particularly for a country such as Sri Lanka, which has experienced a severe economic and <b>sovereign debt crisis</b>....",
-                "source": "Google Alert - Sovereign Debt Crisis",
-                "published": "2026-12-24T07:52:22Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "U.S. and China Extend <b>Trade</b> Truce to July 2027 as Trump Says He Will Sign New Chip Curbs",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.latintimes.com/us-china-trade-truce-chip-export-limits-603411&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw3F23x9LxTsGlo84zi_T2Kp",
-                "summary": "It is not a blanket freeze on <b>trade restrictions</b>: a senior official said export controls fall outside it. The extension followed Trump's December&nbsp;......",
-                "source": "Google Alert - Trade Sanctions",
-                "published": "2026-12-25T03:25:15Z",
-                "risk_score": 2,
-                "risk_color": "green"
-            },
-            {
-                "title": "India's <b>Semiconductor</b> Industry to Drive Manufacturing and Chip Development in 2027",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fortuneindia.com/technology/indias-semiconductor-industry-to-focus-on-manufacturing-end-to-end-chip-development-in-2027/177931&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw1GTMqJ4D_TXDw4tpvPq9b1",
-                "summary": "India's semiconductor industry is expected to focus on strengthening domestic supply chains ... <b>semiconductor value chain</b>. AI agents to accelerate chip&nbsp;......",
-                "source": "Google Alert - Semiconductor Supply Chain",
-                "published": "2026-12-25T04:31:41Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Chips Industry: Latest Market Outlook, Growth Trends &amp; 2024 Development Forecast - 36\u6c2a",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://eu.36kr.com/en/p/4127064152201992&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw3gBaZGqnB1fqh9kGZYjcnT",
-                "summary": "The resulting <b>chain</b> reaction is a surge in demand and <b>supply</b> shortages across the entire <b>semiconductor</b> industrial <b>chain</b>. More AI accelerators&nbsp;......",
-                "source": "Google Alert - Semiconductor Supply Chain",
-                "published": "2026-12-25T04:03:53Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "U.S. and China Extend Trade Truce for Six Months",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chosun.com/english/world-en/2026/12/25/GHSLSI3EX5BCVO35SYQFNFPBII/&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw3TSvnGnBofzUNe4MdRf59P",
-                "summary": "In this case, the <b>semiconductor supply chains</b> of the U.S. and allies could be hit in reverse. Trump also hinted at a negative stance on the bill&nbsp;......",
-                "source": "Google Alert - Semiconductor Supply Chain",
-                "published": "2026-12-25T03:54:03Z",
+                "title": "Thailand and Asian Economies Face Ten Major Structural Risks Through 2027",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thailand-business-news.com/news/347838-thailand-and-asian-economies-face-ten-major-structural-risks-through-2027&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw3nmwr9zoBGg5KLyD7OtS2M",
+                "summary": "Corporate boards face mounting pressure to reevaluate <b>supply chain</b> dependencies before external shocks <b>disrupt</b> capital flows and trade volumes....",
+                "source": "Google Alert - Supply Chain Disruption",
+                "published": "2026-12-26T02:51:25Z",
                 "risk_score": 2.5,
                 "risk_color": "yellow"
             },
             {
-                "title": "From GPUs to Gigawatts: The Year AI Reshaped the <b>Semiconductor</b> Industry - semivision",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://tspasemiconductor.substack.com/p/from-gpus-to-gigawatts-the-year-ai%3Futm_source%3Dsubstack%26utm_medium%3Demail%26utm_content%3Dshare%26action%3Dshare&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw1BHSMAv-MWM49_eEW2dtIL",
-                "summary": "Made in America, Built by Taiwan: Inside Trump's New AI Superchip <b>Supply Chain</b> ... Microsoft gave Maia 200 216 GB of high-bandwidth memory (HBM) for AI&nbsp;......",
+                "title": "Firm countermeasures to US' export bill vowed - China Daily HK",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chinadailyasia.com/article/644816&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw0v8Q-jU8_Lm0UQr7pMBfVQ",
+                "summary": "Implementation of the legislation would inevitably cause massive <b>disruption</b> and turmoil across global industrial and <b>supply chains</b>, the commerce&nbsp;......",
+                "source": "Google Alert - Supply Chain Disruption",
+                "published": "2026-12-26T02:07:50Z",
+                "risk_score": 2.5,
+                "risk_color": "yellow"
+            },
+            {
+                "title": "Learn Why The Bull Case For Woolworths Group (ASX:WOW) Could Change Following ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://simplywall.st/stocks/au/consumer-retailing/asx-wow/woolworths-group-shares/news/learn-why-the-bull-case-for-woolworths-group-asxwow-could-ch&ct=ga&cd=CAIyGmJjZDE0NTUyMDYyMmYyODk6Y29tOmVuOklO&usg=AOvVaw00YENeZYsaKG3GC81BzS5y",
+                "summary": "... <b>disruptions</b> and manual workarounds in its <b>supply chain</b>. Scan other supermarkets and retailers that could benefit from similar <b>disruptions</b> by&nbsp;......",
+                "source": "Google Alert - Supply Chain Disruption",
+                "published": "2026-12-26T01:33:09Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Isabel Schnabel flags ECB rate mistakes and AI <b>debt</b> risks",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://ceo.com.pl/en/ecb-schnabel-ai-debt-risks-89698/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw3WQfcoinXg8dbFKVgmy3PN",
+                "summary": "... debt-financed AI investment and rising <b>sovereign debt</b> threaten financial stability ... financial <b>crisis</b> and a prolonged recession, but the ECB&nbsp;......",
+                "source": "Google Alert - Sovereign Debt Crisis",
+                "published": "2026-12-25T07:51:47Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "Trump to Sign Chip Export Control Law; Limited Impact on TSMC, New Compliance ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://mx.ibtimes.com/trump-chip-export-control-law-9087&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw10d6YSYriRHmtN0aDV7vCo",
+                "summary": "... <b>semiconductor</b> industry in terms of regulatory compliance and <b>supply chain</b> management. (Image for illustrative purposes only/Pixabay). US President&nbsp;......",
                 "source": "Google Alert - Semiconductor Supply Chain",
-                "published": "2026-12-25T02:34:48Z",
+                "published": "2026-12-26T05:01:47Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "US-China AI Chip Curbs: Trump Reverses Course on 3-Act Bill - NiftyTrader",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.niftytrader.in/markets/us-china-ai-chip-curbs-trump-reverses/&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw2Hevn4ceKe8XmbXU65_GiN",
+                "summary": "... supply-chain planning. Company, Business exposure, Potential impact ... Potential indirect impact through <b>semiconductor supply chains</b>. ASML&nbsp;......",
+                "source": "Google Alert - Semiconductor Supply Chain",
+                "published": "2026-12-26T03:45:41Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Vietnam gradually strengthens its position in global <b>semiconductor value chain</b>",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://en.sggp.org.vn/vietnam-gradually-strengthens-its-position-in-global-semiconductor-value-chain-post131878.html&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw2B4i67ZnEQrBiLIxe8_OIb",
+                "summary": "To move further up the global <b>semiconductor value chain</b>, Vietnam needs to master technologies, increase domestic value creation,&nbsp;......",
+                "source": "Google Alert - Semiconductor Supply Chain",
+                "published": "2026-12-26T00:40:45Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Four key points about the bill Trump plans to sign on chip export controls for China",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.zaobao.com.sg/en/news/world/four-key-points-about-bill-trump-plans-sign-chip-export-controls-china&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw3o2O5qeSTH_Vrw-BZyVLaI",
+                "summary": "The move is expected to heighten US-China tensions and have repercussions for the global <b>semiconductor supply chain</b>. 1. Greater congressional&nbsp;......",
+                "source": "Google Alert - Semiconductor Supply Chain",
+                "published": "2026-12-26T00:13:33Z",
                 "risk_score": 2,
                 "risk_color": "green"
             },
             {
-                "title": "U.S.-China Tariff Truce Extended Six Months; Chip Export Control Bill Emerges as New Variable",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://en.sedaily.com/society/2026/12/25/us-china-tariff-truce-extended-six-months-chip-export&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw0D43A-oGzu_x-OM5pZSOkK",
-                "summary": "Global investors should raise their Asia allocation centered on the <b>semiconductor supply chains</b> ... When investing in the AI chip value chain&nbsp;......",
+                "title": "China weighs rare-earth export ban as Trump prepares to sign AI chip-export law",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://ceoeconomy.com/article/china-weighs-rare-earth-export-ban-as-trump-prepares-to-sign-ai-chip-e&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw23kuFDEKq_2Rjdz4yDJ01L",
+                "summary": "... <b>supply</b>-<b>chain</b> risk for manufacturers. By CEO Economy Economics Desk ... <b>semiconductor</b> controls. Sources. Tech Times: Tech Times report, 2026-12&nbsp;......",
                 "source": "Google Alert - Semiconductor Supply Chain",
-                "published": "2026-12-25T02:17:05Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "TSMC to Capture 90% of Fourth-Quarter Foundry Growth - The Elec Inc.",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thelec.net/news/articleView.html%3Fidxno%3D16782&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw1D5hcNmTS2jXgfvu38h0FL",
-                "summary": "... <b>Semiconductor</b> Manufacturing Co. ... Latest Stories <b>Semiconductor</b> Display Panel Battery <b>Supply Chain</b> Defense\u00b7Energy Biotech Product Finance IT\u00b7Gaming Y&nbsp;......",
-                "source": "Google Alert - Semiconductor Supply Chain",
-                "published": "2026-12-25T01:50:11Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Broadcom (AVGO.US) Eyes Samsung for Advanced Packaging to Challenge NVIDIA in AI ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.kucoin.com/news/flash/broadcom-avgo-us-eyes-samsung-for-advanced-packaging-to-challenge-nvidia-in-ai-chip-market&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw2TJvOcMOxghqU0DqCvZnEC",
-                "summary": "... <b>supply chain</b>. From the closing price of $316.37 before the earnings ... The management raised its fiscal year 2027 AI <b>semiconductor</b> revenue&nbsp;......",
-                "source": "Google Alert - Semiconductor Supply Chain",
-                "published": "2026-12-25T01:32:54Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "3 Stocks to Watch as New AI Chip Export Rules Reshape <b>Supply Chains</b> - Simply Wall St",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://simplywall.st/stocks/us/semiconductors/nasdaq-amkr/amkor-technology/news/3-stocks-to-watch-as-new-ai-chip-export-rules-reshape-supply&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw2mdaUKitHrNZLrssAOYFoQ",
-                "summary": "Overview: Amkor Technology provides outsourced <b>semiconductor</b> packaging and testing that helps chipmakers keep advanced AI and compute production&nbsp;......",
-                "source": "Google Alert - Semiconductor Supply Chain",
-                "published": "2026-12-25T01:18:41Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "2 chemical stocks in India's Rs 1.27 lakh cr chip push. One supplies 10+ global chipmakers",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.financialexpress.com/market/stock-insights/2-chemical-stocks-in-indias-rs-1-27-lakh-cr-chip-push-one-supplies-10-global-chipmakers/4418812/&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw0WyGgtmc7k2s5_kbM37M35",
-                "summary": "Chipmakers aren't the only ones benefiting from India's <b>semiconductor</b> push. Two chemical companies are quietly entering the <b>supply chain</b>,&nbsp;......",
-                "source": "Google Alert - Semiconductor Supply Chain",
-                "published": "2026-12-24T23:57:20Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount - Al Jazeera",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw39ZkGov3DtDh1m1YnxH9fG",
-                "summary": "US President Donald Trump has declined to rule out <b>regime change</b> in Cuba, calling the country a \u201cfailed nation\u201d while speaking to reporters at his&nbsp;......",
-                "source": "Google Alert - Regime Change",
-                "published": "2026-12-25T04:33:26Z",
+                "published": "2026-12-25T20:58:23Z",
                 "risk_score": 3.5,
                 "risk_color": "red"
             },
             {
-                "title": "Sadler to Newsmax: Cuba Deal Requires <b>Regime Change</b> - Yahoo",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.yahoo.com/news/politics/articles/sadler-newsmax-cuba-deal-requires-025710156.html&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1-cwkm0KdbGlkqvunno8h7",
-                "summary": "Sadler said any deal Trump makes would have to involve a <b>change</b> of <b>government</b> in Cuba. &quot;If they know what's best for them, the senior leadership of&nbsp;......",
-                "source": "Google Alert - Regime Change",
-                "published": "2026-12-25T04:25:13Z",
+                "title": "3 <b>Semiconductor</b> Stocks to Watch as US China Chip Export Rules Tighten - Yahoo Finance",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-watch-us-190855073.html&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw28_oK5FYQmJJog1caDmbkS",
+                "summary": "... <b>supply chain</b> story. &quot;Semtech expanded a multi-year agreement with ... 3&nbsp;......",
+                "source": "Google Alert - Semiconductor Supply Chain",
+                "published": "2026-12-25T19:34:30Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "Trump on Christmas Eve: 'We'll see what happens with Cuba' - Sky News",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.sky.com/story/trump-on-christmas-eve-well-see-what-happens-with-cuba-13627334&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0o1SYglaSB8FI8YZYRh8_l",
-                "summary": "Trump was asked by reporters if his goal with Cuba is to see a <b>regime change</b>. 'We will see what happens with Cuba,' the president said....",
-                "source": "Google Alert - Regime Change",
-                "published": "2026-12-25T03:33:27Z",
+                "title": "China's First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries' 12-Inch Lines ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://wccftech.com/china-first-8-inch-silicon-photonics-fab-90nm-no-euv-scanners/&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw00DvF3E2EXGuVlPnaShZnu",
+                "summary": "... <b>semiconductor supply chain</b>. While Chinese companies already dominate the global assembly of optical transceivers, they have historically relied on&nbsp;......",
+                "source": "Google Alert - Semiconductor Supply Chain",
+                "published": "2026-12-25T18:30:21Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "Trump calls Cuba a 'failed nation,' says US in talks but does not rule out <b>regime change</b>",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.jewishrhody.com/stories/trump-calls-cuba-a-failed-nation-says-us-in-talks-but-does-not-rule-out-regime-change,199031&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw14TH3BWSwdcGiGcl3Kid-Y",
-                "summary": "Trump calls Cuba a 'failed nation,' says US in talks but does not rule out <b>regime change</b>. Posted Thursday, December 24, 2026 6:27 pm. Via The&nbsp;......",
-                "source": "Google Alert - Regime Change",
-                "published": "2026-12-25T02:43:23Z",
-                "risk_score": 2.5,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "Trump said Cuba must not pose even a small threat to the United States and declined to ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/NBC6SouthFlorida/videos/trump-warns-cuba-cannot-have-anything-even-potentially-offensive/1193437423336577/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw3JrfGFc5hH4jpGXYsQuJDB",
-                "summary": "When asked about <b>regime change</b>, he notes presidents have discussed it ... The tone is serious and political, focusing on U.S.-Cuba relations and the&nbsp;......",
-                "source": "Google Alert - Regime Change",
-                "published": "2026-12-25T02:38:21Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Chinese <b>rare earth</b> stocks rally as US chip curbs raise retaliation risk - Investing.com India",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://in.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5773146&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw0pkRGWyfqxW9oU6jGlP4Wd",
-                "summary": "... <b>rare earths</b>. China is the world's biggest exporter of <b>rare earths</b>, a group of 17 elements used in products ranging from electric vehicles to missiles....",
-                "source": "Google Alert - Rare Earth Elements",
-                "published": "2026-12-25T04:44:34Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Three decades of U.S.\u2013Kazakhstan partnership offer lessons for the future of global supply chains",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://fortune.com/2026/12/24/kazakhstan-foreign-minister-tileuberdi-us-partnership-supply-chains/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw2evbyUs8vnG26YttUwJj9J",
-                "summary": "... <b>rare earth elements</b>. Our economic strategy is focused on industrial diversification and technological development, including creating greater&nbsp;......",
-                "source": "Google Alert - Rare Earth Elements",
-                "published": "2026-12-25T04:32:29Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Mayor Jeong Myeonggeun Takes Aim at Southwestern Traffic <b>Congestion</b>... Launches ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.asiae.co.kr/en/article/social-general/2026122507370898470&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw34CBKTXj8GcKb1pv9M13rM",
-                "summary": "... <b>Port</b> Chronic <b>congestion</b> on Local Roads No. 305 and 322 expected to ease. Mayor Jeong: &quot;Will promote balanced regional development and revitalize&nbsp;......",
-                "source": "Google Alert - Port Congestion",
-                "published": "2026-12-24T22:44:48Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "League Shipping to Undertake Several Major Projects in 2026 - The Slovenia Times",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://sloveniatimes.com/50457/league-shipping-to-undertake-several-major-projects-in-2026&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw3bQVeb8j90fAujOYiRkVDN",
-                "summary": "Despite <b>port congestion</b>, the company coordinated the waiver of demurrage charges and addressed customs duties totaling SAR 1.8 million. When the&nbsp;......",
-                "source": "Google Alert - Port Congestion",
-                "published": "2026-12-24T17:28:46Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "6 highway projects worth Rs 15k-cr to ease city <b>congestion</b>: Minister Nitin Gadkari - DT Next",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.dtnext.in/news/tamilnadu/6-highway-projects-worth-rs-15k-cr-to-ease-city-congestion-minister-nitin-gadkari&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw2Gjnn5379P6Buo9x2fKRtS",
-                "summary": "... <b>congestion</b> in Chennai and improving connectivity to key ... <b>port</b>, facilitating faster freight movement and improving <b>port</b> connectivity....",
-                "source": "Google Alert - Port Congestion",
-                "published": "2026-12-24T17:15:51Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Maritime Safety Rules Need to Evolve With the Ships They Govern | Opinion - Newsweek",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.newsweek.com/maritime-safety-must-evolve-with-ships-12867514&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw3TeSbI2fLEIi7IIo9zbrLR",
-                "summary": "... <b>port congestion</b>. When the system is already under pressure, preventable failures in port approaches and vessel movements become even more expensive....",
-                "source": "Google Alert - Port Congestion",
-                "published": "2026-12-24T17:01:15Z",
-                "risk_score": 2.5,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "Abalos wins Sy Group's support to ease <b>port congestion</b> - Philstar.com",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.philstar.com/business/2026/12/25/2578937/abalos-wins-sy-groups-support-ease-port-congestion&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw0S0-sK8DaNG46z8XFewnQc",
-                "summary": "Cabinet Secretary Jr.'s efforts to address persistent <b>congestion</b> at Manila's international <b>ports</b> have gained the support of the Sy Group,&nbsp;......",
-                "source": "Google Alert - Port Congestion",
-                "published": "2026-12-24T16:19:49Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Holiday traffic <b>congestion</b> hotspots revealed - as 22 million cars hit the road on Christmas Eve",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.sky.com/story/holiday-traffic-congestion-hotspots-revealed-as-22-million-cars-hit-the-road-on-christmas-eve-13627266&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw0HGmBGARrWD10nYjUO7uLo",
-                "summary": "Ten lanes of traffic could be seen queuing to check in for ferry sailings from the <b>port</b> on Wednesday morning. Delays at the <b>Port</b> of Dover. Pic: PA&nbsp;......",
-                "source": "Google Alert - Port Congestion",
-                "published": "2026-12-24T16:11:01Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Nitin Gadkari Outlines NH Expansion Plans for Odisha in Reply to Baijayant Panda",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://pragativadi.com/nitin-gadkari-outlines-nh-expansion-plans-for-odisha-in-reply-to-baijayant-panda/&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw3oW-yOTXfhD0zKkkvamHgM",
-                "summary": "The project aims to ease <b>congestion</b>, improve freight movement to Paradip <b>Port</b>, and strengthen logistics along one of the state's key industrial routes&nbsp;......",
-                "source": "Google Alert - Port Congestion",
-                "published": "2026-12-24T15:22:04Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Global Trade and Shipping Routes Remain Critical to Inflation and Corporate Margins",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://kalkine.ca/news/general-news/global-trade-and-shipping-routes-remain-critical-to-inflation-and-corporate-margins&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw0A78QUO2U--S8eo0IuPiAH",
-                "summary": "Freight rates, <b>port congestion</b>, insurance premiums and delivery lead times can provide early signals of supply-chain pressure. What is driving the&nbsp;......",
-                "source": "Google Alert - Port Congestion",
-                "published": "2026-12-24T15:11:28Z",
+                "title": "China threatens <b>supply chain</b> chaos over US chip export restrictions - MOJ KRAJ.",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.mojkraj.hr/en/business/china-threatens-supply-chain-chaos-over-us-chip-export-restrictions&ct=ga&cd=CAIyGmQ5NjNiN2MwNDg4NDI3YTY6Y29tOmVuOklO&usg=AOvVaw06RmqtckJZFiJ3kpp6Lf94",
+                "summary": "... <b>semiconductor supply chains</b>, exacerbating existing shortages&quot;. The European Chamber of Commerce in China stated that the law could expose its&nbsp;......",
+                "source": "Google Alert - Semiconductor Supply Chain",
+                "published": "2026-12-25T17:21:08Z",
                 "risk_score": 3.5,
                 "risk_color": "red"
             },
             {
-                "title": "Strait of Hormuz crisis: What is at stake for global energy markets? | News.az",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.az/news/strait-of-hormuz-crisis-what-is-at-stake-for-global-energy-markets&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw3oU-SlIOMkLHdJIWJTF_jb",
-                "summary": "Unlike many other <b>maritime routes</b>, there are limited alternatives ... <b>seaborne</b> oil <b>trade</b>. Around 80% of these oil shipments were destined for&nbsp;......",
-                "source": "Google Alert - Maritime Trade Routes",
-                "published": "2026-12-24T18:48:47Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
+                "title": "Huge '<b>Regime</b>-<b>Change</b>' Escalation In Israel; Eisenkot Assassination Bombshell, More ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DLCs5-Pu5efE&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw12Ir57zC2z741JBIGtebGy",
+                "summary": "Israel is on edge as a chilling assassination threat against Prime Minister Gadi Eisenkot sparks fresh fears of <b>political</b> violence....",
+                "source": "Google Alert - Regime Change",
+                "published": "2026-12-26T06:23:28Z",
+                "risk_score": 2.5,
+                "risk_color": "yellow"
             },
             {
-                "title": "Central African Republic Puts Road Investment High on 2027 Agenda - Ecofin Agency",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ecofinagency.com/news-infrastructures/2412-62113-central-african-republic-puts-road-investment-high-on-2027-agenda&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw3F_eOcVuDvjcOrOHGKJusT",
-                "summary": "In the west, the planned projects cover the Douala-Bangui corridor, the country's main supply <b>route</b> and gateway to <b>maritime trade</b>. The government&nbsp;......",
-                "source": "Google Alert - Maritime Trade Routes",
-                "published": "2026-12-24T16:38:56Z",
-                "risk_score": 2,
+                "title": "Iran and Ukraine conflicts face uncertain prospects for peace in 2027 - CHOSUNBIZ",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://biz.chosun.com/en/en-international/2026/12/26/DTIZ5EA2J5DKHHKACOAZW5HJB4/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0YXRkymHfZT2eagHLJmvfw",
+                "summary": "... <b>regime change</b> in Iran than Netanyahu. Miller said the key question was whether the United States and Israel could develop a coherent strategy&nbsp;......",
+                "source": "Google Alert - Regime Change",
+                "published": "2026-12-25T21:08:06Z",
+                "risk_score": 1.5,
                 "risk_color": "green"
             },
             {
-                "title": "Global Container Freight Rates Rise for Fourth Consecutive Week",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.chosun.com/english/national-en/2026/12/24/O6P42G6KTNEXXD44SNJE3ZOZDQ/&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw053uQYnzCvrNuefsE6BUhF",
-                "summary": "... <b>trade</b> law by the U.S. <b>Trade</b> Representative ... <b>route</b> freight rate reboundEurope Mediterranean <b>route</b> strengthRed <b>Sea maritime</b> safety concerns....",
-                "source": "Google Alert - Maritime Trade Routes",
-                "published": "2026-12-24T15:26:18Z",
+                "title": "SMM <b>Rare Earth</b> Afternoon Trading Comment on December 25",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.metal.com/newscontent/ETCXLFEADRP54HJBTD2WCJD6YY4FQQZTVTX3D7Y-smm-rare-earth-afternoon-trading-comment-on-december-25&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw0P4XcQHo33WNrHwkGIK39i",
+                "summary": "In the afternoon, <b>rare earth</b> market trading was sluggish: Pr-Nd oxide prices edged lower than in the morning, mainstream seller offers remained&nbsp;......",
+                "source": "Google Alert - Rare Earth Elements",
+                "published": "2026-12-26T05:35:29Z",
+                "risk_score": 2.5,
+                "risk_color": "yellow"
+            },
+            {
+                "title": "Energy Fuels (TSX:EFR) Gains <b>Rare Earth</b> Relevance As China Weighs Export Limits",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://simplywall.st/stocks/ca/energy/tsx-efr/energy-fuels-shares/news/energy-fuels-tsxefr-gains-rare-earth-relevance-as-china-weig&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw1-OFOIHGHRM9DUkm5sMru8",
+                "summary": "... <b>rare earth elements</b>. Advertisement. China risk puts Energy Fuels' rare earth execution in sharper focus. For investors, the China export threat&nbsp;......",
+                "source": "Google Alert - Rare Earth Elements",
+                "published": "2026-12-26T02:25:12Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "LNG Tanker Catches Fire as Middle East <b>Shipping</b> Attacks Intensify",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.globaltrademag.com/lng-tanker-catches-fire-as-middle-east-shipping-attacks-intensify/&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw13d17Ozui_VI7MNuZ9C_Fh",
-                "summary": "The situation also raises concerns about the security of energy shipments and the reliability of commercial <b>shipping routes</b> across the Middle East....",
-                "source": "Google Alert - Maritime Trade Routes",
-                "published": "2026-12-24T15:23:35Z",
-                "risk_score": 3,
+                "title": "Chinese stocks face worst weekly decline in two months as Trump threatens tighter AI chip ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tekedia.com/chinese-stocks-face-worst-weekly-decline-in-two-months-as-trump-threatens-tighter-ai-chip-restrictions/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw2YMtaUU9S31-TBhIrCVTb6",
+                "summary": "... rare earth exports in retaliation for the sweeping US chip measures. <b>Rare earth elements</b> are essential inputs in several advanced manufacturing&nbsp;......",
+                "source": "Google Alert - Rare Earth Elements",
+                "published": "2026-12-26T01:19:20Z",
+                "risk_score": 2.5,
                 "risk_color": "yellow"
             },
             {
-                "title": "Bangladesh ends state monopoly on <b>marine</b> fuel imports in bid to become regional bunkering hub",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://theclimatewatch.com/bangladesh-ends-state-monopoly-on-marine-fuel-imports-in-bid-to-become-regional-bunkering-hub/&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw08-YkkJ1OP0ntko9wauAsD",
-                "summary": "The actual market would depend on fuel prices, vessel types, sailing <b>routes</b>, storage capacity, delivery reliability and the willingness of <b>shipping</b>&nbsp;......",
-                "source": "Google Alert - Maritime Trade Routes",
-                "published": "2026-12-24T15:07:32Z",
+                "title": "Northern <b>Rare Earth</b> Hydrogen Storage Lab Explained",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://rareearthexchanges.com/news/northern-rare-earth-hydrogen-lab/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw1_tO8_QJA5snmwz7xjjFoW",
+                "summary": "REEx Downstream Dynamics: China Turns <b>Rare Earths</b> Into Tomorrow's Energy Technologies With New Hydrogen Research Hub. Dec 25, 2026. 5 minute read....",
+                "source": "Google Alert - Rare Earth Elements",
+                "published": "2026-12-25T23:04:21Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Modest recovery seen in 2027 - The Express Tribune",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://tribune.com.pk/story/2647449/modest-recovery-seen-in-2027&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw1mnjPS-RKj6krTb5veVlnN",
+                "summary": "<b>Port congestion</b>, driven by traffic and lengthy formalities, was adding to the burden. ... ports were causing traffic blockages. Mahmood said he&nbsp;......",
+                "source": "Google Alert - Port Congestion",
+                "published": "2026-12-25T20:57:06Z",
+                "risk_score": 2.5,
+                "risk_color": "yellow"
+            },
+            {
+                "title": "Asia-Europe Shipping Costs Jump 39% as <b>Port Congestion</b> and Demand Drive Rates Higher, ETInfra",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://infra.economictimes.indiatimes.com/news/roads-highways/asia-europe-shipping-costs-surge-39-in-a-month-as-port-congestion-demand-push-rates-up-emkay/137039104&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw0STOUl2suBuOsLmXyKDN1V",
+                "summary": "Asia-Europe shipping costs surge 39% in a month as <b>port congestion</b>, demand push rates up: Emkay. Shipping costs on the Shanghai-Rotterdam route&nbsp;......",
+                "source": "Google Alert - Port Congestion",
+                "published": "2026-12-25T11:17:31Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Asia-Europe shipping rates jump 39% in a month, with further rises expected",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://flipit.money/flips/asia-europe-shipping-rates-jump-39-in-a-month-with-further-rises-expected&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw39_P7S8KXGAzGnApQW65x3",
+                "summary": "Shipping costs on the Shanghai-Rotterdam route surged 39% in a month, driven by higher demand, <b>port congestion</b>, and new freight surcharges,&nbsp;......",
+                "source": "Google Alert - Port Congestion",
+                "published": "2026-12-25T11:08:17Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "'Philippine exports may hit new record high in 2027' | Philstar.com",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.philstar.com/business/2026/12/25/2578973/philippine-exports-may-hit-new-record-high-2027&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw2BOb1p1YPy34VRqR_mc3zl",
+                "summary": "... <b>port congestion</b> &middot; Abalos wins Sy Group's support to ease port ... congestion at Manila's international ports have gained the... Business &middot; fb &middot; tw&nbsp;......",
+                "source": "Google Alert - Port Congestion",
+                "published": "2026-12-25T07:19:08Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Shanghai-Rotterdam shipping rates rise 39% in a month - Urban Acres",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://urbanacres.in/shanghai-rotterdam-shipping-uac953ccfc1a71fe5a/&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw3qLzBkCuUf_1ZZYhJ68XbO",
+                "summary": "Shanghai-Rotterdam shipping rates rose 39% in a month as <b>port congestion</b> and demand lifted freight costs, with January surcharges expected....",
+                "source": "Google Alert - Port Congestion",
+                "published": "2026-12-25T05:44:31Z",
                 "risk_score": 2,
                 "risk_color": "green"
             },
             {
-                "title": "Iran steps up attacks on <b>shipping</b> in and around Gulf as year draws to close | The National",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw3a-Ctr_PcCmv3iV_YpR4z0",
-                "summary": "Its latest assessment also cited continuing attacks, vessel hailing and pressure on <b>shipping routes</b> by the IRGC. At least four vessels were hit&nbsp;......",
+                "title": "Maersk Imposes $1,000 Surcharge on Each Container Transiting Strait of Hormuz",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://see.news/maersk-imposes-1000-surcharge-on-each-container-transiting-strait-of-hormuz&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw1UUofBhHU1gnwNAvYX887N",
+                "summary": "... <b>shipping routes</b>. Any disruption to navigation through the waterway can affect <b>shipping</b> costs, insurance premiums, cargo schedules and regional&nbsp;......",
                 "source": "Google Alert - Maritime Trade Routes",
-                "published": "2026-12-24T14:49:03Z",
+                "published": "2026-12-25T22:59:25Z",
+                "risk_score": 2.5,
+                "risk_color": "yellow"
+            },
+            {
+                "title": "Story of Yemen: Divided lands, sectarian politics and rise of Houthis | Opinion - Daily Sabah",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.dailysabah.com/opinion/op-ed/story-of-yemen-divided-lands-sectarian-politics-and-rise-of-houthis&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw36nvkmhZAGgOoPDHrpLFLv",
+                "summary": "... <b>maritime routes</b>. The current crisis in Yemen is particularly significant for two reasons. First, the Houthi movement has transformed itself from a&nbsp;......",
+                "source": "Google Alert - Maritime Trade Routes",
+                "published": "2026-12-25T21:07:55Z",
                 "risk_score": 4.5,
                 "risk_color": "red"
             },
             {
-                "title": "Emirates SkyCargo renews humanitarian <b>logistics</b> partnership with Dubai Humanitarian",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://container-news.com/emirates-skycargo-renews-humanitarian-logistics-partnership-with-dubai-humanitarian/&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw15A2EWom3MXcj_1HmW24Rd",
-                "summary": "... <b>logistics</b> and supply chain <b>resilience</b> ... <b>logistics</b>, emergency response and supply chain <b>resilience</b>. The partnership, first established in 2020&nbsp;......",
+                "title": "Motherson sets up Dubai <b>logistics</b> subsidiary through Hellmann JV - ET Auto",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://auto.economictimes.indiatimes.com/amp/news/industry/motherson-sets-up-dubai-logistics-subsidiary-through-hellmann-jv/137038277&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw21twS3LU797IXk8cCj19F3",
+                "summary": "The company also aims to improve supply chain <b>resilience</b>, efficiency and stability through its <b>logistics</b> services. Samvardhana Motherson International&nbsp;......",
                 "source": "Google Alert - Logistics Resilience",
-                "published": "2026-12-24T19:38:33Z",
+                "published": "2026-12-25T13:16:57Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "The Human Side of the Intelligent Supply Chain: What Technology Cannot Replace",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://logisticsviewpoints.com/2026/12/25/the-human-side-of-the-intelligent-supply-chain-what-technology-cannot-replace/&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw22J3EEdDnBKjEu1F6E0C0-",
+                "summary": "The goal is organizational <b>resilience</b> ... Featured <b>Logistics</b> Research. Executive Research. Systems Engineering in <b>Logistics</b> \u2192 &middot; The New Architecture of&nbsp;......",
+                "source": "Google Alert - Logistics Resilience",
+                "published": "2026-12-25T13:02:40Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Samvardhana Motherson Incorporates Dubai-Based <b>Logistics</b> Subsidiary",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.autocarpro.in/news/samvardhana-motherson-incorporates-dubai-based-logistics-subsidiary-136805&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw3gP9mecBZiRtl3_3chHovd",
+                "summary": "The company said the new entity is intended to support supply chain <b>resilience</b>, efficiency and stability through its <b>logistics</b> services. The&nbsp;......",
+                "source": "Google Alert - Logistics Resilience",
+                "published": "2026-12-25T08:01:20Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "IOC, BPCL and HPCL: Why OMCs are bracing for a bumpy FY27 as crude swings",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.financialexpress.com/business/industry-ioc-bpcl-and-hpcl-why-omcs-are-bracing-for-a-bumpy-fy27-as-crude-swings-4419355/&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw1HbS-dmX5DOj8g2qmIQsOw",
+                "summary": "... <b>shipping</b> availability, <b>freight</b> and insurance <b>costs</b>, and geopolitical alignments. ... <b>price volatility</b> and geopolitical risks. TOPICSstock market....",
+                "source": "Google Alert - Freight Rate Volatility",
+                "published": "2026-12-25T11:59:44Z",
                 "risk_score": 2.5,
                 "risk_color": "yellow"
-            },
-            {
-                "title": "Natural Gas <b>Volatility</b> Raises the Economic Stakes for Europe and Industry - Kalkine CA",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://kalkine.ca/news/economic-news/natural-gas-volatility-raises-the-economic-stakes-for-europe-and-industry&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw31aTIAm9LUC0y3x7wWsABp",
-                "summary": "... <b>price</b> effects and second-round inflation. A rise in energy, <b>freight</b> or food <b>costs</b> initially changes the <b>price</b> level. It becomes more persistent&nbsp;......",
-                "source": "Google Alert - Freight Rate Volatility",
-                "published": "2026-12-24T22:55:54Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Silver <b>Volatility</b> Rises as Industrial Demand Meets Higher-<b>Rate</b> Risks",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://kalkine.ca/news/general-news/silver-volatility-rises-as-industrial-demand-meets-higher-rate-risks&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw1TL7CjltsUaweSl0X_tu60",
-                "summary": "Recent Commodity trading has highlighted how quickly prices can respond when physical availability, <b>freight</b>, policy decisions and macroeconomic&nbsp;......",
-                "source": "Google Alert - Freight Rate Volatility",
-                "published": "2026-12-24T15:41:36Z",
-                "risk_score": 2.5,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "China introduces tool to manage Middle East <b>shipping cost</b> risks - FreshPlaza",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.freshplaza.com/asia/article/9905877/china-introduces-tool-to-manage-middle-east-shipping-cost-risks/&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw1OJCNuc5nnWgVGZkEeqVaG",
-                "summary": "The launch follows <b>freight rate volatility</b> on Middle East shipping routes. Container freight rates from Ningbo-Zhoushan to the Middle East averaged US&nbsp;......",
-                "source": "Google Alert - Freight Rate Volatility",
-                "published": "2026-12-24T13:37:04Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Crude <b>price volatility</b> to push Indian OMCs' FY27 funding needs to \u20b91.4 lakh crore: CareEdge",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.fortuneindia.com/business-news/crude-price-volatility-to-push-indian-omcs-fy27-funding-needs-to-14-lakh-crore-careedge/177883&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw2pWxXiXpU2bG0qsQixWPtn",
-                "summary": "\u201cCrude procurement decisions will increasingly extend beyond pricing considerations to include transit-route security, <b>shipping</b> availability, <b>freight</b>&nbsp;......",
-                "source": "Google Alert - Freight Rate Volatility",
-                "published": "2026-12-24T13:24:57Z",
-                "risk_score": 1,
-                "risk_color": "green"
             }
         ],
         "GLOBAL ECONOMY": [
             {
-                "title": "NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2oxc1O4k_eizZWe-Pgspb2",
-                "summary": "Brent crude oil is trading at $90.14, down $0.51 or 0.56%. Trump's comments have helped reduce the immediate <b>geopolitical risk</b> premium. However,&nbsp;......",
-                "source": "Google Alert - Geopolitical Risk",
-                "published": "2026-12-25T06:13:02Z",
-                "risk_score": 2.5,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "Indian OMCs Need Rs 1.4 Lakh Cr by FY27: Crude, Capex Push Debt - Rediff Money",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://money.rediff.com/news/market/indian-omcs-need-rs-1-4-lakh-cr-by-fy27-crude-capex-push-debt/60784720261225&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1BEreaxB47CVY5com4WVL7",
-                "summary": "... a massive Rs 1.4 lakh crore funding requirement by FY27 due to high crude prices, rising capex, and <b>geopolitical risks</b>, pushing debt higher....",
-                "source": "Google Alert - Geopolitical Risk",
-                "published": "2026-12-25T05:49:22Z",
-                "risk_score": 2.5,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "Saudi stock market eyes 2027 rebound amid <b>geopolitical risks</b> | ZAWYA",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.zawya.com/en/economy/equities/saudi-stock-market-eyes-2027-rebound-amid-geopolitical-risks-3229354&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2RA6DEddE45kuvQEsZSw_A",
-                "summary": "Saudi stock market eyes 2027 rebound amid <b>geopolitical risks</b>. Saudi banks, infrastructure and energy stocks in focus. Staff Writer , ZAWYA. Published&nbsp;......",
-                "source": "Google Alert - Geopolitical Risk",
-                "published": "2026-12-25T04:31:41Z",
-                "risk_score": 2,
-                "risk_color": "green"
-            },
-            {
-                "title": "Why Has Trump Imposed a 100% Tariff on Anthracite Coal? - Open Magazine",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://openthemagazine.com/world/why-has-trump-imposed-a-100-tariff-on-anthracite-coal&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1WFeUMftB5c7ucO08hOOsl",
-                "summary": "S&amp;P <b>Global Energy</b> estimates that Canada supplied 99.9 per cent of US imports of metallurgical bituminous coal in 2025. Applying the headline rate to&nbsp;......",
+                "title": "BRICS vs. G7: Which Group Has Greater Power to Shape the <b>Global</b> Economy?",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://moderndiplomacy.eu/2026/12/26/brics-vs-g7-global-economy/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0mjECf4flZsmuIHOJpiPv4",
+                "summary": "<b>Global</b> Order &middot; Regions &middot; Economy &middot; <b>Energy</b> &middot; <b>Security</b> &amp; Conflict &middot; Tech &middot; News &middot; Fine Living &middot; Society &amp; Culture &mi...",
                 "source": "Google Alert - Global Energy Security",
-                "published": "2026-12-25T05:05:45Z",
-                "risk_score": 2,
-                "risk_color": "green"
-            },
-            {
-                "title": "How Governments Can Build <b>Energy Security</b> in an Era of Geopolitical Disruption",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://moderndiplomacy.eu/2026/12/25/how-governments-build-energy-security/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2nRxIIswO-rrIWJMwYqGrz",
-                "summary": "Every unit of demand avoided or produced at home is one no supplier can withhold. Where to find the evidence. National <b>energy</b> balances; IEA <b>World</b>&nbsp;......",
-                "source": "Google Alert - Global Energy Security",
-                "published": "2026-12-25T03:06:16Z",
-                "risk_score": 2.5,
-                "risk_color": "yellow"
-            },
-            {
-                "title": "IDSC reviews IEA report on <b>global energy</b> employment trends in 2026",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://sis.gov.eg/en/media-center/news/idsc-reviews-iea-report-on-global-energy-employment-trends-in-2026/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0RUh6VCNMJkecKjuhbNq-g",
-                "summary": "... related jobs and 3.6 million energy-efficiency jobs by 2035, reflecting the growing focus on <b>energy security</b>, diversification and electrification....",
-                "source": "Google Alert - Global Energy Security",
-                "published": "2026-12-25T02:03:41Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Transport fuels to boost Indian influence over <b>global</b> oil demand - The Economic Times",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://m.economictimes.com/industry/energy/oil-gas/transport-fuels-to-boost-indian-influence-over-global-oil-demand/articleshow/137003240.cms&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2OnZs6jhCF9Odg1RneKQyP",
-                "summary": "4. Building ship muscle to fortify <b>energy security</b>: IOC plans VLCC, VLGC buys after Hormuz crisis. image3. 5. ONGC announces oil discovery in Assam&nbsp;......",
-                "source": "Google Alert - Global Energy Security",
-                "published": "2026-12-25T00:55:29Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "How Off-Grid Renewables Can Increase <b>Energy</b> Access Where the Grid Cannot Reach - IRENA",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.irena.org/News/articles/2026/Dec/How-Off-Grid-Renewables-Can-Increase-Energy-Access-Where-the-Grid-Cannot-Reach&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3AdzfRko4E5A_yAHSyDipo",
-                "summary": "... <b>energy security</b> and build community resilience. <b>Global</b> off-grid renewable power capacity grew from 6.6 gigawatts (GW) in 2016 to 11.7 GW by the&nbsp;......",
-                "source": "Google Alert - Global Energy Security",
-                "published": "2026-12-24T20:18:28Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "A Former NAOC JRF Describes The Barriers Facing Canadian Dual-Use Defence Startups",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://natoassociation.ca/from-innovation-to-acquisition-a-former-naoc-jrf-describes-the-barriers-facing-canadian-dual-use-defence-startups/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1PfkyUH7iGgOIQdo7Na07-",
-                "summary": "Global Health and <b>Security</b> &middot; <b>Indo</b>-<b>Pacific</b> and NATO &middot; NATO and Canada &middot; NATO Field School Series &middot; Society, Culture, and <b>Security</b> &middot; <b>Sec...",
-                "source": "Google Alert - Indo-Pacific Security",
-                "published": "2026-12-24T21:32:37Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Gold's 2026 Rollercoaster: Why Historic Swings, Central Banks and Policy Shifts Redefine the Metal",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.nationthailand.com/business/trading-investment/40074970&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw1GBm1Yox2sBhcjdMstXDhu",
-                "summary": "... crises. Its reaction depends on liquidity conditions, real interest ... European <b>sovereign debt crisis</b> (circa 2010\u20132012): Fears of eurozone debt&nbsp;......",
-                "source": "Google Alert - Sovereign Debt Crisis",
-                "published": "2026-12-25T00:56:37Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "Senegal's IMF Loan Sparks Political Dispute - Trendsnafrica",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://trendsnafrica.com/senegals-imf-loan-sparks-political-dispute/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw2XT6X3-vAT8e882eNgglWc",
-                "summary": "... <b>debt</b>-<b>crisis</b>/. The loan is intended to provide financing over time, while the <b>government</b> works to stabilize public accounts and negotiate with&nbsp;......",
-                "source": "Google Alert - Sovereign Debt Crisis",
-                "published": "2026-12-24T18:31:17Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "Why the Euro Is Overvalued - Robin J Brooks - Substack",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://robinjbrooks.substack.com/p/why-the-euro-is-overvalued&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw3HxdrRTWrZW-yKZNGRnrtV",
-                "summary": "The latter is what's been going on in the Euro zone ever since the <b>sovereign debt crisis</b> more than a decade ago. Current account balances of high-debt&nbsp;......",
-                "source": "Google Alert - Sovereign Debt Crisis",
-                "published": "2026-12-24T10:07:44Z",
-                "risk_score": 4.5,
-                "risk_color": "red"
-            },
-            {
-                "title": "A <b>debt crisis</b> is brewing in 2027 for the world's richest economies - The Edge Singapore",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.theedgesingapore.com/capital/global-economy/debt-crisis-brewing-2027-worlds-richest-economies&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw3WlOBPazxvBi_bDJg2wq5B",
-                "summary": "Sing, O muse, of the debts to Apollo, whose temple on the Greek island of Delos was at the centre of probably the first recorded <b>sovereign debt crisis</b>&nbsp;......",
-                "source": "Google Alert - Sovereign Debt Crisis",
-                "published": "2026-12-24T10:04:58Z",
+                "published": "2026-12-26T00:34:31Z",
                 "risk_score": 3,
                 "risk_color": "yellow"
             },
             {
+                "title": "LNG Shipping Executives Discuss Market Outlook and Long-Term Growth Opportunities",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.xindemarinenews.com/news/2135906129491046401&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3H3CJYV7w8UuYXazD9J4G1",
+                "summary": "... <b>global</b> LNG production and the continued role of LNG in the <b>global</b> energy mix. ... Crude Tanker Shipping Benefits from Changing&nbsp;......",
+                "source": "Google Alert - Global Energy Security",
+                "published": "2026-12-25T18:18:58Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Atmanirbhar Bharat must extend beyond food, <b>energy security</b>: FM Nirmala Sitharaman",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thehindubusinessline.com/news/atmanirbhar-bharat-must-extend-beyond-food-energy-security-fm-nirmala-sitharaman/article71856865.ece&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2lSM--r-QFg6dKv1JcIZBQ",
+                "summary": "Atmanirbhar Bharat must extend beyond food, <b>energy security</b>: FM Nirmala Sitharaman ... <b>global</b> gin markets: William Grant &amp; Sons' Kartik Mohindra&nbsp;......",
+                "source": "Google Alert - Global Energy Security",
+                "published": "2026-12-25T15:06:17Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
                 "title": "US and China extend <b>trade</b> truce until July 2027 despite tensions over chip <b>restrictions</b>",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://ca.news.yahoo.com/us-china-extend-trade-truce-143952151.html&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw1Bv0_y_Slw05L_gSjOTQuq",
-                "summary": "Washington and Beijing have agreed to extend their <b>trade</b> truce by six months, offering temporary stability to global markets even as proposed US&nbsp;......",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.pressreader.com/france/euronews-english-edition/20261225/281552298007338&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw3jJQuI8SS6WWxSXrASi80s",
+                "summary": "2026-12-25 - Dogyu Lee <b>Business</b> \u00b7 U.S. News \u00b7 World Politics \u00b7 Diplomacy \u00b7 Politics \u00b7 Free <b>Trade</b> \u00b7 Import \u00b7 China \u00b7 Scott Bessent \u00b7 U.S.&nbsp;......",
                 "source": "Google Alert - Trade Sanctions",
-                "published": "2026-12-24T15:26:10Z",
+                "published": "2026-12-25T16:36:07Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "US markets today: USA <b>Rare Earth</b> to MP Materials\u2014why <b>rare earth</b> stocks are rising amid ... - Mint",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-to-mp-materials-why-rare-earth-stocks-are-rising-amid-santa-rally-explained-11798164545491.html&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw3iwSpU1BaVIPFOK5Vlq-Hx",
-                "summary": "China dominates the processing of several <b>rare earth elements</b>, making the sector particularly sensitive to developments in US-China trade relations....",
-                "source": "Google Alert - Rare Earth Elements",
-                "published": "2026-12-25T03:17:59Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "US and China extend trade truce despite growing tensions over computer chips - ABC 7 Chicago",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://abc7chicago.com/story/us-china-extend-trade-truce-6-months-trump-plans-new-chip-export-restrictions/20193938/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw2-ktVbi9kHvYcnzQAmn27P",
-                "summary": "The world's two largest economies agreed to keep tariff rates low and ease many export restrictions, such as those on China's <b>rare earth elements</b>&nbsp;......",
-                "source": "Google Alert - Rare Earth Elements",
-                "published": "2026-12-25T02:47:07Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "USA <b>Rare Earth's</b> 51% Drawdown in 2026: A Chance at 400% Returns Today According to ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://247wallst.com/investing/2026/12/24/usa-rare-earths-51-drawdown-in-2026-a-chance-at-400-returns-today-according-to-this-wall-street-firm/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw1O4AtFeuh1ltek22nOboRW",
-                "summary": "So why did investors rush for the exits, and what shortage could keep\u2026 David Moadel \u00b7 1 month ago Market Movers &middot; <b>Rare earth elements</b> over a map of&nbsp;......",
-                "source": "Google Alert - Rare Earth Elements",
-                "published": "2026-12-25T00:46:40Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Global Shipping and Logistics Stocks Track Freight Rates and Trade Policy - Kalkine CA",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://kalkine.ca/news/general-news/global-shipping-and-logistics-stocks-track-freight-rates-and-trade-policy&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw3WUEDsG5Jp2oqlV8B9vDzd",
-                "summary": "Shipping and logistics companies are sensitive to freight rates, fuel costs, vessel capacity, <b>port congestion</b>, trade volumes and geopolitical&nbsp;......",
-                "source": "Google Alert - Port Congestion",
-                "published": "2026-12-24T15:11:29Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "<b>Maritime</b> Safety Rules Need to Evolve With the Ships They Govern | Opinion - Newsweek",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.newsweek.com/maritime-safety-must-evolve-with-ships-12867514&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw3TeSbI2fLEIi7IIo9zbrLR",
-                "summary": "Research projects zero growth in global <b>maritime trade</b> this year amid disruption at major <b>routes</b> and chokepoints....",
+                "title": "China's landmark canal reduces <b>shipping</b> costs, opens fresh <b>trade</b> horizons",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=http://www.china.org.cn/2026-12/26/content_118828675.shtml&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw0sqbkDcvPqc5snykxa46ry",
+                "summary": "Five to seven days saved, 500 kilometers cut from a <b>shipping route</b> and 150000 yuan shaved off a logistics bill -- all from a single shipment of&nbsp;......",
                 "source": "Google Alert - Maritime Trade Routes",
-                "published": "2026-12-24T17:42:30Z",
+                "published": "2026-12-26T03:36:03Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "2026 Yearender: Addressing threats to global waterways - Focus - Al-Ahram Weekly",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://english.ahram.org.eg/NewsContent/50/1209/586344/AlAhram-Weekly/Focus/-Yearender-Addressing-threats-to-global-waterways.aspx&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw1whuHvHOSGUdYWo3DwU_V5",
-                "summary": "... <b>maritime</b> routes even more difficult. ... This approach would help protect global trade and ensure the security of vital <b>shipping routes</b> without further&nbsp;......",
+                "title": "China's landmark canal reduces <b>shipping</b> costs, opens fresh <b>trade</b> horizons - CCTV",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://english.cctv.com/2026/12/26/ARTIIGfoPK51gifGImwi4aqv261226.shtml&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw2nNgMuT3PCPUisTHgV0baK",
+                "summary": "Five to seven days saved, 500 kilometers cut from a <b>shipping route</b> and 150000 yuan (about 22387 U.S. dollars) shaved off a logistics bill -- all&nbsp;......",
                 "source": "Google Alert - Maritime Trade Routes",
-                "published": "2026-12-24T15:00:37Z",
+                "published": "2026-12-26T03:26:11Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "SIFAX Group attributes growth, <b>resilience</b> to divine grace - Punch Newspapers",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://punchng.com/sifax-group-attributes-growth-resilience-to-divine-grace/&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw3IGRrRFgMqy-YGL-U6Ry4t",
-                "summary": "... <b>logistics</b>, hospitality, oil and gas, financial services and other sectors of the Nigerian economy. Make PUNCH part of your everyday experience&nbsp;......",
-                "source": "Google Alert - Logistics Resilience",
-                "published": "2026-12-23T23:44:35Z",
+                "title": "Japan Targets $3.7B Investment to Revive LNG Carrier Shipbuilding Industry",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thailand-business-news.com/news/347857-japan-targets-3-7b-investment-to-revive-lng-carrier-shipbuilding-industry&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw1RSISLD95p6wd4gkfjpM9S",
+                "summary": "Regional energy security dynamics shift as Tokyo secures proprietary transport vessels for regional <b>trade routes</b>. ... <b>shipping lanes</b>. Japanese&nbsp;......",
+                "source": "Google Alert - Maritime Trade Routes",
+                "published": "2026-12-25T23:57:02Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Middle East latest: Iraq suffers more than $700 million in damage from tanker attacks",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.thenationalnews.com/news/mena/2026/12/25/live-iran-war-tanker-strikes-iraq-damage-shipping/&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw3fnPmWl16zWBTLBkdZZMWD",
+                "summary": "Disruption to <b>shipping</b> has \u2060prompted Gulf oil \u200bproducers such as Saudi \u200bArabia \u200cto seek alternative export <b>routes</b>. Yemen's Iran-aligned Houthis have \u2060&nbsp;......",
+                "source": "Google Alert - Maritime Trade Routes",
+                "published": "2026-12-25T16:58:46Z",
+                "risk_score": 4.5,
+                "risk_color": "red"
+            },
+            {
+                "title": "India should make the Northern Sea <b>Route</b> part of its <b>trade</b> strategy - Firstpost",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.firstpost.com/opinion/india-should-make-the-northern-sea-route-part-of-its-trade-strategy-14069090.html&ct=ga&cd=CAIyGmY2ZjM2ZDQ0ZDliYWRmYWE6Y29tOmVuOklO&usg=AOvVaw25iaAnDq54VxLHzoxSez9t",
+                "summary": "The Northern Sea <b>Route</b> (NSR), running along Russia's <b>Arctic</b> coastline, adds an important maritime option. For selected voyages between Asia and Europe&nbsp;......",
+                "source": "Google Alert - Arctic Trade Routes",
+                "published": "2026-12-25T15:24:21Z",
                 "risk_score": 1,
                 "risk_color": "green"
             }
         ],
         "LEADERSHIP": [
             {
-                "title": "Trump Won't Rule Out <b>Regime Change</b> in Cuba: 'We'll See What Happens' as Fears ... - TradingView",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.tradingview.com/news/benzinga:deb8aaabd094b:0-trump-won-t-rule-out-regime-change-in-cuba-we-ll-see-what-happens-as-fears-of-us-military-action-grip-havana/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1ub5xNajPAlZC0F0O3CIPr",
-                "summary": "U.S. President Donald Trump did not rule out <b>regime change</b> in Cuba, telling reporters, &quot;We'll see what happens,&quot; when asked whether that was his&nbsp;......",
+                "title": "Arnab Questions Rahul Gandhi's Alleged Push For Coup-Like <b>Regime Change</b> - YouTube",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/8632gU4qoDI&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0TKY3viRvPmYK48TTMqpXF",
+                "summary": "Arnab Questions Rahul Gandhi's Alleged Push For Coup-Like <b>Regime Change</b> Arnab also questions Rahul Gandhi's political approach, alleging that the&nbsp;......",
                 "source": "Google Alert - Regime Change",
-                "published": "2026-12-25T03:53:15Z",
-                "risk_score": 2.5,
-                "risk_color": "yellow"
+                "published": "2026-12-26T04:34:49Z",
+                "risk_score": 1,
+                "risk_color": "green"
             },
             {
-                "title": "Trump Declines To Rule Out US <b>Regime Change</b> In Cuba | WION News - YouTube",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/JaKk0wGUUCI&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1cbQrdB2JEqC4guAb0Y7KZ",
-                "summary": "US President Donald Trump has declined to rule out <b>regime change</b> in Cuba, saying, \u201cWe'll see what happens\u201d when asked whether removing the Cuban&nbsp;......",
+                "title": "Donald Trump weighs Cuba options amid Guantanamo Bay buildup and Rubio",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://news.tvb.com/tc/1213834-DonaldTrumpweighsCubaoptionsamidGuantanamoBaybuildupandRubio&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0KrAEvtCYMtJ1LBoO-fz20",
+                "summary": "US President Donald Trump addressed speculation Washington could be considering <b>regime change</b> in Cuba.This, amid a buildup of American troops at&nbsp;......",
                 "source": "Google Alert - Regime Change",
-                "published": "2026-12-25T03:11:49Z",
-                "risk_score": 2,
+                "published": "2026-12-26T00:48:54Z",
+                "risk_score": 1,
                 "risk_color": "green"
             }
         ],
         "GENERAL UPDATES": [
             {
-                "title": "Japan agrees record $10 billion in US troop hosting payment - Revoi.in",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://english.revoi.in/japan-agrees-record-10-billion-in-us-troop-hosting-payment/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1EUiEDtvOnMHqRXlQS5mTy",
-                "summary": "\u201cAs the regional security environment becomes increasingly challenging ... <b>Asia</b>-<b>Pacific Security</b> &middot; china &middot; DEFENCE COOPERATION &middot; donald trump &middot; Host&nbsp;......",
+                "title": "MP Materials (MP) Shares Jumped, But What Is Behind The Move? - Simply Wall St News",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://simplywall.st/stocks/us/materials/nyse-mp/mp-materials/news/mp-materials-mp-shares-jumped-but-what-is-behind-the-move&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0G1K9V3WxbUw99ShhCH7QR",
+                "summary": "... <b>geopolitical risk</b>. Recent trading in MP Materials has swung with every headline, with a 1-day share price return of 3.69% and a 7-day share price&nbsp;......",
+                "source": "Google Alert - Geopolitical Risk",
+                "published": "2026-12-25T21:28:48Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Japan Approves Record $82.8 Billion Defence Budget - The Open Press",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://theopenpress.in/article/japan-defence-budget-record&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2CcnE2S1Hm8bWBUJ8ni1XM",
+                "summary": "Allies and partners will welcome much of the budget, seeing Japan as a more capable <b>security</b> contributor in the <b>Indo</b>-<b>Pacific</b>. Neighbours with&nbsp;......",
                 "source": "Google Alert - Indo-Pacific Security",
-                "published": "2026-12-25T06:34:56Z",
+                "published": "2026-12-26T04:27:49Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "Beyond OPCON: South Korea Needs US Force Commitments, Not Just Command Authority",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.geopoliticalmonitor.com/south-korea-needs-us-force-commitments-not-just-command-authority/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1iiJyzkwHDqskh_eaxLLqB",
-                "summary": "US Indo-Pacific Command (INDOPACOM) should coordinate competing ... Topics <b>Indo</b>-<b>Pacific Security</b> North Korea Conflict. Countries Korea, ROK&nbsp;......",
+                "title": "China's Giant Supply Ship Appears to Begin Sea Trials, Signalling Longer Carrier Deployments",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://defencesecurityasia.com/en/china-supply-ship-sea-trials-carrier-deployments/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw22-gpvF1Yv0TTsQucU111k",
+                "summary": "(DEFENCE <b>SECURITY ASIA</b>) \u2014 China appears to have begun sea trials of a new fast replenishment ship, a development that could strengthen the&nbsp;......",
                 "source": "Google Alert - Indo-Pacific Security",
-                "published": "2026-12-24T14:02:17Z",
-                "risk_score": 3,
-                "risk_color": "yellow"
+                "published": "2026-12-25T17:06:52Z",
+                "risk_score": 1,
+                "risk_color": "green"
             },
             {
-                "title": "<b>Security</b> Checks And Safety Measures Ahead Of Christmas Eve Mass In Banda Aceh, Aceh ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/security-checks-and-safety-measures-ahead-of-christmas-eve-mass-in-banda-aceh-aceh-province-indonesia/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBENTVaMEU%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBENTUwMTE%26position%3D2&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw0aWT9F9eXK2DUOX91u3tmj",
-                "summary": "Banda Aceh. Country Name. Indonesia. Slug. ZUMA. View More. Topics. <b>Asia</b> / <b>Pacific</b> General News. Related content. Grid Gallery. 12/24/2026 03:32 AM....",
+                "title": "<b>Indonesia</b>: Home Yard Hydroponics Boost Food <b>Security</b> In Aceh | Reuters Connect",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/indonesia-home-yard-hydroponics-boost-food-security-in-aceh/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDAySzQyUVo&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw0zUbjk4kKZAeFFVaRu6ypy",
+                "summary": "... <b>security</b> while supporting household livelihoods in Indonesia. ... ZUMA. View More. Topics. <b>Asia</b> / <b>Pacific</b> General News. Related content. Grid...",
                 "source": "Google Alert - Indo-Pacific Security",
-                "published": "2026-12-24T12:37:38Z",
+                "published": "2026-12-25T13:29:14Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "G20 Met, Signed, and Split - FPIF.org",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://fpif.org/g20-met-signed-and-split/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw2EX-h6YDREsRscRwNOkOFT",
-                "summary": "Why It Matters Beyond Miami. The G20 leaders' format was born from the 2008 <b>financial crisis</b>, when it became clear that <b>national</b> solutions were not&nbsp;......",
-                "source": "Google Alert - Sovereign Debt Crisis",
-                "published": "2026-12-24T05:34:27Z",
-                "risk_score": 1.5,
+                "title": "Americans can <b>change</b> their <b>government</b>. Iranians deserve that right, too.",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ajc.com/opinion/2026/12/iran-freedom-regime-change/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0oxg2PuNHIO67ZOF5q8PsN",
+                "summary": "Iran's future belongs neither to the current religious dictatorship nor to a restored monarchy. Iranians want the freedom to choose their next&nbsp;......",
+                "source": "Google Alert - Regime Change",
+                "published": "2026-12-26T02:51:03Z",
+                "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "Why MP Materials Is Swinging Wildly\u2014and Why That's Good - Barron's",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.barrons.com/articles/mp-materials-stock-rare-earth-metals-china-ae8740bd&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw2kUTUy_pdSUoOqmbRdFjl8",
-                "summary": "Small amounts of rare-earth metals are used, but they are critical ... Magnets are a key end use for <b>rare</b>-<b>earth elements</b>. Still, it will take&nbsp;......",
+                "title": "Japan plans \u00a5370 billion push for deep-sea <b>rare earth</b> supply - Goa Chronicle",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://goachronicle.com/japan-plans-%25C2%25A5370-billion-push-for-deep-sea-rare-earth-supply/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw1f3oluvhwUzHdJExzDJb6W",
+                "summary": "Their locations and the project operator have yet to be decided, according to Reuters. <b>Rare earth elements</b> are used in products including electric&nbsp;......",
                 "source": "Google Alert - Rare Earth Elements",
-                "published": "2026-12-25T04:48:41Z",
+                "published": "2026-12-26T04:52:11Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "State official credits Pax Silica for <b>rare earth</b> feedstock purchase from Australia",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://insidetrade.com/critical-minerals-news/state-official-credits-pax-silica-rare-earth-feedstock-purchase-australia&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw0Iypm67QoeCiChDer6qNkI",
-                "summary": "The State Department-led Pax Silica initiative has helped pave the way for a significant purchase from Australia of monazite, a <b>rare earth</b>&nbsp;......",
+                "title": "Andhra Pradesh sets up <b>rare earth</b> corporation for its beach sand monazite - CAShorts",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://currentaffairs.decodecivils.com/current-affairs/2026-12-26/andhra-pradesh-sets-up-rare-earth-corporation-for-its-beach-sand-monazite-DxeTllmTZmleOKilUGrf88hu/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw3IDQAUIMfmDFDG3fdw2Gt_",
+                "summary": "Indian monazite has mostly light <b>rare earths</b>; it yields neodymium and praseodymium, which go into high-performance permanent magnets. Ambadungar in&nbsp;......",
                 "source": "Google Alert - Rare Earth Elements",
-                "published": "2026-12-25T04:19:36Z",
+                "published": "2026-12-26T01:34:22Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "Ion-adsorption <b>rare earths</b> extraction: a review on green technologies and underlying mechanisms",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://pubs.rsc.org/gc/article/doi/10.1039/D6GC05440D/1396027/Ion-adsorption-rare-earths-extraction-a-review-on&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw3N1c0hND2nDGmCo8Ni2JpL",
-                "summary": "Medium and heavy <b>rare earth elements</b> (M-HREEs) play an indispensable role in cutting-edge modern technologies. Ion-adsorption-type rare earth ores&nbsp;......",
+                "title": "Enfoque Final - YouTube",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DToTAgerQXJ0&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw1ppTl3zKyesqCUf4IyQwCR",
+                "summary": "Share your videos with friends, family, and the world. ... Economist reveals the billions handed out in <b>rare earth elements</b>....",
                 "source": "Google Alert - Rare Earth Elements",
-                "published": "2026-12-25T03:10:31Z",
+                "published": "2026-12-26T01:11:06Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "Japan commits $2.3 billion to <b>rare</b>-<b>earths</b> - Aju Press",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.ajupress.com/view/20261225110731392&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw3JFFTeOY1s_WRDcoJ0dwyV",
-                "summary": "SEOUL, December 25 (AJP) - Japan plans to spend 370 billion yen ($2.3 billion) over five years to extract <b>rare earth elements</b> from the seabed near&nbsp;......",
+                "title": "Japan plans $2.3 billion <b>rare earth</b> push at remote Pacific island - X",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://x.com/Reuters/status/2136388999426015432&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw047JQOCJQ2Ii6hRwPbefCg",
+                "summary": "I think Japan's investment of 2.3 billion US dollars in developing <b>rare earths</b> is too little. It needs to invest at least 20 billion to 30 billion&nbsp;......",
                 "source": "Google Alert - Rare Earth Elements",
-                "published": "2026-12-25T02:14:29Z",
+                "published": "2026-12-25T22:55:20Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "Japan plans $2.3 billion <b>rare earth</b> push at remote Pacific island | Reuters",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/markets/commodities/japan-plans-23-billion-rare-earth-push-remote-pacific-island-2026-12-25/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw3ECZG9bHX0dvVEQY0cS2Df",
-                "summary": "Blocks with symbols and atomic numbers of <b>Rare Earth Elements</b> (REE) in this illustration taken February 6, 2026. REUTERS/Dado Ruvic/Illustration&nbsp;......",
+                "title": "Philippine miners eye 2027 upside as gold, copper demand holds - Manila Bulletin",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://mb.com.ph/2026/12/25/philippine-miners-eye-2027-upside-as-gold-copper-demand-holds&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw3pqp8qC1dnADMt0ysphco3",
+                "summary": "These priority minerals include aluminum, zinc, <b>rare earth elements</b>, titanium, manganese, platinum group elements, vanadium, uranium, and graphite,&nbsp;......",
                 "source": "Google Alert - Rare Earth Elements",
-                "published": "2026-12-25T01:02:49Z",
+                "published": "2026-12-25T21:37:37Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "PPA OKs LRT-2 to Manila <b>port</b> line - Philstar.com",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.philstar.com/business/2026/12/25/2578935/ppa-oks-lrt-2-manila-port-line&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw2Vh4D4q_02sBpq6Pp1clbF",
-                "summary": "... <b>Port</b> of Manila ... <b>congestion</b>. 52 minutes ago. Cabinet Secretary Jr.'s efforts to address&nbsp;......",
+                "title": "Strong dollar, year-end demand may keep rupee under pressure at 92-94 per USD: UBI",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.indiasnews.net/news/279524237/strong-dollar-year-end-demand-may-keep-rupee-under-pressure-at-92-94-per-usd-ubi&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw2RXiqz_fukft6H667TLfDj",
+                "summary": "... Asia-Europe shipping costs surge 39% in a month as <b>port congestion</b>, demand push rates up: Emkay. India's News.Net&nbsp;......",
                 "source": "Google Alert - Port Congestion",
-                "published": "2026-12-24T16:52:01Z",
+                "published": "2026-12-25T17:44:06Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "India-Sri Lanka Bridge Push | China | Arctic Race | Sheikh Hasina's Bangladesh Return",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DtWI99zIt11M&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw0oGXSwVQpm-jVmSXiqTUEV",
-                "summary": "Additionally, Russia and China are expanding commercial operations along the Arctic Northern <b>Sea Route</b>, leaving India and Europe to evaluate <b>shipping</b>&nbsp;......",
+                "title": "How the Congressional Review Act can help save Christmas - Washington Times",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.washingtontimes.com/news/2026/dec/24/congressional-review-act-help-save-christmas/&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw1L0QhjK_DjOhiWVRrQkrbs",
+                "summary": "... <b>port congestion</b>. As of this month, there is an approximate 45,000 ... The Port of Stockton was granted a whopping $110 million from the Clean Ports&nbsp;......",
+                "source": "Google Alert - Port Congestion",
+                "published": "2026-12-25T06:52:46Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Asia-Europe shipping costs surge 39% in a month as <b>port congestion</b>, demand push rates up: Emkay",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://gulfnews.com/business/asia-europe-shipping-costs-surge-39-in-a-month-as-port-congestion-demand-push-rates-up-emkay-1.500795674&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw3-GffOdHxkJA_rYhzuJbup",
+                "summary": "Asia-Europe shipping costs soar 39% in a month due to <b>port congestion</b>, rising demand, and surcharges, with further increases expected in early&nbsp;......",
+                "source": "Google Alert - Port Congestion",
+                "published": "2026-12-25T03:48:56Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Pyxis Tankers Inc (PXS.ZY) | Stock Price &amp; Latest News | Reuters",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/markets/companies/PXS.ZY/key-details/&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw0gdNZg3cB690UYrtQapV2G",
+                "summary": "Pyxis Tankers Inc is a Greece-based <b>maritime</b> transportation company primarily engaged in the <b>shipping</b> and <b>marine</b> transportation industry....",
                 "source": "Google Alert - Maritime Trade Routes",
-                "published": "2026-12-25T00:13:42Z",
-                "risk_score": 2,
+                "published": "2026-12-25T20:45:28Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Mazda seeks new <b>sea routes</b> to Southeast Asia as China crowds ports",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw2J0BbcSDEfRYUGhmzBr2xX",
+                "summary": "TOKYO -- Mazda Motor will open a new hub in Hiroshima for <b>shipping</b> auto components, seeking direct access to Southeast Asia to get around a&nbsp;......",
+                "source": "Google Alert - Maritime Trade Routes",
+                "published": "2026-12-25T17:22:45Z",
+                "risk_score": 1,
+                "risk_color": "green"
+            },
+            {
+                "title": "Jordanian-Saudi Business Council Calls for Joint Economic Action Plan - The Jordan News Agency",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://petra.gov.jo/pubn/index.php/en/news/jordanian-saudi-business-council-calls-for-joint-economic-action-plan&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw3PrBToxfuUEo_uOV5ySFaU",
+                "summary": "... <b>resilience</b> amid growing regional and global economic challenges. At the ... <b>logistics</b>. He also proposed establishing a joint system to&nbsp;......",
+                "source": "Google Alert - Logistics Resilience",
+                "published": "2026-12-25T10:13:00Z",
+                "risk_score": 1,
                 "risk_color": "green"
             },
             {
                 "title": "Dr Pushpendra Pratap Singh Pledges Better <b>Logistics</b> Support to Indian Exporters at Global ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.magzter.com/stories/newspaper/The-Business-Guardian/DR-PUSHPENDRA-PRATAP-SINGH-PLEDGES-BETTER-LOGISTICS-SUPPORT-TO-INDIAN-EXPORTERS-AT-GLOBAL-EXPORT-SUMMIT-2026&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw0lJjW4zx7oK-FCD4NX3Ugc",
-                "summary": "... <b>Logistics</b>, <b>Resilience</b> and Global Growth', the event brought. The Business Guardian. Magzter Gold Title. This story is from the December 25, 2026&nbsp;......",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.magzter.com/stories/newspaper/The-Business-Guardian-Ghaziabad/DR-PUSHPENDRA-PRATAP-SINGH-PLEDGES-BETTER-LOGISTICS-SUPPORT-TO-INDIAN-EXPORTERS-AT-GLOBAL-EXPORT-SUMMIT-2026&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw3tKyJyDNklglhEwmXJy99i",
+                "summary": "... <b>Logistics</b>, <b>Resilience</b> and Global Growth', the event brought. The Business Guardian - Ghaziabad. Magzter Gold Title. This story is from the December&nbsp;......",
                 "source": "Google Alert - Logistics Resilience",
-                "published": "2026-12-24T22:30:27Z",
+                "published": "2026-12-25T05:34:31Z",
                 "risk_score": 1,
                 "risk_color": "green"
             },
             {
-                "title": "SADR <b>Logistics</b> Services GA Approves Transfer of SAR 1.9 Mln Statutory Reserve to ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://maaal.com/en/news/details/sadr-logistics-ga-approves-transfer-of-sar-1-9-mln-statutory/&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw1mCxfBg_WLwkTddtqaOaS1",
-                "summary": "The Economics of <b>Resilience</b>: The Cost of Being Unprepared When Crises&nbsp;......",
-                "source": "Google Alert - Logistics Resilience",
-                "published": "2026-12-24T12:13:51Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "Less than a month from funding to result: Mykola Kalashnyk announced the first delivery of ...",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://sud.ua/en/news/publication/381214-menshe-misiatsia-vid-finansuvannia-do-rezultatu-mykola-kalashnyk-povidomyv-pro-pershu-postavku-lokomotyviv-dlia-ukrzaliznytsi&ct=ga&cd=CAIyGjAyZjI0OTk1NWU4Y2E3M2E6Y29tOmVuOklO&usg=AOvVaw3dS4y4rOv3BsvrNP0lehmA",
-                "summary": "... <b>resilience</b> of <b>transport</b> infrastructure. Less than a month from funding ... <b>logistics</b> capabilities, and support the economy's operation become extremely&nbsp;......",
-                "source": "Google Alert - Logistics Resilience",
-                "published": "2026-12-24T07:03:19Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "First Shift: U.S.\u2013China truce extended as <b>freight</b> risks shift",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.scmr.com/article/first-shift-u.s.china-truce-extended-as-freight-risks-shift&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw1Rh4CgWmOlWS8IrFXS8DiT",
-                "summary": "WiseTech's four-week outlook <b>rates</b> Asia\u2013North America <b>shipping</b> at high ... A year-end analysis uses charts to track fuel <b>volatility</b>, shifting&nbsp;......",
-                "source": "Google Alert - Freight Rate Volatility",
-                "published": "2026-12-24T13:55:25Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "WVU receives $5 million to develop <b>mining</b> engineering, <b>mineral</b> programs - WOAY-TV",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://woay.com/wvu-receives-5-million-to-develop-mining-engineering-mineral-programs/&ct=ga&cd=CAIyGmU0ZDE2NzA0MThmMTdhNzI6Y29tOmVuOklO&usg=AOvVaw1Q2t1rGTSD9lOVFqn4pcu8",
-                "summary": "... <b>shortage</b> of mining and <b>critical minerals</b> professionals. PROSPECT stands for \u201cProviding Opportunities for Specialized Education in Critical&nbsp;......",
-                "source": "Google Alert - Critical Mineral Shortage",
-                "published": "2026-12-24T17:42:12Z",
-                "risk_score": 1,
-                "risk_color": "green"
-            },
-            {
-                "title": "India and Europe Need to Help Define <b>Arctic Shipping</b> Rules Before Russia and China Do",
-                "link": "https://www.google.com/url?rct=j&sa=t&url=https://greekcitytimes.com/2026/12/23/help-define-arctic-shipping-rules/&ct=ga&cd=CAIyGmY2ZjM2ZDQ0ZDliYWRmYWE6Y29tOmVuOklO&usg=AOvVaw3COHuQ0TgIgGHhm94oVe15",
-                "summary": "As Alicia Garc\u00eda-Herrero and Vadim Grishin argued in their 23 December 2026 ThePrint opinion, the Northern Sea <b>Route</b> is moving from experimental&nbsp;......",
+                "title": "Chinese ambassador highlights China-Norway green cooperation, potential of new <b>Arctic</b> ...",
+                "link": "https://www.google.com/url?rct=j&sa=t&url=https://www.bastillepost.com/global/article/6486906-chinese-ambassador-highlights-china-norway-green-cooperation-potential-of-new-arctic-shipping-route&ct=ga&cd=CAIyGmY2ZjM2ZDQ0ZDliYWRmYWE6Y29tOmVuOklO&usg=AOvVaw0T7UM8iUX5d7oLjm7xutl_",
+                "summary": "China has launched an <b>Arctic shipping route</b> to Europe that runs along Russia's northern coast and past Norway to England, significantly shortening&nbsp;......",
                 "source": "Google Alert - Arctic Trade Routes",
-                "published": "2026-12-24T10:36:34Z",
+                "published": "2026-12-25T21:44:41Z",
                 "risk_score": 1,
                 "risk_color": "green"
             }

@@ -1,88 +1,90 @@
 # AVELLON INTELLIGENCE: DAILY EXECUTIVE BRIEF
-**Date:** 25 December 2026
+**Date:** 26 December 2026
 **Classification:** INTERNAL USE ONLY
 **Focus:** Global Risk & Strategic Opportunity
 
 ---
 ## ⚓ CRITICAL CHOKEPOINTS (Daily Scan)
-- **Strait of Hormuz** (Risk Score: 14.0)
+- **Bab el-Mandeb (Red Sea)** (Risk Score: 13.5)
+- **Strait of Hormuz** (Risk Score: 8.0)
+- **Taiwan Strait** (Risk Score: 7.0)
 
 ---
 
 ## 🏛 GEOPOLITICS
-**🟢 Oil steady as Iran fears ease, eyes 40% annual gain | The Star**
-> *Energy Aspects analyst Richard Price said oil prices unwound some <b>geopolitical risk</b> premium &quot;following Trump's dismissal of imminent military action&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thestar.com.my/business/2026/12/25/oil-steady-as-iran-fears-ease-eyes-40-annual-gain&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1edjVQR45iMXxym-xU26UW))
+**🟡 US Warship Spotted Near Cuba: Should Oil Markets Brace For A <b>Geopolitical</b> Shock?**
+> *Rising US-Cuba military tensions have raised concerns over a potential <b>geopolitical</b> flashpoint, but could an escalation trigger a fresh <b>risk</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.timesnownews.com/business-economy/economy/us-warship-spotted-near-cuba-should-oil-markets-brace-for-a-geopolitical-shock-article-156726304&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3BtFBGgLtg3geBTwxcLsMx))
 
-**🟡 AI <b>risks</b> are mounting as Fitch warns of global credit pressures in 2027**
-> *The agency cites uncertain artificial intelligence returns, elevated interest rates, <b>geopolitical</b> tensions and fiscal pressures as key <b>risks</b>. Global&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://m.economictimes.com/news/international/business/ai-risks-are-mounting-as-fitch-warns-of-global-credit-pressures-in-2027/articleshow/137031686.cms&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0f_1eGsftijb98G3NYH7WM))
+**🔴 Trump chip bill threatens US-China truce — <b>Geopolitical</b> Daily - Buttondown**
+> *Beijing warned it would fight back firmly, raising the <b>risk</b> of a new trade fight just after both sides extended their truce. How the World Covers&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://buttondown.com/geodaily/archive/trump-chip-bill-threatens-us-china-truce/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw33NZ2N8q4gjNpwHh6rgVTn))
 
-**🟢 Oil steady as Iran fears ease; crude set for 40% annual gain | Reuters**
-> *Energy Aspects analyst Richard ​Price said oil prices unwound some <b>geopolitical risk</b> premium &quot;following Trump's dismissal of imminent military ⁠action&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1WF3bbrHKpFj_DHD6ECcsf))
+**🔴 US-Iran War Live Updates: 2 more oil tankers catch fire after hitting mines near Hormuz, says IRGC**
+> *<b>Energy</b>: The <b>International Energy</b> Agency said this year's supply ... <b>security</b>, <b>international</b> trade and <b>global energy</b> supplies. The tanker&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://indianexpress.com/article/world/us-israel-iran-war-live-updates-two-oil-tankers-ablaze-the-strait-of-hormuz-shipping-indian-crude-oil-prices-today-11021291/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw36JiqPYGrWLY8g65Sa5h42))
 
-**🟡 Beyond Hormuz: The Chokepoints Still Holding <b>Global Energy</b> Hostage - Yahoo Finance**
-> *&quot;Disruptions to critical maritime chokepoints can trigger cascading effects across <b>global energy</b> markets, manufacturing networks, food <b>security</b>,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/energy/articles/beyond-hormuz-chokepoints-still-holding-220000830.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2NNmZMAiDf51-eC-7Wd-S9))
+**🔴 Iran war updates: Iraqi armed group claims Kuwait drone attack - Al Jazeera**
+> *... <b>international</b> law and the UN Charter, posing a serious threat to maritime <b>security</b>, <b>international</b> trade and <b>global energy</b> supplies. Qatar said&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3lCH1YT_WSU3CeR6XfO4l1))
 
-**🟡 Beyond Hormuz: The Chokepoints Still Holding <b>Global Energy</b> Hostage | OilPrice.com**
-> *“Disruptions to critical maritime chokepoints can trigger cascading effects across <b>global energy</b> markets, manufacturing networks, food <b>security</b>,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://oilprice.com/Energy/Energy-General/Beyond-Hormuz-The-Chokepoints-Still-Holding-Global-Energy-Hostage.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2mzEsW3psEvmYZhum3hFM1))
+**🔴 The wrong war's dirty dividend - Editorials - Business Recorder**
+> *... <b>global</b> energy mix just when the <b>world</b> can least afford one. ... China Pakistan LNG Iran electricity coal <b>International</b> Energy Agency <b>energy security</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.brecorder.com/news/amp/40455334&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1Y2r1BO3tD1wkUJqKtWqb6))
 
 
 ## 🏛 CYBER & TECH
-**🟡 More Than 25% Of Global Sectors Face Deteriorating Credit Outlook In 2027: Fitch**
-> *Fitch identifies AI investment uncertainty, high interest rates, <b>geopolitical risks</b> and sovereign debt pressures as key threats to global credit&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.businessworld.in/article/more-than-25-of-global-sectors-face-deteriorating-credit-outlook-in-2027-fitch-639948&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1ZqfTewOC70kAccA8hH8b8))
+**🟢 Credit <b>risks</b> set to widen across global sectors in 2027 amid AI and <b>geopolitical</b> uncertainty: Fitch**
+> *Fitch identified uncertainty surrounding AI monetisation and capital expenditure, higher interest rates, <b>geopolitical risks</b> and fiscal&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://asiainsurancepost.com/archives/87305&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw33F9NmwFJMGoeKVHU3pUL0))
 
-**🟢 Over a quarter of global sectors face worsening credit outlook in 2027: Fitch - Business Line**
-> *Fitch says over a quarter of 300 sectors face deteriorating credit outlooks in 2027 amid AI, higher rates, and <b>geopolitical risks</b>....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thehindubusinessline.com/economy/over-a-quarter-of-global-sectors-face-worsening-credit-outlook-in-2027-fitch/article71855609.ece&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1P37CFq6vZohLkU53wqg3E))
+**🟢 Fair Value, Friday, December 25, 2026 - Buttondown**
+> *... <b>geopolitical risk</b> premiums. The big story. The quiet holiday week masks a profound shift in global liquidity. While headline equity indices drift&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://buttondown.com/fairvalue/archive/fair-value-friday-december-25-2026/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3al673FQrRBYuc3yxPPKcv))
 
-**🟢 Credit <b>risks</b> set to widen across global sectors in 2027 amid AI and <b>geopolitical</b> uncertainty**
-> *Fitch identified uncertainty surrounding AI monetisation and capital expenditure, higher interest rates, <b>geopolitical risks</b> and fiscal vulnerabilities&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aninews.in/news/business/credit-risks-set-to-widen-across-global-sectors-in-2027-amid-ai-and-geopolitical-uncertainty-fitch20261225083646&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2NUQLBI9sk0rWlrkixDwdc))
+**🟢 US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy ...**
+> *... <b>geopolitical risks</b> and the sustainability of demand for advanced computing chips ... For Indian investors, the bigger risk is concentration, not missing&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0zp1GGsDsuhFB5dyOCHeKU))
 
-**🔴 Front-loaded <b>risk</b> planning urged for firms going global - Chinadaily.com.cn**
-> *... <b>geopolitical risk</b> management, and incorporating cybersecurity and data security into its scope. Disruptions to shipping can delay the delivery of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.chinadaily.com.cn/a/202612/25/WS6b2dc57de4b03ebf851a458a.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0B6Rjgw74I0RSPxzxIE3za))
+**🟡 Political violence puts human rights at <b>risk</b> | The Daily Star**
+> *... <b>Geopolitical</b> Insights &middot; Big Picture &middot; Wisdom &middot; Unheard Voices &middot; Youth &middot; Academics &middot; Career and Skills &middot; Campus Life &middot; Off Campus &mid...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thedailystar.net/news/bangladesh/news/political-violence-puts-human-rights-risk-4369666&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2Abx9nuoURp5S10jp3Bb7U))
 
-**🟢 Green growth outpaces stalled climate talks - Chinadaily.com.cn**
-> *The <b>International</b> Energy Agency's <b>Global</b> Energy ... <b>energy security</b> concerns would leave emissions reductions well short of <b>global</b> climate goals....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.chinadaily.com.cn/a/202612/25/WS6b2dc2d2e4b03ebf851a4557.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1BtPA059vKErBhlnTHa0_i))
+**🔴 <b>Geopolitical risk</b> hotspots for 2027 - Crisis Monitor**
+> *Ukraine, Iran, the Red Sea and cybersecurity top the CFR's list of <b>risks</b> for 2027. Chatham House identifies the political and economic tests&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://crisismonitor.gr/en/2026/12/25/geopolitical-risk-hotspots-2027/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2cMYs67DMzxIB5wml3dL3A))
 
 
 ## 🏛 GLOBAL ECONOMY
-**🟡 NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas**
-> *Brent crude oil is trading at $90.14, down $0.51 or 0.56%. Trump's comments have helped reduce the immediate <b>geopolitical risk</b> premium. However,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2oxc1O4k_eizZWe-Pgspb2))
+**🟡 BRICS vs. G7: Which Group Has Greater Power to Shape the <b>Global</b> Economy?**
+> *<b>Global</b> Order &middot; Regions &middot; Economy &middot; <b>Energy</b> &middot; <b>Security</b> &amp; Conflict &middot; Tech &middot; News &middot; Fine Living &middot; Society &amp; Culture &mi...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://moderndiplomacy.eu/2026/12/26/brics-vs-g7-global-economy/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0mjECf4flZsmuIHOJpiPv4))
 
-**🟡 Indian OMCs Need Rs 1.4 Lakh Cr by FY27: Crude, Capex Push Debt - Rediff Money**
-> *... a massive Rs 1.4 lakh crore funding requirement by FY27 due to high crude prices, rising capex, and <b>geopolitical risks</b>, pushing debt higher....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://money.rediff.com/news/market/indian-omcs-need-rs-1-4-lakh-cr-by-fy27-crude-capex-push-debt/60784720261225&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1BEreaxB47CVY5com4WVL7))
+**🟢 LNG Shipping Executives Discuss Market Outlook and Long-Term Growth Opportunities**
+> *... <b>global</b> LNG production and the continued role of LNG in the <b>global</b> energy mix. ... Crude Tanker Shipping Benefits from Changing&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.xindemarinenews.com/news/2135906129491046401&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3H3CJYV7w8UuYXazD9J4G1))
 
-**🟢 Saudi stock market eyes 2027 rebound amid <b>geopolitical risks</b> | ZAWYA**
-> *Saudi stock market eyes 2027 rebound amid <b>geopolitical risks</b>. Saudi banks, infrastructure and energy stocks in focus. Staff Writer , ZAWYA. Published&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.zawya.com/en/economy/equities/saudi-stock-market-eyes-2027-rebound-amid-geopolitical-risks-3229354&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2RA6DEddE45kuvQEsZSw_A))
+**🟢 Atmanirbhar Bharat must extend beyond food, <b>energy security</b>: FM Nirmala Sitharaman**
+> *Atmanirbhar Bharat must extend beyond food, <b>energy security</b>: FM Nirmala Sitharaman ... <b>global</b> gin markets: William Grant &amp; Sons' Kartik Mohindra&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thehindubusinessline.com/news/atmanirbhar-bharat-must-extend-beyond-food-energy-security-fm-nirmala-sitharaman/article71856865.ece&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2lSM--r-QFg6dKv1JcIZBQ))
 
-**🟢 Why Has Trump Imposed a 100% Tariff on Anthracite Coal? - Open Magazine**
-> *S&amp;P <b>Global Energy</b> estimates that Canada supplied 99.9 per cent of US imports of metallurgical bituminous coal in 2025. Applying the headline rate to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://openthemagazine.com/world/why-has-trump-imposed-a-100-tariff-on-anthracite-coal&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1WFeUMftB5c7ucO08hOOsl))
+**🟢 US and China extend <b>trade</b> truce until July 2027 despite tensions over chip <b>restrictions</b>**
+> *2026-12-25 - Dogyu Lee <b>Business</b> · U.S. News · World Politics · Diplomacy · Politics · Free <b>Trade</b> · Import · China · Scott Bessent · U.S.&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.pressreader.com/france/euronews-english-edition/20261225/281552298007338&ct=ga&cd=CAIyGmIzOWJmNTk5OTE4OTRiZDU6Y29tOmVuOklO&usg=AOvVaw3jJQuI8SS6WWxSXrASi80s))
 
-**🟡 How Governments Can Build <b>Energy Security</b> in an Era of Geopolitical Disruption**
-> *Every unit of demand avoided or produced at home is one no supplier can withhold. Where to find the evidence. National <b>energy</b> balances; IEA <b>World</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://moderndiplomacy.eu/2026/12/25/how-governments-build-energy-security/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2nRxIIswO-rrIWJMwYqGrz))
+**🟢 China's landmark canal reduces <b>shipping</b> costs, opens fresh <b>trade</b> horizons**
+> *Five to seven days saved, 500 kilometers cut from a <b>shipping route</b> and 150000 yuan shaved off a logistics bill -- all from a single shipment of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=http://www.china.org.cn/2026-12/26/content_118828675.shtml&ct=ga&cd=CAIyGjU4ZDM0ZGZjMDgxMDU4OTg6Y29tOmVuOklO&usg=AOvVaw0sqbkDcvPqc5snykxa46ry))
 
 
 ## 🏛 LEADERSHIP
-**🟡 Trump Won't Rule Out <b>Regime Change</b> in Cuba: 'We'll See What Happens' as Fears ... - TradingView**
-> *U.S. President Donald Trump did not rule out <b>regime change</b> in Cuba, telling reporters, &quot;We'll see what happens,&quot; when asked whether that was his&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.tradingview.com/news/benzinga:deb8aaabd094b:0-trump-won-t-rule-out-regime-change-in-cuba-we-ll-see-what-happens-as-fears-of-us-military-action-grip-havana/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1ub5xNajPAlZC0F0O3CIPr))
+**🟢 Arnab Questions Rahul Gandhi's Alleged Push For Coup-Like <b>Regime Change</b> - YouTube**
+> *Arnab Questions Rahul Gandhi's Alleged Push For Coup-Like <b>Regime Change</b> Arnab also questions Rahul Gandhi's political approach, alleging that the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/8632gU4qoDI&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0TKY3viRvPmYK48TTMqpXF))
 
-**🟢 Trump Declines To Rule Out US <b>Regime Change</b> In Cuba | WION News - YouTube**
-> *US President Donald Trump has declined to rule out <b>regime change</b> in Cuba, saying, “We'll see what happens” when asked whether removing the Cuban&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/shorts/JaKk0wGUUCI&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1cbQrdB2JEqC4guAb0Y7KZ))
+**🟢 Donald Trump weighs Cuba options amid Guantanamo Bay buildup and Rubio**
+> *US President Donald Trump addressed speculation Washington could be considering <b>regime change</b> in Cuba.This, amid a buildup of American troops at&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://news.tvb.com/tc/1213834-DonaldTrumpweighsCubaoptionsamidGuantanamoBaybuildupandRubio&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0KrAEvtCYMtJ1LBoO-fz20))
 
 
 ## 🏛 GENERAL UPDATES
-**🟢 Japan agrees record $10 billion in US troop hosting payment - Revoi.in**
-> *“As the regional security environment becomes increasingly challenging ... <b>Asia</b>-<b>Pacific Security</b> &middot; china &middot; DEFENCE COOPERATION &middot; donald trump &middot; Host&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://english.revoi.in/japan-agrees-record-10-billion-in-us-troop-hosting-payment/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1EUiEDtvOnMHqRXlQS5mTy))
+**🟢 MP Materials (MP) Shares Jumped, But What Is Behind The Move? - Simply Wall St News**
+> *... <b>geopolitical risk</b>. Recent trading in MP Materials has swung with every headline, with a 1-day share price return of 3.69% and a 7-day share price&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://simplywall.st/stocks/us/materials/nyse-mp/mp-materials/news/mp-materials-mp-shares-jumped-but-what-is-behind-the-move&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0G1K9V3WxbUw99ShhCH7QR))
 
-**🟡 Beyond OPCON: South Korea Needs US Force Commitments, Not Just Command Authority**
-> *US Indo-Pacific Command (INDOPACOM) should coordinate competing ... Topics <b>Indo</b>-<b>Pacific Security</b> North Korea Conflict. Countries Korea, ROK&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.geopoliticalmonitor.com/south-korea-needs-us-force-commitments-not-just-command-authority/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw1iiJyzkwHDqskh_eaxLLqB))
+**🟢 Japan Approves Record $82.8 Billion Defence Budget - The Open Press**
+> *Allies and partners will welcome much of the budget, seeing Japan as a more capable <b>security</b> contributor in the <b>Indo</b>-<b>Pacific</b>. Neighbours with&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://theopenpress.in/article/japan-defence-budget-record&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2CcnE2S1Hm8bWBUJ8ni1XM))
 
-**🟢 <b>Security</b> Checks And Safety Measures Ahead Of Christmas Eve Mass In Banda Aceh, Aceh ...**
-> *Banda Aceh. Country Name. Indonesia. Slug. ZUMA. View More. Topics. <b>Asia</b> / <b>Pacific</b> General News. Related content. Grid Gallery. 12/24/2026 03:32 AM....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/security-checks-and-safety-measures-ahead-of-christmas-eve-mass-in-banda-aceh-aceh-province-indonesia/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBENTVaMEU%3FlastViewed%3DdGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBENTUwMTE%26position%3D2&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw0aWT9F9eXK2DUOX91u3tmj))
+**🟢 China's Giant Supply Ship Appears to Begin Sea Trials, Signalling Longer Carrier Deployments**
+> *(DEFENCE <b>SECURITY ASIA</b>) — China appears to have begun sea trials of a new fast replenishment ship, a development that could strengthen the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://defencesecurityasia.com/en/china-supply-ship-sea-trials-carrier-deployments/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw22-gpvF1Yv0TTsQucU111k))
 
-**🟢 G20 Met, Signed, and Split - FPIF.org**
-> *Why It Matters Beyond Miami. The G20 leaders' format was born from the 2008 <b>financial crisis</b>, when it became clear that <b>national</b> solutions were not&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://fpif.org/g20-met-signed-and-split/&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw2EX-h6YDREsRscRwNOkOFT))
+**🟢 <b>Indonesia</b>: Home Yard Hydroponics Boost Food <b>Security</b> In Aceh | Reuters Connect**
+> *... <b>security</b> while supporting household livelihoods in Indonesia. ... ZUMA. View More. Topics. <b>Asia</b> / <b>Pacific</b> General News. Related content. Grid...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.reutersconnect.com/item/indonesia-home-yard-hydroponics-boost-food-security-in-aceh/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDAySzQyUVo&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw0zUbjk4kKZAeFFVaRu6ypy))
 
-**🟢 Why MP Materials Is Swinging Wildly—and Why That's Good - Barron's**
-> *Small amounts of rare-earth metals are used, but they are critical ... Magnets are a key end use for <b>rare</b>-<b>earth elements</b>. Still, it will take&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.barrons.com/articles/mp-materials-stock-rare-earth-metals-china-ae8740bd&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw2kUTUy_pdSUoOqmbRdFjl8))
+**🟢 Americans can <b>change</b> their <b>government</b>. Iranians deserve that right, too.**
+> *Iran's future belongs neither to the current religious dictatorship nor to a restored monarchy. Iranians want the freedom to choose their next&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ajc.com/opinion/2026/12/iran-freedom-regime-change/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw0oxg2PuNHIO67ZOF5q8PsN))
 
 ---
 *Generated by Avellon Risk Engine v2.0*
