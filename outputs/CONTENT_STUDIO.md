@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 26 December 2026
+**Date:** 27 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** US Warship Spotted Near Cuba: Should Oil Markets Brace For A <b>Geopolitical</b> Shock?
+**Source News:** Myanmar Turns to Beijing: Mekong Summit, Peace Talks and a Growing Chinese Footprint
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** US Warship Spotted Near Cuba: Should Oil Markets Brace For A <b>Geopolitical</b> Shock?
+- **The News:** Myanmar Turns to Beijing: Mekong Summit, Peace Talks and a Growing Chinese Footprint
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Credit <b>risks</b> set to widen across global sectors in 2027 amid AI and <b>geopolitical</b> uncertainty: Fitch
+**Source News:** South Africa's pot of gold became R103.22 billion more valuable without the Reserve Bank ...
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Credit <b>risks</b> set to widen across global sectors in 2027 amid AI and <b>geopolitical</b> uncertainty: Fitch
+- **The News:** South Africa's pot of gold became R103.22 billion more valuable without the Reserve Bank ...
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** BRICS vs. G7: Which Group Has Greater Power to Shape the <b>Global</b> Economy?
+**Source News:** How China's Electrostate Gamble Turned an Oil Crisis Into Leverage - Yahoo Finance
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** BRICS vs. G7: Which Group Has Greater Power to Shape the <b>Global</b> Economy?
+- **The News:** How China's Electrostate Gamble Turned an Oil Crisis Into Leverage - Yahoo Finance
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Arnab Questions Rahul Gandhi's Alleged Push For Coup-Like <b>Regime Change</b> - YouTube
+**Source News:** Netanyahu-led protests incite anti-Arab sentiment in Israel - YouTube
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Arnab Questions Rahul Gandhi's Alleged Push For Coup-Like <b>Regime Change</b> - YouTube
+- **The News:** Netanyahu-led protests incite anti-Arab sentiment in Israel - YouTube
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
