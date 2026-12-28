@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 27 December 2026
+**Date:** 28 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Myanmar Turns to Beijing: Mekong Summit, Peace Talks and a Growing Chinese Footprint
+**Source News:** Oil steady | The Daily Star
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Myanmar Turns to Beijing: Mekong Summit, Peace Talks and a Growing Chinese Footprint
+- **The News:** Oil steady | The Daily Star
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** South Africa's pot of gold became R103.22 billion more valuable without the Reserve Bank ...
+**Source News:** Gold stays pressured near $3600 as Fed hike bets and strong USD weigh | FXStreet
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** South Africa's pot of gold became R103.22 billion more valuable without the Reserve Bank ...
+- **The News:** Gold stays pressured near $3600 as Fed hike bets and strong USD weigh | FXStreet
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** How China's Electrostate Gamble Turned an Oil Crisis Into Leverage - Yahoo Finance
+**Source News:** Asian Stocks, Nasdaq Futures Drop on Chip Concerns: Markets Wrap - Bloomberg.com
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** How China's Electrostate Gamble Turned an Oil Crisis Into Leverage - Yahoo Finance
+- **The News:** Asian Stocks, Nasdaq Futures Drop on Chip Concerns: Markets Wrap - Bloomberg.com
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Netanyahu-led protests incite anti-Arab sentiment in Israel - YouTube
+**Source News:** Attaque sur Cuba revendiquée par Trump - YouTube
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Netanyahu-led protests incite anti-Arab sentiment in Israel - YouTube
+- **The News:** Attaque sur Cuba revendiquée par Trump - YouTube
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 

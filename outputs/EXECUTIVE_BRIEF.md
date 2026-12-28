@@ -1,99 +1,94 @@
 # AVELLON INTELLIGENCE: DAILY EXECUTIVE BRIEF
-**Date:** 27 December 2026
+**Date:** 28 December 2026
 **Classification:** INTERNAL USE ONLY
 **Focus:** Global Risk & Strategic Opportunity
 
 ---
 ## ⚓ CRITICAL CHOKEPOINTS (Daily Scan)
-- **Strait of Hormuz** (Risk Score: 14.0)
-- **Bab el-Mandeb (Red Sea)** (Risk Score: 3.5)
-- **Taiwan Strait** (Risk Score: 1)
+- **Strait of Hormuz** (Risk Score: 10.0)
+- **Bab el-Mandeb (Red Sea)** (Risk Score: 7.5)
+- **Taiwan Strait** (Risk Score: 4.5)
+- **Panama Canal** (Risk Score: 1)
 
 ---
 
 ## 🏛 GEOPOLITICS
-**🟢 Myanmar Turns to Beijing: Mekong Summit, Peace Talks and a Growing Chinese Footprint**
-> *... threat management, financial crime investigations, and <b>geopolitical risk</b> analysis, advising on complex security and strategic risks.) AsiaBurma&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://thefrontiermanipur.com/myanmar-turns-to-beijing-mekong-summit-peace-talks-and-a-growing-chinese-footprint/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3Lb07JZb2pNrbbR2kp9U0A))
+**🟢 Oil steady | The Daily Star**
+> *Energy Aspects analyst Richard ​Price said oil prices unwound some <b>geopolitical risk</b> premium “following Trump's dismissal of imminent military action&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thedailystar.net/business/global-economy/news/oil-steady-4371446&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0stApKH2Xt3Ig5iyLia_12))
 
-**🟢 Oil prices steady as Iran fears ease - Markets - Business Recorder**
-> *Energy Aspects analyst Richard Price said oil prices unwound some <b>geopolitical risk</b> premium “following Trump's dismissal of imminent military action&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.brecorder.com/news/amp/40455439&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2-KB3Yl5wRIT-W2Hx3DIaa))
+**🔴 Tong's Portfolio — From war to AI: How the shocks of 2026 will shape 2027**
+> *<b>Geopolitical risks</b> turned into a direct economic shock when Iran retaliated by closing the Strait of Hormuz, through which most of the region's&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://theedgemalaysia.com/node/830974&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw24BKOcIcWLgR5FakU7_dDk))
 
-**🟡 Chinese researchers estimate that the Ordos Desert in Inner Mongolia holds more than 33 ...**
-> *As Beijing expands its nuclear power industry, the discovery raises questions about <b>energy security</b>, <b>international</b> trade and the environmental&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.futura-sciences.com/en/chinese-researchers-estimate-that-the-ordos-desert-in-inner-mongolia-holds-more-than-33-million-tons-of-uranium-china-is-building-11-new-nuclear-reactors_905040/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3aSZpQAYdORYTIdB0c_MP-))
+**🔴 Yearender: Iran through 2026 -- weathering war and sanctions - Xinhua**
+> *... <b>global energy security</b>, he noted. Yet regardless of how the confrontation between Iran and the United States unfolds, the war has already had a&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://english.news.cn/20261228/3c8af997552e42ddb26d1859e84d884a/c.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2b1l7l7hSL7Bi_OfCy6KBK))
 
-**🟡 How India strengthened its <b>energy security</b> in 2026 amid <b>global</b> supply chain disruptions**
-> *New Delhi, Dec 26 (IANS) The year 2026 saw India strengthening its <b>energy security</b> amid the supply chain disruptions due to the Iran war,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://ianslive.in/how-india-strengthened-its-energy-security-in-2026-amid-global-supply-chain-disruptions--20261226140903&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0JjufSFm9dsZuC4V6K0Z9Y))
+**🟡 US <b>War</b> on Iran, Day 304: Vance and Bessent Seek Talks With Tehran - EA WorldView**
+> *However, soon after Vance led a US delegation in Switzerland to advance the negotiations, the Trump camp pulled back and pursued <b>economic warfare</b> to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://eaworldview.com/2026/12/us-war-on-iran-vance-bessent-seek-talks-with-tehran/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw1x53RtgwXBZ8OoGG-mjVc3))
 
-**🔴 7 Commodities That Could Choke the Clean <b>Energy</b> Boom | OilPrice.com**
-> *Even before the ban, a 2023 Center for Strategic and <b>International</b> Studies report, titled “China's Control over Gallium Is a National <b>Security</b> Threat,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://oilprice.com/Metals/Commodities/7-Commodities-That-Could-Choke-the-Clean-Energy-Boom.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3Y1x7ZKytL5XapzjXXjZx4))
+**🟢 U.S. Strengthens AI-Based Cyber <b>Warfare</b>, Taps South Korean and Japanese ... - The Economy**
+> *The United States has unveiled a new military cyber strategy. It aims to strengthen deterrence against China by leveraging its lead in artificial&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://economy.ac/news/2026/12/202612301044&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw2ANlVjz4dH6RTtpcDoz8zo))
 
 
 ## 🏛 CYBER & TECH
-**🟢 South Africa's pot of gold became R103.22 billion more valuable without the Reserve Bank ...**
-> *Geopolitics: Each sustained 50-point move up in the <b>Geopolitical Risk</b> Index would lift gold prices by 10% and vice versa. Central banks: Each&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://dailyinvestor.com/finance/169636/south-africas-pot-of-gold-became-r103-22-billion-more-valuable-without-the-reserve-bank-lifting-a-finger/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw11Af0uY6zLqhPErB4FGRiC))
+**🟢 Gold stays pressured near $3600 as Fed hike bets and strong USD weigh | FXStreet**
+> *Gold remains depressed near $3,600 as Fed hike bets and <b>geopolitical risks</b> boost USD ... This keeps the <b>geopolitical risk</b> premium in play, further&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fxstreet.com/news/gold-weakens-amid-fed-hike-bets-elevated-us-bond-yields-and-bullish-usd-202612280604&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw10y2igqJlcURVouLsJXUZM))
 
-**🟡 Philippine Economic Crime and <b>Geopolitical risk</b> rises - Inquirer Business**
-> *Philippine Economic Crime and <b>Geopolitical risk</b> rises. By: Asanga Abeyagoonasekera - @inquirerdotnet &middot; Philippine Daily Inquirer / 02:05 AM December&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://business.inquirer.net/628095/philippine-economic-crime-and-geopolitical-risk-rises&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0B1ywWy7sGvK3xMzbLAS7_))
+**🟢 China PTA Faces Seasonal Stock Build; Prices Range-Bound Between Cost ... - SunSirs**
+> *Geopolitical support remains. <b>Geopolitical risks</b> remain an important downside support for crude oil prices. Shipping disruptions in the Strait of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.sunsirs.com/uk/detail_news-38797.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3W3oF3zTZ5Zqfb0DmBHcnl))
 
-**🟡 2026 in Review: Costs of doing business - RTE**
-> *... <b>geopolitical risks</b> and digital threats ... risk is integrated into their organisation's enterprise risk management processes compared to 41&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.rte.ie/news/business/2026/1226/1603668-2026-in-review-costs-of-doing-business/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3hqYPmAVPFzO0Xm6hr9wF-))
+**🟢 Fair Value, Weekly · Sunday, December 27, 2026 - Buttondown**
+> *... <b>geopolitical risk</b> premium that once inflated crude past $117 evaporated, reinforced by OPEC+ postponing decisions to Q1 2027 per discover-commodities....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://buttondown.com/fairvalue/archive/fair-value-weekly-sunday-december-27-2026/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2TNBlw-zGne1ILHpmD_TLB))
 
-**🟢 Making Sense of the American Revolution - Fair Observer**
-> *... Singh and FOI Senior Partner Glenn Carle, a retired CIA officer who now advises companies, governments and organizations on <b>geopolitical risk</b>,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fairobserver.com/history/making-sense-of-the-american-revolution/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2wJBpHpUNoBffAgDfzM_Zm))
+**🟡 Euro ends the year under pressure from new <b>geopolitical risk</b>**
+> *The European currency is ending the year amid heightened uncertainty. The euro to US dollar exchange rate (EUR/USD) continues to be influenced by&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://kurs.com.ua/en/novost/1494103-evro-zavershue-rik-pid-tiskom-novogo-geopolitichnogo-riziku&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1IMBJ-w5tpE4oHhsvWCr4Q))
 
-**🟢 Yearender: <b>Global</b> economy presses ahead amid mounting strains, shifting dynamics**
-> *... <b>energy security</b> and the efficiency of resource allocation. Amid rising uncertainty, China's steady growth helps stabilize <b>global</b> supply chains and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://english.news.cn/20261226/595f44e63b3c44038d8dc810ee00df07/c.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2mGgCZpCiIUr-JkEojyX6p))
+**🔴 Rupee falls 9 paise to 93.10 against US dollar in early trade - The New Indian Express**
+> *<b>Risk</b> aversion in global markets amid renewed <b>geopolitical</b> tensions in the Middle East may also pressurise the rupee. Volumes and trading activity&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.newindianexpress.com/business/2026/Dec/28/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1o7NuCU_IBRA8fW8GtA2Mk))
 
 
 ## 🏛 GLOBAL ECONOMY
-**🟡 How China's Electrostate Gamble Turned an Oil Crisis Into Leverage - Yahoo Finance**
-> *... <b>global</b> energy markets and ushered in a new era of <b>energy security</b> strategy. Instead of directly competing with the United States for energy&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/energy/articles/china-electrostate-gamble-turned-oil-220000138.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1CjN-O7-xHoJbqUp9PVXnx))
+**🔴 Asian Stocks, Nasdaq Futures Drop on Chip Concerns: Markets Wrap - Bloomberg.com**
+> *There is also continuing <b>geopolitical risk</b> around the Middle East, with tensions building around Cuba. All told, this is an environment where&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2LoxIZ2-rUEl-btCzlAb6Z))
 
-**🔴 Middle East LNG shipping recovers to 50% of precrisis level - Nikkei Asia**
-> *TOKYO -- <b>Global energy</b> supplies are recovering from the bottleneck ... <b>security</b> &middot; Japan's oil stockpiling deals are a building block for Asia&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3H_Qghc_t_9WrCj7jjY0Yz))
+**🔴 Where should you invest in 2027? 7 market experts reveal their top bets and <b>risks</b>**
+> *Biggest <b>risk</b> for Indian stocks in 2027: Crude, <b>geopolitics</b>, rupee, global slowdown or weak earnings? Crude. It drives inflation, the RBI and the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://m.economictimes.com/wealth/invest/where-should-you-invest-in-2027-7-market-experts-reveal-their-top-bets-and-risks/articleshow/137044682.cms&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0zRKdZyRjGWaB9xpSAqbvD))
 
-**🟢 Kenya joins a burgeoning club of African oil producers - The Economist**
-> *... <b>Global Energy</b>. “If you've got a deposit, you develop it.” Crucially, the company dropped the idea, pursued by Tullow and successive Kenyan&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.economist.com/middle-east-and-africa/2026/12/26/kenya-joins-a-burgeoning-club-of-african-oil-producers&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2nPwrS3GZKdfTEyfH_dgM8))
+**🟢 The forces shaping the next decade of US LNG expansion - <b>Energy</b> Connects**
+> *First, US LNG has evolved beyond a flexible supply option to become a cornerstone of <b>global energy</b> and economic <b>security</b>. Second, future export growth&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.energyconnects.com/opinion/features/2026/december/the-forces-shaping-the-next-decade-of-us-lng-expansion/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0qAr5e4nXtQeiPRPcu5Ihs))
 
-**🔴 West Asia crisis shapes India's <b>energy</b> landscape in 2026 as fuel imports diversify and ...**
-> *... <b>global energy</b> shipping route. Bioenergy Times. The disruption in ... <b>security</b> &middot; Fuel Import &middot; Fuel Imports &middot; <b>Global Energy</b> Demand &middot; <b>Global</b> f...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.chinimandi.com/west-asia-crisis-shapes-indias-energy-landscape-in-2026-as-fuel-imports-diversify-and-domestic-exploration-gains-momentum/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2QMA0eh_Qc6vWsPh1Mj-vx))
+**🟢 G20 Doral Declaration: Testing the Limits of <b>Global</b> Consensus**
+> *G20 development agenda &middot; G20 Doral Declaration &middot; G20 <b>energy security</b> &middot; G20 founding principles &middot; G20 <b>global</b> economic cooperation &middot; G20 <b>international...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.orfonline.org/expert-speak/g20-doral-declaration-testing-the-limits-of-global-consensus&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2ZNUud2UGSXPFys40FmE5U))
 
-**🔴 West Asia Crisis: Ex-Indian Envoy to Saudi Arabia Urges <b>Energy</b> Diversification, Proactive Diplomacy**
-> *... world” with direct consequences for <b>global energy security</b> and ordinary households. Dismissing narratives that frame the turmoil as a sectarian&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://clarionindia.net/west-asia-crisis-ex-indian-envoy-to-saudi-arabia-urges-energy-diversification-proactive-diplomacy/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw39i9U-9lVjrUeoFgMEJOqO))
+**🟡 2026 in review: Vietnam weathers fuel shocks and cuts electricity prices - VietNamNet**
+> *Amid <b>global</b> energy turmoil in 2026, Vietnam moved swiftly to stabilize ... Within days, the Prime Minister established an <b>energy security</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://vietnamnet.vn/en/2026-in-review-vietnam-weathers-fuel-shocks-and-cuts-electricity-prices-2588727.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0nv6-kgdKmuh24Oc7eSbr1))
 
 
 ## 🏛 LEADERSHIP
-**🟢 Netanyahu-led protests incite anti-Arab sentiment in Israel - YouTube**
-> *Former Prime Minister Benjamin Netanyahu and his supporters accuse the new government ... <b>Regime</b>-<b>Change</b>' Revolt. Times Of India. New. 3.4K views &middot; 8:15....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3Dh1iaiBg8zFA&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw2uR7_3GRjBcgM1uCBfUwek))
+**🟢 Attaque sur Cuba revendiquée par Trump - YouTube**
+> *Le journal de l'éco du 28/12. BFM Business. New. 436 views &middot; 26:26 &middot; Go to channel LCI &middot; Cuba: <b>Regime change</b> by force? | LCI. LCI•119K views. New....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DxsqHTSXNY4g&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw3u04ev1vhh2DqrUsLf8sCV))
 
-**🟢 Cuba and the basics of a coup d'etat - Asia Times**
-> *US intervention in Havana must master <b>regime change</b> essentials, or risk a massive blow to American power at a delicate historical moment....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://asiatimes.com/2026/12/cuba-and-the-basics-of-a-coup-detat/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1xQF21VR_jU0pX2iTiPpL1))
+**🟢 Trump urged not to invade Cuba as several Republicans join opposition - Sky News**
+> *Cuba. Senior Democrats have been speaking out in increasing numbers over the prospect of forced <b>regime change</b> on the island - located just 90&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://news.sky.com/story/trump-urged-not-to-invade-cuba-as-several-republicans-join-opposition-13627988&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw2oobHQeGuRjhXks6RlY4xU))
 
-**🟢 Ex-envoy Veena Sikri calls Sheikh Hasina's ouster a '<b>regime</b>-<b>change</b> operation', points to Pakistan**
-> *Former Indian High Commissioner to Bangladesh Veena Sikri has described Sheikh Hasina's ouster as a meticulously planned <b>regime</b>-<b>change</b> operation,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://m.economictimes.com/news/india/ex-envoy-veena-sikri-calls-sheikh-hasinas-ouster-a-regime-change-operation-points-to-pakistan/videoshow/137073894.cms&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw34H2SevlPZkFDKJ6Rd9Uml))
-
-**🟢 'Meticulously designed <b>regime</b>-<b>change</b> operation': Ex-Indian envoy alleges Pakistan role in ...**
-> *Former Indian High Commissioner to Bangladesh Veena Sikri has questioned the Bangladesh <b>government's</b> opposition to ousted prime minister Sheikh&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/world/meticulously-designed-regime-change-operation-ex-indian-envoy-alleges-pakistan-role-in-hasina-s-ouster-article-14111754.html&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw3na4oJ6QmC2kw2JkEV_c64))
-
-**🟢 Debate session at Calcutta International Club finds little <b>change</b> under new <b>regime</b>**
-> *A panel of politicians, former bureaucrats and <b>political</b> commentators debated whether a <b>change</b> of <b>government</b> had brought any real <b>change</b> to Bengal&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.telegraphindia.com/west-bengal/kolkata/debate-session-at-calcutta-international-club-finds-little-change-under-new-regime-prnt/cid/2196289&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1yd739u10C_kCaKLYA3Jz8))
+**🟢 24-Hour Economy: <b>Ports</b> create 1,400 jobs, DVLA 1,700; 268 filling stations operate shifts**
+> *24-Hour Economy: Ports create 1,400 jobs, DVLA 1,700; 268 filling stations operate shifts ... Decoupling alone will not solve <b>port congestion</b> –&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ghanabusinessnews.com/2026/12/27/24-hour-economy-ports-create-1400-jobs-dvla-1700-268-filling-stations-operate-shifts/&ct=ga&cd=CAIyGmViYzEzY2UyNzhkZGIxMzU6Y29tOmVuOklO&usg=AOvVaw3ooLGxb35hic8-GS9_Bptn))
 
 
 ## 🏛 GENERAL UPDATES
-**🟢 Gabelli CEFs: Q3 2026 Insights From Growth Portfolio Managers | Seeking Alpha**
-> *... <b>geopolitical risks</b>. Large cloud infrastructure platforms continued to ... What supports equities despite higher rates and <b>geopolitical risk</b>?...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://seekingalpha.com/article/4980412-gabelli-cefs-q3-2026-insights-from-growth-portfolio-managers&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw13A_FixmwOOO_G4R6tELmo))
+**🟢 India promises <b>security</b> for Sheikh Hasina as Bangladesh vows to arrest her**
+> *<b>ASIA PACIFIC</b> / Society. India promises <b>security</b> for Sheikh Hasina as Bangladesh vows to arrest her. Reuters. SHARE/SAVE. X Facebook LinkedIn Reddit&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3Xmmt79X3QRirTIGBNERAc))
 
-**🟢 What's Above The Ground Is Everything - YouTube**
-> *... <b>geopolitical risk</b> on top of it....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DX42DdKWWTjk&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1N3VsHJ8P5D7KLriYGPq8c))
+**🟢 India anchors a deeper <b>Indo</b>-<b>Pacific</b> defence web**
+> *Following an August 2026 maritime <b>security</b> cooperation arrangement and November 2026 ministerial talks, New Delhi and Tokyo have been weighing a&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bizzbuzz.news/opinion/india-anchors-a-deeper-indo-pacific-defence-web-1422518&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2ZCh3Y5parg7MVhSOl2bCf))
 
-**🟢 GSI €25 million on 'ice' - First instalment to IPTO left out of Cabinet - Ink.com**
-> *Pending the EIB study - Concerns in the frame: Prohibitive cost, <b>geopolitical risk</b>, shifting landscape in Israel. lefkos christou. 20:00 25&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://ink.com/en/articles/693982/gsi-eur25-million-ice-first-instalment-ipto-left-out-cabinet&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw02kDl8-3-D1CsqHQBK4dTv))
+**🟢 Like Australia, New Zealand must get serious about <b>security</b> | The Post**
+> *OPINION: Unlike New Zealand, Australia is building a <b>security</b> strategy fit for this fractured age. ... <b>Indo</b>-<b>Pacific</b>, and the money would be better spent&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thepost.co.nz/nz-news/361138514/australia-new-zealand-must-get-serious-about-security&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3uWM88Cxp41T0QpwxqR29C))
 
-**🔴 New <b>Geopolitical</b> Circumstances and Regional Security: What Does Investment in Defence ...**
-> *... assess that there is no <b>risk</b> of conflict and that there is no need for Serbia, Kosovo and Croatia to arm themselves with offensive objectives....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.kosovo-online.com/en/news/analysis/new-geopolitical-circumstances-and-regional-security-what-does-investment-defence&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw36a2iIHQRvl2AJBXZuM9qH))
+**🟢 Japan to invest $2.3bn in <b>rare earth</b> extraction off Minamitori Island - Mining Technology**
+> *Japan plans to test sediment recovery and offshore dewatering methods using Chikyu deep-sea drilling vessel from February 2027. ... <b>Rare earth elements</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.mining-technology.com/news/japan-invest-2-3bn-rare-earth-extraction/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw0wzHPpErebNOu_2Jr2ZSXR))
 
-**🟢 Republican seeks revival of US defence bill - The Hawk**
-> *Republican seeks revival of US defence bill. Stalled NDAA Would Deepen US-India Defence Ties and <b>Indo</b>-<b>Pacific Security</b> Cooperation. IANS. IANS 27 Dec&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thehawk.in/news/international-relations/indiausa/republican-seeks-revival-of-us-defence-bill&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw0kWFr9twwx1-61XVTweh5D))
+**🟢 Why Indonesian Gold Prices Could Top Rp3 Million per Gram in 2027 - News En.tempo.co**
+> *... <b>rare earth elements</b>. Read More. Top 10 Largest Assets in the World 2026, Bitcoin Drops Out. 22 hari lalu. Top 10 Largest Assets in the World 2026&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://en.tempo.co/read/2126448/why-indonesian-gold-prices-could-top-rp3-million-per-gram-in-2027&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw2suwxKQW-XQg3SYPZVrhBg))
 
 ---
 *Generated by Avellon Risk Engine v2.0*
