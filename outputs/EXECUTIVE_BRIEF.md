@@ -1,93 +1,90 @@
 # AVELLON INTELLIGENCE: DAILY EXECUTIVE BRIEF
-**Date:** 29 December 2026
+**Date:** 30 December 2026
 **Classification:** INTERNAL USE ONLY
 **Focus:** Global Risk & Strategic Opportunity
 
 ---
 ## ⚓ CRITICAL CHOKEPOINTS (Daily Scan)
-- **Strait of Hormuz** (Risk Score: 24.0)
-- **Taiwan Strait** (Risk Score: 5)
-- **Bab el-Mandeb (Red Sea)** (Risk Score: 1)
+- **Strait of Hormuz** (Risk Score: 28.0)
+- **Bab el-Mandeb (Red Sea)** (Risk Score: 4.5)
+- **Taiwan Strait** (Risk Score: 3.5)
 
 ---
 
 ## 🏛 GEOPOLITICS
-**🔴 Australian gas buyers face surprise <b>geopolitical risk</b> after Cuba strikes by Trump**
-> *“This was not some remote or theoretical <b>danger</b> thousands of miles away. It was a direct <b>threat</b> to our homeland,” Mr Trump said. He warned further&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.theaustralian.com.au/business/australian-gas-buyers-face-surprise-geopolitical-risk-after-cuba-strikes-by-trump/news-story/4981eece426963b683eebbe6cc6473cb&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0HXnGMidHlaUw_vCvwmfEP))
+**🔴 Reko Diq attack forces miners to rethink <b>geopolitical risk</b> - Mining.com.au**
+> *Reko Diq attack forces miners to rethink <b>geopolitical risk</b>. Disasters aren't unheard of at mine sites, but hostage situations are rare. In many&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://mining.com.au/reko-diq-attack-forces-miners-to-rethink-geopolitical-risk/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2n6DhjcMUd4W1Fa0dNj4r1))
 
-**🟢 U.S. Strike on Cuba Reignites <b>Geopolitical Risk</b>; Dow Falls 57 Points, Chip Export Curbs Weigh**
-> *U.S. President Donald Trump said on the 28th that the U.S. military had carried out a strike on Cuba, adding yet another <b>geopolitical risk</b> factor to a&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com/news/d6826ae1-6f50-4fb0-bec1-6f665a919b2f&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2C1wPZ5Q9WDWBiWbyfO1AA))
+**🔴 Energy Aspects warns of crude oil volatility in 2027 - TT - Transport Topics**
+> *Despite a projected global oversupply of more than 4 million barrels daily, <b>geopolitical risks</b> and supply disruptions could prevent sustained&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ttnews.com/articles/crude-oil-volatility-2027&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0Ggvnn2RExmXp8C-VVprtk))
 
-**🟢 Office of Geothermal Project Spotlight: Establishing Material Requirements and Qualification ...**
-> *Supporting <b>global</b> energy markets through U.S. energy production and trade. ... Advancing nuclear technologies to support <b>energy</b>, <b>security</b>, and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.energy.gov/hgeo/geothermal/office-geothermal-project-spotlight-establishing-material-requirements-and&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0nvoX4lHWcOtCc6oHfxO1f))
+**🟢 Building a New Global Economic Order Through Strategic Cooperation - Andaman Chronicle**
+> *... <b>geopolitical risk</b> management and maintain diversified international operations. 3. Artificial Intelligence and Technological Geopolitics. Business&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://andamanchronicle.net/geopolitical-power-emergence-and-the-future-of-global-business-building-a-new-global-economic-order-through-strategic-cooperation/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw13XL79djvGaDTapSI8Ihbn))
 
-**🟢 Hormuz <b>security</b> shapes Oman–Japan <b>energy</b> ties**
-> *... <b>global energy</b> trade, a senior Omani diplomat said. Shaikh Humaid bin Ali al Ma'ani, Head of the Diplomatic Academy at the Foreign Ministry, told&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.omanobserver.om/article/1201745/business/hormuz-security-shapes-omanjapan-energy-ties&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2-sS7Zuw1wQlZjUx3VylfQ))
+**🟡 <b>Energy Security</b> In The U.S. Is Up And Down Since The Year 2000 - Forbes**
+> *Indirect effects of <b>global</b> warming include weather extremes, such as droughts, wildfires, hurricanes, and floodings. These are not proven by&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.forbes.com/sites/ianpalmer/2026/12/29/energy-security-in-the-us-is-up-and-down-since-the-year-2000/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3Zzu5VkmlwsJFyJpTQtOTn))
 
-**🟡 Why Europeans should be very afraid of Trump's Cuba attack | Responsible Statecraft**
-> *Top photo credit: Davos, Switzerland, 22 01 2026 World Economic Forum ... Davos fracas hints at how Europe could fight <b>economic warfare</b> too....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://responsiblestatecraft.org/europe-trump-cuba-attack/&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw1EIGPFys6fXnSK3nxN6mQS))
+**🔴 Wars Cost <b>Energy</b> Importers $680 Billion in Extra Fuel Costs | OilPrice.com**
+> *Geopolitical risks and rising investment in <b>energy security</b> could keep import costs elevated for years. ... <b>global</b> energy markets, commodities,…...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1oqG3LpB4qG-j8KzPWSPcb))
 
 
 ## 🏛 CYBER & TECH
-**🟢 Gold holds above $3600 as Fed hike bets and strong USD cap gains - FXStreet**
-> *Fed hike bets, elevated US bond yields, and <b>geopolitical risks</b> support the USD, capping the commodity. ... risk premium in play, favoring USD&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fxstreet.com/news/gold-advances-beyond-3-600-on-softer-usd-fed-hike-bets-to-curb-gains-202612290150&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2zezgu49raZBV1SWNF8TfM))
+**🟢 The <b>Geopolitical</b> Implications of US Airstrikes on Cuba - Bloomberg.com**
+> *... <b>geopolitical</b> fallout in Cuba involving China and Russia ... <b>Risk</b> &middot; Compliance &middot; Indices. Industry Products. Bloomberg Law &middot; Bloomberg Tax&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/videos/2026-12-29/the-geopolitical-implications-of-us-airstrikes-on-cuba-video&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw08SKmu2raslm_3xWbxsaNJ))
 
-**🔴 Brokers See Limited Impact on Thai Stocks Amid <b>Geopolitical</b> Volatility From US-Cuba Tensions**
-> *... risk so far. ... CGSI recommends watching the responses of major powers, particularly China and Russia, which could extend <b>geopolitical risks</b> into 2027....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.kaohooninternational.com/markets/597362&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1tZ3_JL1SQfbdKFvbiYBty))
+**🟡 'Easy Short' Is Wrong Call for Crude as <b>Risks</b> Persist, Sen Says - Bloomberg**
+> *... <b>geopolitical risks</b> and ongoing supply disruptions. The market made the same bearish call on supplies in each of the prior two years, Sen said, and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/articles/2026-12-29/-easy-short-is-wrong-call-for-crude-as-risks-persist-sen-says&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3DS6V1Sow6XRovFyZGIZVv))
 
-**🟡 Oil edges up as Hormuz attacks stoke supply concern**
-> *... risks after a brief boost from US airstrikes on Cuba faded. Brent ... &quot;Crude is finding mild support from residual <b>geopolitical risk</b>, but the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://cfo.economictimes.indiatimes.com/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/137125706%3Ffrmsrc%3Damp_news&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2eo2Z0M3rbN6R_MYaSDOtr))
+**🟡 Crude oil prices to decline 20–30% from current levels to $63–72 over next 2-3 quarters: Report**
+> *... <b>geopolitical risks</b> on actual oil availability. &quot;Barrels beat bullets ... Geopolitical oil risk. Get the App. Get on Google Play Download on the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.aninews.in/news/business/crude-oil-prices-to-decline-20821130-from-current-levels-to-63821172-over-next-2-3-quarters-report20261229163830/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0RxpMxRSt4bhGNnSDhx_m3))
 
-**🟢 The economics of <b>energy security</b> must shape South Africa's 2027 agenda | Mail &amp; Guardian**
-> *South Africa intends to attract investment, expand manufacturing and compete in <b>international</b> markets. Those ambitions rest on an assumption that&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://mg.co.za/thought-leader/2026-12-28-the-economics-of-energy-security-must-shape-south-africa-s-2027-agenda/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3aMp_AnMUvD4iHjcNtMpCY))
+**🟡 Late market roundup: FTSE 100 edges up but <b>geopolitical</b> nerves linger | AJ Bell**
+> *... <b>geopolitical risk</b> discussion considerably closer to home, even if the actual threat to the continental US remains unverified,&quot; the analyst added....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ajbell.co.uk/news/articles/late-market-roundup-ftse-100-edges-geopolitical-nerves-linger&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0t1pRkepv-B8s4AQ7Q07Of))
 
-**🟢 <b>Global</b> Summits to Watch in 2027: A Reorganizing <b>World</b> | Council on Foreign Relations**
-> *... security, <b>energy security</b>, and technology. The upcoming Chinese presidency in 2027 will likely try to maintain this momentum with a key focus on&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.cfr.org/articles/global-summits-to-watch-in-2027-a-reorganizing-world&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1ZLTLdu9D2zlmLCFWcyg5p))
+**🔴 The ways <b>energy</b> was weaponized in 2026 - Marketplace**
+> *Geopolitical conflicts brought about historic disruptions of <b>energy</b> supply chains that the whole <b>world</b> has had to deal with — whether it was Venezuela&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.marketplace.org/story/2026/12/29/how-geopolitics-weaponized-energy-in-2026&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0D6QpFmWH4dqI-5u9A4h64))
 
 
 ## 🏛 GLOBAL ECONOMY
-**🔴 Oil prices rise as Hormuz tanker attacks revive supply concern - Sacramento Bee**
-> *... geopolitical tensions in the Gulf kept investors focused on supply risks ... &quot;This has fuelled a resurgence in the <b>geopolitical risk</b> premium, even&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.sacbee.com/news/nation-world/national/article318769076.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0sbbMcDta_0rbclQzqZOmZ))
+**🟡 US strike on Cuba poses limited market <b>risk</b>: Economist | Financial Standard**
+> *... risk, particularly for Australian equities and the Australian dollar. Bassanese assessed that a widening <b>geopolitical risk</b> premium could support&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.financialstandard.com.au/news/us-strike-on-cuba-poses-limited-market-risk-economist-179815033&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2CfeV132f_ZhhnMJCD_l2U))
 
-**🟢 Energy markets slip as <b>geopolitical risks</b> persist and petcoke discounts widen**
-> *<b>Geopolitical risk</b> is still spiking and could drive prices back up to US$110. The likely trading range is US$90-100. The TTF gas front-month prices&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.cemnet.com/News/story/182693/energy-markets-slip-as-geopolitical-risks-persist-and-petcoke-discounts-widen.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0pDljKiLTltamoSbBchMbD))
+**🟢 Oil prices dip despite Gulf tanker attacks - CNA**
+> *&quot;This has fuelled a resurgence in the <b>geopolitical risk</b> premium, even as markets had earlier drawn comfort from indications that the US was&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.channelnewsasia.com/business/oil-prices-dip-despite-gulf-tanker-attacks-6740511&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0SRZ-BlZFomPxYRjrsvcp3))
 
-**🔴 Oil Advances as Ship Strikes Drag On With Diplomacy in Deadlock - Energy Connects**
-> *“That keeps a <b>geopolitical risk</b> premium in the market,” she added, flagging risks of sudden, upside moves if tensions were to escalate. Global&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.energyconnects.com/news/oil/2026/december/oil-advances-as-ship-strikes-drag-on-with-diplomacy-in-deadlock/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3yQuiQFnzDuluM0in2mv3q))
+**🟢 Oil prices lower despite Gulf tanker attacks - CNA**
+> *<b>GEOPOLITICAL RISK</b> PREMIUM RISES. &quot;Fresh tanker attacks and Tehran's ... &quot;This has fuelled a resurgence in the <b>geopolitical risk</b> premium, even&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.channelnewsasia.com/business/oil-prices-lower-despite-gulf-tanker-attacks-6740511&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3gWNP-R7aEjgiScCHydBdF))
 
-**🔴 Crude oil's roller-coaster ride in 2026: How <b>geopolitical</b> shocks rattled India's rupee, bonds ...**
-> *The second concern was the <b>risk</b> of imported inflation. Higher crude prices feed into transportation, freight, petrochemicals and manufacturing costs....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.moneycontrol.com/news/business/banks/crude-oil-s-roller-coaster-ride-in-2026-how-geopolitical-shocks-rattled-india-s-rupee-bonds-and-inflation-outlook-14112847.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw39KEclfUh4PivDluixGigl))
+**🟢 30. How NGOs Can <b>Secure</b> Funding for Solar <b>Energy</b> and Renewable <b>Energy</b> Projects**
+> *Climate Funds and Public Financing Mechanisms &middot; <b>Global</b> Environment Facility (GEF) Small Grants Programme: &middot; United Nations Environment Programme (UNEP):&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www2.fundsforngos.org/articles-searching-grants-and-donors/30-how-ngos-can-secure-funding-for-solar-energy-and-renewable-energy-projects/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0AnYaIfFBySofSlesIazEq))
 
-**🟢 Gold Price Forecast: XAU/USD attracts bids below $3600, bears still in control - FXStreet**
-> *AUD/USD defends 0.6500 ... It also does not guarantee that this information is of a timely nature. Investing in Open Markets involves a great deal of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.fxstreet.com/analysis/gold-price-forecast-xau-usd-attracts-bids-below-3-600-bears-still-in-control-202612290333&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2hLz42wPMFYdyTJi2W0S3v))
+**🟢 The Trillion-Dollar Race to Fix the <b>World's</b> Power Grids | OilPrice.com**
+> *... <b>International</b> Energy Agency (IEA). Europe will require an ... energy efficiency, strengthening <b>energy security</b>, and meeting rising <b>global</b> demand....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3JgVNPDtl3ZyoE-Cf0r2vd))
 
 
 ## 🏛 LEADERSHIP
-**🔴 Turkey's <b>Crisis</b> Is Bigger Than a <b>Financial</b> Scandal | Opinion - Newsweek**
-> *&quot;While it is for the courts to determine criminal responsibility, the <b>government</b> owes the public answers.&quot;...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.newsweek.com/turkeys-crisis-is-bigger-than-a-financial-scandal-opinion-12863902&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw0Wt8DK6NaazWrcCb3bePPm))
+**🔴 Haunted by the 'históricos': Ghostly longevity of the <b>regime's</b> old guard helps keep Cuba defiant**
+> *Either way, as the standoff between the Trump administration's assertion of Monroe Doctrine <b>regime</b>-<b>change</b> power and the Cuban regime's insistence on&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.wlrn.org/americas/2026-12-29/cuba-trump-us-strike-regime-change-historicos&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1uZYb67EWD_KakkLB3nC1T))
 
-**🟢 Cuba Strike Revives McCarthy-Era <b>Regime</b>-<b>Change</b> Fantasy - Washington Monthly**
-> *Trump's strike on Cuba revives a McCarthy-era rollback doctrine. Why Cuba <b>regime change</b>, long sought by Marco Rubio, threatens a quagmire....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://washingtonmonthly.com/2026/12/28/trump-cuba-strike-regime-change/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1hrst3alFm_2THnW1uK5RC))
-
-**🟢 The United States Attacks Cuba—What's Next? - CSIS**
-> *... changes from the current Cuban regime, or (2) to enact some form of regime management (à la Venezuela) or true <b>regime change</b>. The most immediate&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.csis.org/analysis/united-states-attacks-cuba-whats-next&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1XvwK5Lox0jEVnRo4jncNf))
+**🟢 [Roo Hsing FY2026 Q3 Earnings Call] First Three Quarters EPS Loss of NT$0.87, Dragged ...**
+> *In addition, the RMB exchange <b>rate</b>, U.S. Federal Reserve interest <b>rate</b> policy, cotton <b>price volatility</b>, and high ocean <b>freight rates</b> to the U.S. all&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com/news/TW_4414.TW_2026-12-29&ct=ga&cd=CAIyGjBjOWVhY2UzOTkyNDQyNGY6Y29tOmVuOklO&usg=AOvVaw2VIe6v1XUUol5yKLHyzTpD))
 
 
 ## 🏛 GENERAL UPDATES
-**🔴 U.S. Confrontation With Cuba | Global Conflict Tracker - Council on Foreign Relations**
-> *Cuba is experiencing a severe humanitarian emergency, driven by decades of state mismanagement of the <b>economy</b> and a long-standing U.S. embargo....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.cfr.org/global-conflict-tracker/conflict/u-s-confrontation-with-cuba&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw0wnUNDR8RO7njStRkE1KHW))
+**🟢 China eyed bases in India's backyard: Pentagon - Telangana Today**
+> *... Asia, Africa, the Middle East, the Caribbean and the Pacific. Three of ... <b>security</b> under a shared vision for the <b>Indo</b>-<b>Pacific</b> adopted in 2018....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://telanganatoday.com/china-eyed-bases-in-india-s-backyard-pentagon&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2rTOEDCT92oVC_lCd0oWGJ))
 
-**🟢 Japan's Defence Minister calls on PM Modi - Press Release Page | Press Information Bureau**
-> *... <b>security</b> cooperation in furthering peace, stability and prosperity in the <b>Indo</b>-<b>Pacific</b> and beyond. Prime Minister outlined opportunities for Japan&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.pib.gov.in/PressReleasePage.aspx%3FPRID%3D2301736%26reg%3D3%26lang%3D1&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3vN943kDT1qu2dxkXV7eTD))
+**🔴 A Year in Review, From Weil's Sudden Collapse to Big Losses at Arini - Bloomberg**
+> *A group of some of Venezuela's largest private creditors, collectively holding about $26 billion in <b>government bonds</b>, recently called for the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/newsletters/2026-12-29/a-year-in-review-from-weil-s-sudden-collapse-to-big-losses-at-arini&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw0QOPUf6nRZVn5sCwFvGk-a))
 
-**🟢 Beijing Is Trying To Turn Tokyo Toxic in Southeast <b>Asia</b> - RealClearDefense**
-> *Explore <b>Indo</b>-<b>Pacific</b>/Asia Stories. While Japan has been a major provider of maritime <b>security</b> and counter-terrorism assistance to Southeast Asia&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.realcleardefense.com/indo-pacific-asia/articles/beijing-is-trying-to-turn-tokyo-toxic-in-southeast-asia-2026-12-29&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw34UrnBe-Rm7es12AYKfQn9))
+**🟡 Malaysia's <b>rare earth</b> ambition has a purity problem — Ahmad Ibrahim - Newswav**
+> *... <b>rare earths</b> as carbonates or oxides that have not been separated into individual elements. Already-separated oxides and metals, the guidelines&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://newswav.com/article/malaysia-s-rare-earth-ambition-has-a-purity-problem-ahmad-ibrahim-A2612_DqAoeb&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw3dxsMoNZsrFMBQg2m7AwvX))
 
-**🟢 Palau, Japan deepen <b>security</b> ties and cooperation ahead of 2027 <b>Pacific</b> summit**
-> *The leaders issued the Mesisiich el Kizuna (“Strong Bonds”) Partnership, setting out cooperation under Japan's updated Free and Open <b>Indo</b>-<b>Pacific</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://islandsbusiness.com/news-break/palau-japan-deepen-security-ties-and-cooperation-ahead-of-2027-pacific-summit/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3VIHT96TPPHffyS8GIymHS))
+**🟢 Ranked: Cuba Has the <b>World's</b> Fifth-Largest Cobalt Reserves**
+> *All the Metal the World Mines in a Year. Explore global metal production in 2025, from 2.6 billion tonnes of iron ore to lithium, <b>rare earths</b>, and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://elements.visualcapitalist.com/ranked-cuba-has-the-worlds-fifth-largest-cobalt-reserves/&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw3guniB9KVCFQ2IFqhCPVzZ))
 
-**🟢 Japan's <b>Security</b> Pivot: How Defence Ties with the Philippines Are Reshaping Southeast <b>Asia</b>**
-> *... <b>security</b> calculus in the <b>Indo</b>-<b>Pacific</b>. From Observer to Participant. Japan's engagement with the Philippines on defense matters is not new. Tokyo&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://moderndiplomacy.eu/2026/12/28/japans-security-pivot-how-defence-ties-with-the-philippines-are-reshaping-southeast-asia/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3B5rKQTfpAyWRN48PTsFXR))
+**🟡 Here's how Utah helped lead domestic push for critical mineral production, processing in 2026**
+> *The country also produces about 70% of the world's <b>rare earth elements</b> and more than 60% of global titanium mining and aluminum smelter production....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ksl.com/article/51655309/heres-how-utah-helped-lead-domestic-push-for-critical-mineral-production-processing-in-2026&ct=ga&cd=CAIyGjk0MmY0ZTBhZDE4NmMxY2Q6Y29tOmVuOklO&usg=AOvVaw1p_fisr0s1Z0zr2y-rFKzy))
 
 ---
 *Generated by Avellon Risk Engine v2.0*

@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 29 December 2026
+**Date:** 30 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Australian gas buyers face surprise <b>geopolitical risk</b> after Cuba strikes by Trump
+**Source News:** Reko Diq attack forces miners to rethink <b>geopolitical risk</b> - Mining.com.au
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Australian gas buyers face surprise <b>geopolitical risk</b> after Cuba strikes by Trump
+- **The News:** Reko Diq attack forces miners to rethink <b>geopolitical risk</b> - Mining.com.au
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Gold holds above $3600 as Fed hike bets and strong USD cap gains - FXStreet
+**Source News:** The <b>Geopolitical</b> Implications of US Airstrikes on Cuba - Bloomberg.com
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Gold holds above $3600 as Fed hike bets and strong USD cap gains - FXStreet
+- **The News:** The <b>Geopolitical</b> Implications of US Airstrikes on Cuba - Bloomberg.com
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** Oil prices rise as Hormuz tanker attacks revive supply concern - Sacramento Bee
+**Source News:** US strike on Cuba poses limited market <b>risk</b>: Economist | Financial Standard
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Oil prices rise as Hormuz tanker attacks revive supply concern - Sacramento Bee
+- **The News:** US strike on Cuba poses limited market <b>risk</b>: Economist | Financial Standard
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Turkey's <b>Crisis</b> Is Bigger Than a <b>Financial</b> Scandal | Opinion - Newsweek
+**Source News:** Haunted by the 'históricos': Ghostly longevity of the <b>regime's</b> old guard helps keep Cuba defiant
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Turkey's <b>Crisis</b> Is Bigger Than a <b>Financial</b> Scandal | Opinion - Newsweek
+- **The News:** Haunted by the 'históricos': Ghostly longevity of the <b>regime's</b> old guard helps keep Cuba defiant
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
