@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 30 December 2026
+**Date:** 31 December 2026
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Reko Diq attack forces miners to rethink <b>geopolitical risk</b> - Mining.com.au
+**Source News:** Analysis-Wars, Hacks and the AI Race Top Investors' 2027 <b>Geopolitical Risk</b> Watchlist
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Reko Diq attack forces miners to rethink <b>geopolitical risk</b> - Mining.com.au
+- **The News:** Analysis-Wars, Hacks and the AI Race Top Investors' 2027 <b>Geopolitical Risk</b> Watchlist
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** The <b>Geopolitical</b> Implications of US Airstrikes on Cuba - Bloomberg.com
+**Source News:** Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap - SWI swissinfo.ch
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** The <b>Geopolitical</b> Implications of US Airstrikes on Cuba - Bloomberg.com
+- **The News:** Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap - SWI swissinfo.ch
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** US strike on Cuba poses limited market <b>risk</b>: Economist | Financial Standard
+**Source News:** U.S.-India Partnership Delivered Historic Results in Trade and Investment in 2026 ...
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** US strike on Cuba poses limited market <b>risk</b>: Economist | Financial Standard
+- **The News:** U.S.-India Partnership Delivered Historic Results in Trade and Investment in 2026 ...
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Haunted by the 'históricos': Ghostly longevity of the <b>regime's</b> old guard helps keep Cuba defiant
+**Source News:** Cuba attack: Can Trump really get the <b>regime change</b> he wants? - YouTube
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Haunted by the 'históricos': Ghostly longevity of the <b>regime's</b> old guard helps keep Cuba defiant
+- **The News:** Cuba attack: Can Trump really get the <b>regime change</b> he wants? - YouTube
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
