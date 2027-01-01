@@ -1,18 +1,18 @@
 # AVELLON MARKETING STUDIO
-**Date:** 31 December 2026
+**Date:** 01 January 2027
 **Goal:** Thought Leadership & Lead Gen
 **Strategy:** Translate risk into business value.
 
 ---
 ## 📝 DRAFT POST: Geopolitics Angle
-**Source News:** Analysis-Wars, Hacks and the AI Race Top Investors' 2027 <b>Geopolitical Risk</b> Watchlist
+**Source News:** Oil's War Premium Returns With a Vengeance | OilPrice.com
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Analysis-Wars, Hacks and the AI Race Top Investors' 2027 <b>Geopolitical Risk</b> Watchlist
+- **The News:** Oil's War Premium Returns With a Vengeance | OilPrice.com
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -20,14 +20,14 @@
 ---
 
 ## 📝 DRAFT POST: Cyber & Tech Angle
-**Source News:** Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap - SWI swissinfo.ch
+**Source News:** 2026 Year-End Review: <b>Geopolitical</b>, AI, Inflation And People <b>Risks</b> - Yahoo Finance
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap - SWI swissinfo.ch
+- **The News:** 2026 Year-End Review: <b>Geopolitical</b>, AI, Inflation And People <b>Risks</b> - Yahoo Finance
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -35,14 +35,14 @@
 ---
 
 ## 📝 DRAFT POST: Global Economy Angle
-**Source News:** U.S.-India Partnership Delivered Historic Results in Trade and Investment in 2026 ...
+**Source News:** In 2026, <b>geopolitics</b> took a front seat for investors - Yahoo Finance
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** U.S.-India Partnership Delivered Historic Results in Trade and Investment in 2026 ...
+- **The News:** In 2026, <b>geopolitics</b> took a front seat for investors - Yahoo Finance
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
@@ -50,14 +50,14 @@
 ---
 
 ## 📝 DRAFT POST: Leadership Angle
-**Source News:** Cuba attack: Can Trump really get the <b>regime change</b> he wants? - YouTube
+**Source News:** 2026–2027 United States fuel blockade on Cuba - Wikipedia
 
 **LinkedIn Hook Options:**
 1. 🛑 Supply chain alert: Critical chokepoint activity detected...
 2. 💡 Why logistics leaders are watching this waterway today...
 
 **Draft Body Structure:**
-- **The News:** Cuba attack: Can Trump really get the <b>regime change</b> he wants? - YouTube
+- **The News:** 2026–2027 United States fuel blockade on Cuba - Wikipedia
 - **The Insight:** This isn't just political; it's a warning signal for market stability.
 - **The Avellon View:** Resilience is the new currency. How is your organization preparing?
 
