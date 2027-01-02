@@ -1,91 +1,88 @@
 # AVELLON INTELLIGENCE: DAILY EXECUTIVE BRIEF
-**Date:** 01 January 2027
+**Date:** 02 January 2027
 **Classification:** INTERNAL USE ONLY
 **Focus:** Global Risk & Strategic Opportunity
 
 ---
 ## ⚓ CRITICAL CHOKEPOINTS (Daily Scan)
-- **Strait of Hormuz** (Risk Score: 20.0)
-- **Bab el-Mandeb (Red Sea)** (Risk Score: 14.0)
-- **Taiwan Strait** (Risk Score: 9.0)
-- **Panama Canal** (Risk Score: 3)
+- **Strait of Hormuz** (Risk Score: 4.5)
+- **Taiwan Strait** (Risk Score: 3)
+- **Bab el-Mandeb (Red Sea)** (Risk Score: 1)
+- **Panama Canal** (Risk Score: 1)
 
 ---
 
 ## 🏛 GEOPOLITICS
-**🔴 Oil's War Premium Returns With a Vengeance | OilPrice.com**
-> *... <b>geopolitical risk</b> premium firmly back into the market. Nevertheless, rising U.S. crude inventories and expectations of substantial global stock&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0GVIsjzqLntUbp52kp1bos))
+**🟢 Bitcoin Stalls Below $50,000 as <b>Geopolitical</b> Tensions Escalate | Stock Market News - Mint**
+> *Bitcoin dropped below $50000 on Monday after the US launched an airstrike on military sites in Cuba, adding <b>geopolitical risks</b> to an already&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.livemint.com/market/bitcoin-stalls-below-50-000-as-geopolitical-tensions-escalate-11798858351525.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0NHJ9p2BK4a5cC35biwyqY))
 
-**🔴 Wars, hacks, AI race top investors' 2027 <b>geopolitical risk</b> watchlist - Daily Sun**
-> *Wars, hacks, AI race top investors' 2027 <b>geopolitical risk</b> watchlist. ▻▻ Fed may have limited room to cushion market shocks ▻▻ Investors cite&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.daily-sun.com/business-print/917651&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1chBi1Xvli7SL_-xkNE9g7))
+**🟡 Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres | YourStory**
+> *... <b>energy security</b>,&quot; Adani said. The group also plans to move beyond ... energy storage at Khavda, which Adani described as a <b>global</b> first....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0WSeMv-Ki3-oMSJfCq9cIl))
 
-**🔴 Wars, Hacks And The AI Race Top Investors' 2027 <b>Geopolitical Risk</b> Watchlist - Mena FN**
-> *Wars, Hacks And The AI Race Top Investors' 2027 <b>Geopolitical Risk</b> Watchlist . Investors are looking ahead to 2027 with a number of nagging fears:&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://menafn.com/1112185826/Wars-Hacks-And-The-AI-Race-Top-Investors-2027-Geopolitical-Risk-Watchlist&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw36M7cLqkyhOeBl9OvuZiD3))
+**🟢 Adani Group outlines five generational bets across AI, <b>energy</b> and manufacturing - ET EnergyWorld**
+> *The aluminium platform aims to <b>secure</b> a material vital to <b>energy</b>, mobility and defence. In aviation, the group plans strategic partnerships for&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://energy.economictimes.indiatimes.com/news/power/adani-group-outlines-five-generational-bets-across-ai-energy-and-manufacturing/137221430&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw3Nh-vG2h9541SWOayNF0Ge))
 
-**🔴 Investors Flag War, Hacks and AI as Top <b>Geopolitical Risks</b> for 2027 | PrimeXBT**
-> *... <b>geopolitical</b> premium, an extra <b>risk</b> buffer in prices, especially in oil markets. Iran war remains the most immediate <b>threat</b>. Investors see the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://primexbt.com/news/investors-flag-war-hacks-and-ai-as-top-geopolitical-risks-for-2027&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2XpJGow-A45JjRi4htOdz6))
+**🟢 <b>War</b> and Uncertainty Will Not Derail Global Growth in 2027 - The Common Sense**
+> *Despite escalating conflicts in Cuba and Iran, the global <b>economy</b> remains well positioned to absorb geopolitical shocks and sustain strong growth&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.thecommonsense.co.za/Global/war-and-uncertainty-will-not-derail-global-growth-in-2027&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw0MzRNJkF-fbzLWjMWonPBa))
 
-**🔴 Middle East oil pipelines face rising <b>security</b> threats amid Houthi warnings - Gulf News**
-> *The development highlights a critical vulnerability in <b>global energy</b> supplies: pipelines can bypass the strategically important Strait of Hormuz, but&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://gulfnews.com/business/energy/middle-east-oil-pipelines-face-rising-security-threats-amid-houthi-warnings-1.500801188&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2Y5rD8AoODp_p7KrKPQ0EC))
+**🔴 U.S. and Israel Conduct Major Strikes Against Iran as <b>Economic</b> Pressure Fails to End the <b>War</b>**
+> *Iranian officials say attacks hit several cities after Tehran rejected negotiations without an end to the blockade and sanctions....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ibtimes.com/us-israel-resume-strikes-iran-3811511&ct=ga&cd=CAIyGjgxMjA0MDc5MDFkOTQxMjU6Y29tOmVuOklO&usg=AOvVaw13iIql3ij-NBusRna_QFLr))
 
 
 ## 🏛 CYBER & TECH
-**🟢 2026 Year-End Review: <b>Geopolitical</b>, AI, Inflation And People <b>Risks</b> - Yahoo Finance**
-> *Tracking 2026 Trends &middot; <b>Geopolitical risk</b> and disruption create a different &quot;new normal.&quot; &middot; Labor markets and inflation stabilize, but people risks&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/economy/articles/2026-end-review-geopolitical-ai-130331639.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1BEy37ppNn0USHBx2ifQSi))
+**🔴 Iran has upended oil markets for months with attacks on ships. - The New York Times**
+> *... <b>geopolitical risk</b> at Kpler, the maritime data firm. Advertisement. Here is where things stand with shipping and the oil market. Is the Strait of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0ZzwkgLyJogbYjNI8Q1AWi))
 
-**🟢 The Fed Now Lists an AI Spending Pullback as a <b>Risk</b> to the Economy, and Nvidia Stock Is ...**
-> *The list also includes cybersecurity breaches, energy and <b>geopolitical risks</b>, and fading consumer spending. Even so, most participants called risks to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9497051/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2Pc1pZtySuluqVyeZ980cN))
+**🟢 Energy Markets in 2026: <b>Geopolitical</b> shocks, supply disruptions and the outlook for 2027**
+> *The <b>threat</b> to oil shipments from major Gulf producers, including Saudi Arabia, Iraq, Kuwait and the United Arab Emirates, created substantial&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://m.economictimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw24cOIXSFOxod1zS9UCKjC4))
 
-**🟢 Rising cyber threats challenge European solar <b>energy security</b> | SC Media**
-> *... <b>energy security</b> but simultaneously introduced ... A <b>global</b> wave of AI-assisted cyberattacks forces banks to prioritize security and resilience....* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.scworld.com/brief/rising-cyber-threats-challenge-european-solar-energy-security&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw11THFOWNqD7SOL8o6FD25v))
+**🟢 Bitcoin Slides Below $48000 as U.S. and Israeli Strikes on Iran Rattle Markets**
+> *... <b>geopolitical risk</b> to an already fragile crypto market. A senior U.S. official said the strikes targeted Iranian Supreme Leader Mojtaba Khamenei&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com/news/be602159-4f03-428c-b8b2-2a2ddb85285c&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1UX_e-0kvu6Y5JEmBZeQI-))
 
-**🔴 US-Iran tensions flare again: 6 ways India can guard its <b>energy security</b> in 2027**
-> *Tensions between the United States and Iran disrupted oil and gas supplies, affected shipping through the Strait of Hormuz and pushed up <b>global</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.financialexpress.com/policy/economy/us-iran-tensions-flare-again-6-ways-india-can-guard-its-energy-security-in-2027/4423355/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1AL6AZZ2ic1En1MM7L5nM9))
+**🟢 2027 में ग्लोबल निवेश कितना फायदेमंद? | Zee Business**
+> *... <b>geopolitical risks</b> in foreign markets; and the importance of ... <b>geopolitical risk</b>. The overall tone is informative and advisory, aimed&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/zeebusinessonline/videos/2027-%25E0%25A4%25AE%25E0%25A5%2587%25E0%25A4%2582-%25E0%25A4%2597%25E0%25A5%258D%25E0%25A4%25B2%25E0%25A5%258B%25E0%25A4%25AC%25E0%25A4%25B2-%25E0%25A4%25A8%25E0%25A4%25BF%25E0%25A4%25B5%25E0%25A5%2587%25E0%25A4%25B6-%25E0%25A4%2595%25E0%25A4%25BF%25E0%25A4%25A4%25E0%25A4%25A8%25E0%25A4%25BE-%25E0%25A4%25AB%25E0%25A4%25BE%25E0%25A4%25AF%25E0%25A4%25A6%25E0%25A5%2587%25E0%25A4%25AE%25E0%25A4%2582%25E0%25A4%25A6-globalinvestment-globalmarkets-investment20/1730923622156350/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0VXfVB0RBJMApr8ReouGam))
 
-**🟢 <b>Global</b> Economic Outlook 2027: Growth, Resilience and Mounting Risks - YouTube**
-> *... <b>world</b> enters 2027, the IMF expects <b>global</b> inflation to ease from 4.7 percent to 4.1 percent, but risks surrounding AI valuations, <b>energy security</b>&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DjR3Y_1BNlQA&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1Fv_21EgvJlx0cXKBM3gr2))
+**🟢 3 Stocks Retail Investors Are Using To Hedge Oil Price <b>Risk</b> Now - Yahoo Finance**
+> *The stock offers pure exposure to oil flows at a time when <b>geopolitical risk</b> can shift supply routes, trading spreads and credit appetite if a single&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/markets/commodities/articles/3-stocks-retail-investors-using-020531003.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1gh06nG5jkPQYWz9brg4xq))
 
 
 ## 🏛 GLOBAL ECONOMY
-**🟢 In 2026, <b>geopolitics</b> took a front seat for investors - Yahoo Finance**
-> *Stock market shrugs off <b>geopolitical risk</b> as UBS says drawdowns are short-lived: Chart of the Day. Yahoo Finance • 3mo ago&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/markets/article/in-2026-geopolitics-took-a-front-seat-for-investors-193155610.html%3F.tsrc%3Drss&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1-mGI3fjp4T2n4hJjFlog4))
+**🔴 Saeed Jalili Killed in Reported US-Israeli Attack on Iran - Sahi**
+> *<b>Geopolitical</b> escalation increases <b>risk</b> premiums across crude oil, defense, and safe-haven market segments. Subsequent policy responses from Iran will&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.sahi.com/news/saeed-jalili-killed-in-reported-us-israeli-attack-on-iran&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3MUgxoyNjr4ElzKs2SOvUr))
 
-**🟢 Why Wall Street is ending 2026 lower on its final trading day - Firstpost**
-> *The latest developments have brought <b>geopolitical risk</b> back to the centre of market attention, particularly as investors assess the potential&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.firstpost.com/business/why-wall-street-is-ending-2026-lower-on-its-final-trading-day-14070271.html&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw1_DUSObFCN7oxrxKYjwivH))
+**🔴 Market Wrap: Oil Prices Mixed On Weak US Demand Outlook, Supply <b>Risk</b>**
+> *Oil prices posted mixed weekly performances, with <b>geopolitical</b> tensions in the Middle East supporting Brent crude, while rising US crude&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://dmarketforces.com/market-wrap-oil-prices-mixed-on-weak-us-demand-outlook-supply-risk/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw2xlz7V478u3Mtnvhl5ksnG))
 
-**🟡 How the <b>Global</b> Economy Powered Right Through a Historic Oil Shock - WSJ**
-> *In 1970, oil accounted for almost half the <b>world's</b> energy supply, leaving the <b>global</b> economy vulnerable to supply disruptions. ... <b>energy security</b> and&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0mmjVF9Oz43jiwQp8jz0A8))
+**🟢 360 <b>Energy</b> Pulse: What mattered this week in <b>energy</b> - Oil &amp; Gas 360**
+> *... <b>global energy security</b>. The strong annual performance also contributed to favorable returns across U.S. oil and gas equities. However, crude&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.oilandgas360.com/360-energy-pulse-what-mattered-this-week-in-energy-41/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw0FKpbssuWLdW4mfLQqmf3i))
 
-**🟡 The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027**
-> *... <b>energy security</b> policies alone in meeting <b>international</b> climate objectives. The IEA's projection for electricity demand in 2035 under the STEPS is&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.powermag.com/the-intensifying-pursuit-of-power-six-forces-shaping-the-electricity-era-in-2027/&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw18MPCMvEAqMbqJUD7mMDFw))
+**🟢 3 ETFs For Cheniere Energy As <b>Energy Security</b> Reshapes The Mix - Simply Wall St News**
+> *<b>Global</b> X MLP &amp; <b>Energy</b> Infrastructure ETF (MLPX) &middot; VanEck <b>Energy</b> Income ETF (EINC) &middot; Invesco SteelPath MLP &amp; <b>Energy</b> Infrastructure ETF (PIPE) &middot; ...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://simplywall.st/etfs/us/nysearca-mlpx/news/3-etfs-for-cheniere-energy-as-energy-security-reshapes-the-m&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw1WGsV9nxOTNguMZ4ELAEIj))
 
-**🟢 EU's Russian LNG Ban: 4 <b>Energy</b> Stocks That Could Benefit in 2027**
-> *... <b>energy security</b>. While Cheniere Energy and Venture <b>Global</b> offer exposure to expanding production capabilities, Cheniere Energy Partners provides&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://ca.finance.yahoo.com/news/eus-russian-lng-ban-4-131200879.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw20NCDH1mm8SuZPILaxJiHG))
+**🟢 3 ETFs For Owning Cheniere As <b>Energy Security</b> Reshapes LNG - Yahoo Finance**
+> *<b>Global</b> X MLP &amp; <b>Energy</b> Infrastructure ETF (MLPX). Each US$1,000 in MLPX puts about US$78 into Cheniere <b>Energy</b>, so you still carry a meaningful slice of&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/energy/articles/3-etfs-owning-cheniere-energy-170813806.html&ct=ga&cd=CAIyGmY4YWFlOTU0M2U2NzdjODE6Y29tOmVuOklO&usg=AOvVaw2hChl8x9UmZ__C80g5LtKd))
 
 
 ## 🏛 LEADERSHIP
-**🟢 2026–2027 United States fuel blockade on Cuba - Wikipedia**
-> *The United States confirmed that <b>regime change</b> in Cuba is a goal by the end of the year, asking the government of First Secretary of the&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://en.wikipedia.org/wiki/2026%25E2%2580%25932027_United_States_fuel_blockade_on_Cuba&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw288yrHSBaTVEVCYK89Ib7S))
-
-**🟢 Bacon: 'I think the president lives in a bubble' - The Hill**
-> *it's a bad government. And I think we all agree on that.” “But what's our role in <b>regime change</b>? If you're gonna do it, you gotta make the case to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://thehill.com/homenews/house/6311006-bacon-criticizes-trump-cuba-strikes/&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw3XxYeZVC9g5TkBH7kXlhna))
+**🟡 Trump's fresh attempt to wipe out Iran's leadership appears to be a second stab at the same goal**
+> *It bears the hallmarks of <b>regime change</b> revisited – and for Iran's ... regime was nigh. a billboard showing Donald Trump underwater. '51 years&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal&ct=ga&cd=CAIyGmYwNGZmMjEzOWZlNTRjMDk6Y29tOmVuOklO&usg=AOvVaw1lMMk2fcDCgTs3KxmhUFYX))
 
 
 ## 🏛 GENERAL UPDATES
-**🟢 <b>Geopolitical risks</b> and tech-driven geoeconomics - Bangkok Post**
-> *Global instability is expected to persist in 2027, with the <b>Geopolitical Risk</b> Index projected to exceed 180, signalling elevated global tensions,&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.bangkokpost.com/business/general/3380342/geopolitical-risks-and-techdriven-geoeconomics&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3XIoj8I1ItYTqO_RLGRqzi))
+**🟢 Gold Stocks Investors Are Buying as Middle East <b>Risk</b> Lifts Safe Haven Demand**
+> *When investors look for companies tied directly to safe haven metals during <b>geopolitical</b> shocks, Agnico Eagle Mines often comes up because the analyst&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://simplywall.st/stocks/us/materials/nyse-nem/newmont/news/gold-stocks-investors-are-buying-as-middle-east-risk-lifts-s&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw3plx3AC99MTJGW0WNF9EQy))
 
-**🟢 Bombs, breaches and bots: Top investors' <b>geopolitical risk</b> watchlist for 2027 - Magzter**
-> *Bombs, breaches and bots: Top investors' <b>geopolitical risk</b> watchlist for 2027. Business Standard. |. January 01, 2027. Investors are looking ahead to&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.magzter.com/stories/newspaper/Business-Standard/BOMBS-BREACHES-AND-BOTS-TOP-INVESTORS-GEOPOLITICAL-RISK-WATCHLIST-FOR-2027&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0TXl7Fk_y0lof-uQr2BWdS))
+**🟢 TSMC Enters Its 40th Year in the Shadow of <b>Geopolitical</b> Tensions - Borsatek**
+> *The renewal of yttrium export licenses in January 2027 creates supply <b>risks</b> for Lam Research, Applied Materials, and indirectly TSMC. Year-End Table&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.borsatek.com/en/tsmc-40-yil-jeopolitik-gerilim/&ct=ga&cd=CAIyGjVlZGE0Y2JlMjU4YjYwYzk6Y29tOmVuOklO&usg=AOvVaw0uKT4nDN_NgLkv1eLNT_-o))
 
-**🟢 John Bolton says Trump–Modi personal rapport has benefited India, urges stronger <b>Indo</b> ...**
-> *John Bolton says Trump–Modi personal rapport has benefited India, urges stronger <b>Indo</b>-<b>Pacific security</b> cooperation. Former US National Security&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.defencewatch.in/defence-news/geopolitics/john-bolton-says-trumpmodi-personal-rapport-has-benefited-india-urges-stronger-indo-pacific-security-cooperation&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2aBeGVHedAyrd4YR-B1Bfu))
+**🟢 Cuba: implications for Australia - The Australian Naval Institute**
+> *... <b>Indo</b>-<b>Pacific</b>, enhancing Australian <b>security</b>. US concerns have direct parallels with Australia's concerns about China's influence in the Pacific&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://navalinstitute.com.au/cuba-implications-for-australia/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw2d9zRLnV0-C_MYFTEvwx0T))
 
-**🔴 Philippines-<b>China</b> relations in 2027 | The Philippine Star - newspaper - Magzter**
-> *Philippines-China relations in 2027 will likely be defined by managed but fragile <b>tension</b>. - ROMMEL C. BANLAOI. The <b>South China Sea</b> disputes will&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.magzter.com/stories/newspaper/The-Philippine-Star/PHILIPPINESCHINA-RELATIONS-IN-2027&ct=ga&cd=CAIyGmQxMDEzNWQyYThlOGM3NmE6Y29tOmVuOklO&usg=AOvVaw0QaS_dzr4C4I8-VqGH-Wvu))
+**🟢 U.S. Coast Guard and Solomon Islands Launch First Joint Maritime Enforcement Operations**
+> *<b>Indo</b>-<b>Pacific security</b> &middot; international partnerships &middot; iuu fishing &middot; Justin Matejka &middot; marine resource protection &middot; Maritime Law Enforcement &middot; Mari...* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.hstoday.us/subject-matter-areas/maritime-security/u-s-coast-guard-and-solomon-islands-launch-first-joint-maritime-enforcement-operations/&ct=ga&cd=CAIyGjg4MzllYTRmZGY4MDc0ODg6Y29tOmVuOklO&usg=AOvVaw3V-G2uGTAXLYPsH7w5Rzkb))
 
-**🟡 Sri Lanka's economic <b>crisis</b> not <b>financial</b> but deeper structural and institutional <b>crisis</b>**
-> *President Anura Kumara Dissanayake. Sri Lanka does not merely need another economic recovery program. It needs a <b>national</b> transformation program&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.ft.lk/columns/Sri-Lanka-s-economic-crisis-not-financial-but-deeper-structural-and-institutional-crisis/4-802184&ct=ga&cd=CAIyGmIyNmM2NjZjNTY0ZDgyZTY6Y29tOmVuOklO&usg=AOvVaw0SV3EpWwM1-ZKhEZCeXKBs))
+**🟢 Beijing Installs High-Frequency Radar in Disputed <b>South China Sea</b> Territory**
+> *... <b>tension</b> in the Southeast Asian region. “The placement of high-frequency radar on Cuarteon Reef will significantly boost <b>China's</b> capability in&nbsp;......* ([Source](https://www.google.com/url?rct=j&sa=t&url=https://www.hobbymiliter.com/en/15855/beijing-installs-high-frequency-radar-in-disputed-south-china-sea-territory/&ct=ga&cd=CAIyGmQxMDEzNWQyYThlOGM3NmE6Y29tOmVuOklO&usg=AOvVaw1xh4VDCNHLzk2OY9PsnG24))
 
 ---
 *Generated by Avellon Risk Engine v2.0*
